@@ -14,7 +14,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
-    "en": "You said it, Skull!{SAUT}Joker, if you get the chance, make sure{SAUT}you aim for an \"all-out attack\" too!",
-    "fr": "Tu l'as dit, Skull !{SAUT}Joker, si t'en as l'occasion, vise aussi{SAUT}un \"Assaut général\" !"
+    "en": "You said it, Skull!{PAGE}Joker, if you get the chance, make sure{SAUT}you aim for an \"all-out attack\" too!",
+    "fr": "Tu l'as dit, Skull !{PAGE}Joker, si t'en as l'occasion, vise aussi{SAUT}un \"Assaut général\" !"
   }
 ]
