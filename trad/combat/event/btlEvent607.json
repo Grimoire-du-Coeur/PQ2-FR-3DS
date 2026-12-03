@@ -3,42 +3,42 @@
     "id": "MSG_000",
     "locuteur": "Ryuji",
     "en": "Tch, these guys just keep comin'.",
-    "fr": ""
+    "fr": "Pff, ces types n'arrêtent pas{SAUT}d'arriver."
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
     "en": "Don't worry, Skull. I got good news.",
-    "fr": ""
+    "fr": "T'inquiète pas Skull. J'ai une bonne{SAUT}nouvelle."
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
     "en": "Huh? Good news?",
-    "fr": ""
+    "fr": "Hein ? Une bonne nouvelle ?"
   },
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
-    "en": "I've gotten a pretty good handle on how{SAUT}to provide backup and use Personas{SAUT}while we're here.{PAGE}From here on, I'll be helping out too!",
-    "fr": ""
+    "en": "I've gotten pretty good handle on how{SAUT}to provide backup and use Personas{SAUT}while we're here.{PAGE}From here on, I'll be helping out too!",
+    "fr": "J'ai plutôt bien pris le coup de main{SAUT}pour vous soutenir et utiliser ma{SAUT}Persona tant qu'on est ici.{PAGE}Désormais, je suis de la partie !"
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
     "en": "Having you for support will be a big{SAUT}help.",
-    "fr": ""
+    "fr": "T'avoir en soutien va nous être{SAUT}d'une grande aide."
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
     "en": "Yeah! We can't wait to see what you can{SAUT}do, Oracle!",
-    "fr": ""
+    "fr": "Ouais ! On a hâte de voir ce que tu{SAUT}sais faire, Oracle !"
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
     "en": "Just leave it to me! I hope you're{SAUT}excited!",
-    "fr": ""
+    "fr": "Laissez-moi faire ! J'espère que{SAUT}vous êtes prêts !"
   }
 ]
