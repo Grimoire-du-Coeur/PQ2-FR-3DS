@@ -3,7 +3,7 @@
     "id": "MSG_000",
     "locuteur": "Yusuke",
     "en": "New enemies... They have a rather{SAUT}interesting shape to them.",
-    "fr": "De nouveaux ennemies... Ils arborent{SAUT}une silhouette plutôt singulière."
+    "fr": "De nouveaux ennemis... Ils arborent{SAUT}une silhouette plutôt singulière."
   },
   {
     "id": "MSG_001",
@@ -21,6 +21,6 @@
     "id": "MSG_BTL_605_003",
     "locuteur": "Futaba",
     "en": "I'm always recording data from our{SAUT}attacks on the Shadows.{PAGE}Lemme know if you ever wanna check it{SAUT}out.",
-    "fr": "J'enregistre toujours les données{SAUT}de nos attaques sur les Ombres.{PAGE}Fais-moi signe si tu veux y jeter{SAUT}un oeil."
+    "fr": "J'enregistre toujours les données{SAUT}de nos attaques sur les Ombres.{PAGE}Fais-moi signe si tu veux y jeter{SAUT}un œil."
   }
 ]
