@@ -52,7 +52,7 @@
   {
     "id": "Boy with baseball cap",
     "en": "Boy with baseball cap",
-    "fr": "Garçon avec une casquette de baseball"
+    "fr": "Garçon à casquette"
   },
   {
     "id": "Boy with beanie",
@@ -212,7 +212,7 @@
   {
     "id": "Elementary school teacher",
     "en": "Elementary school teacher",
-    "fr": "Professeur d'école primaire"
+    "fr": "Instituteur"
   },
   {
     "id": "Elementary teacher",
@@ -237,7 +237,7 @@
   {
     "id": "Exam system AI",
     "en": "Exam system AI",
-    "fr": "Système d'examen IA"
+    "fr": "IA d'examen"
   },
   {
     "id": "Excited boy",
@@ -322,7 +322,7 @@
   {
     "id": "Heroic voice?",
     "en": "Heroic voice?",
-    "fr": "Voix héroïque"
+    "fr": "Voix héroïque ?"
   },
   {
     "id": "High school Hikari",
@@ -412,12 +412,12 @@
   {
     "id": "Languid man",
     "en": "Languid man",
-    "fr": "Homme languissant"
+    "fr": "Homme alangui"
   },
   {
     "id": "Languid man's voice",
     "en": "Languid man's voice",
-    "fr": "Voix d'homme languissant"
+    "fr": "Voix d'homme alangui"
   },
   {
     "id": "Limp girl",
@@ -517,7 +517,7 @@
   {
     "id": "Merciful Clergyman",
     "en": "Merciful Clergyman",
-    "fr": "Ecclésiastique miséricordieux"
+    "fr": "Clerc miséricordieux"
   },
   {
     "id": "Middle school Hikari",
@@ -622,7 +622,7 @@
   {
     "id": "P3 Fem Protag",
     "en": "P3 Fem Protag",
-    "fr": "Protagoniste féminine de Persona 3"
+    "fr": "Héroïne de Persona 3"
   },
   {
     "id": "P3 Hero",
@@ -667,7 +667,7 @@
   {
     "id": "Person in bear costume",
     "en": "Person in bear costume",
-    "fr": "Personne en costume d'ours"
+    "fr": "Personne déguisée en ours"
   },
   {
     "id": "Pleading woman",
@@ -927,7 +927,7 @@
   {
     "id": "Yosukesaurus",
     "en": "Yosukesaurus",
-    "fr": "Yosukosaure"
+    "fr": "Yosukesaure"
   },
   {
     "id": "Young boy",
@@ -970,9 +970,9 @@
     "fr": "Yusuke"
   },
   {
-    "id": " ",
-    "en": " ",
-    "fr": " "
+    "id": "　",
+    "en": "　",
+    "fr": ""
   },
   {
     "id": "しとやかな女性",
