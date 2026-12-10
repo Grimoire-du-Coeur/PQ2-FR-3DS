@@ -27,17 +27,17 @@
   {
     "id": "evt_intro_YUKIKO",
     "en": "A second-year at Yasogami High.{SAUT}Prim, but with an odd sense of humor.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 2e année au lycée Yasogami.{SAUT}Distinguée, mais à l'humour étrange."
+    "fr": "Élève de 2e année au lycée Yasogami.{SAUT}Distinguée, mais à l'humour étrange.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_RISE",
     "en": "A first-year at Yasogami High.{SAUT}A teen idol on sabbatical from showbiz.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 1re année au lycée Yasogami.{SAUT}Une idole en pause dans le showbiz."
+    "fr": "Élève de 1re année au lycée Yasogami.{SAUT}Une idole en pause dans le showbiz.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_KANZI",
     "en": "A first-year at Yasogami High.{SAUT}An impulsive but faithful young man.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 1re année au lycée Yasogami.{SAUT}Un jeune homme impulsif mais fidèle."
+    "fr": "Élève de 1re année au lycée Yasogami.{SAUT}Un jeune homme impulsif mais fidèle.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_NAOTO",
@@ -47,12 +47,12 @@
   {
     "id": "evt_intro_KUMA",
     "en": "A mysterious creature from the TV{SAUT}world, now living in Yosuke's closet.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Une étrange créature du monde de la télé,{SAUT}qui vit dans le placard de Yosuke."
+    "fr": "Une étrange créature du monde de la télé,{SAUT}qui vit dans le placard de Yosuke.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_YUKARI",
     "en": "A second-year at Gekkoukan High, who{SAUT}has a strong will and archery skills.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 2e année au lycée Gekkoukan,{SAUT}volontaire et douée au tir à l'arc."
+    "fr": "Élève de 2e année au lycée Gekkoukan,{SAUT}volontaire et douée au tir à l'arc.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_JUNPEI",
@@ -67,7 +67,7 @@
   {
     "id": "evt_intro_MITSURU",
     "en": "A third-year at Gekkoukan High. Student{SAUT}Council President and head of SEES.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 3e année au lycée Gekkoukan.{SAUT}Présidente du conseil et cheffe de la SEES."
+    "fr": "Élève de 3e année au lycée Gekkoukan.{SAUT}Présidente du conseil et cheffe de la SEES.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_FUKA",
@@ -77,7 +77,7 @@
   {
     "id": "evt_intro_AEGIS",
     "en": "A robotic weapon with Persona abilities{SAUT}and also a second-year at Gekkoukan.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Une arme robotique dotée d'une Persona.{SAUT}Également élève de 2e année à Gekkoukan."
+    "fr": "Une arme robotique dotée d'une Persona.{SAUT}Également élève de 2e année à Gekkoukan.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_AMADA",
@@ -92,7 +92,7 @@
   {
     "id": "evt_intro_ARAGAKI",
     "en": "A third-year at Gekkoukan High who is{SAUT}taking time off. Friends with Akihiko.{SAUT}　{SAUT}É紹介演出用メッセージÉ",
-    "fr": "Élève de 3e année au lycée Gekkoukan,{SAUT}en pause scolaire. Ami d'Akihiko."
+    "fr": "Élève de 3e année au lycée Gekkoukan,{SAUT}en pause scolaire. Ami d'Akihiko.{SAUT}　{SAUT}É紹介演出用メッセージÉ"
   },
   {
     "id": "evt_intro_P3HERO2",
