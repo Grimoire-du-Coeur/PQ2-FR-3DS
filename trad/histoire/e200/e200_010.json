@@ -2,86 +2,86 @@
   {
     "id": "MSG_000",
     "en": "On a remote island in the distant sea...",
-    "fr": ""
+    "fr": "Sur une île isolée,{SAUT}dans une mer lointaine..."
   },
   {
     "id": "MSG_000_1",
     "en": "There exists a theme park of living dinosaurs,{SAUT}revived through genetic manipulation.",
-    "fr": ""
+    "fr": "Il existe un parc de dinosaures vivants,{SAUT}ressuscités par manipulation génétique."
   },
   {
     "id": "MSG_001",
     "en": "Oh? This one has dinosaurs.",
-    "fr": ""
+    "fr": "Oh ? Celui-ci contient des dinosaures."
   },
   {
     "id": "MSG_002",
     "en": "I'm getting a bad feeling about this...",
-    "fr": ""
+    "fr": "J'ai un mauvais pressentiment..."
   },
   {
     "id": "MSG_003",
     "en": "When the humans left, the island became{SAUT}a natural habitat for the once-lost creatures.",
-    "fr": ""
+    "fr": "Après le départ de l'homme, l'île est{SAUT}devenue le refuge des créatures disparues."
   },
   {
     "id": "MSG_003_1",
     "en": "It was a land ruled by the carnivores,{SAUT}where the law of the jungle prevailed!",
-    "fr": ""
+    "fr": "C'était une contrée dominée par les{SAUT}carnivores, soumise à la loi de la jungle !"
   },
   {
     "id": "MSG_004",
     "en": "Meanwhile, the herbivores struggled{SAUT}to survive in this harsh world.",
-    "fr": ""
+    "fr": "Pendant ce temps, les herbivores luttaient{SAUT}pour survivre dans ce monde hostile."
   },
   {
     "id": "MSG_005",
     "en": "Desperate and powerless, they formed herds{SAUT}as they struggled to escape the carnivores...",
-    "fr": ""
+    "fr": "Désespérés et impuissants, ils formèrent{SAUT}des troupeaux pour fuir les carnivores..."
   },
   {
     "id": "MSG_006",
     "en": "At this time, an evil rises from within the ranks:{SAUT}one that can't take a hint and fall in line!",
-    "fr": ""
+    "fr": "C'est alors qu'un mal surgit du troupeau :{SAUT}une forte tête qui refuse de marcher au pas !"
   },
   {
     "id": "MSG_007",
     "en": "No one agrees with her, yet she continues to{SAUT}oppose the herd with their opinions!",
-    "fr": ""
+    "fr": "Nul n'est de son avis, pourtant elle continue{SAUT}d'opposer ses idées au troupeau !"
   },
   {
     "id": "MSG_008",
     "en": "Numbers don't lie! The majority rules!",
-    "fr": ""
+    "fr": "Les chiffres ne mentent pas !{SAUT}La majorité l'emporte !"
   },
   {
     "id": "MSG_008_1",
     "en": "A useless opinion voiced by a lone dissenter{SAUT}is nothing but a nuisance!",
-    "fr": ""
+    "fr": "Une opinion inutile exprimée par un opposant{SAUT}isolé n'est rien d'autre qu'une nuisance !"
   },
   {
     "id": "MSG_009",
     "en": "Will the righteous majority ever be able{SAUT}to silence the evil minority...",
-    "fr": ""
+    "fr": "La majorité vertueuse fera-t-elle un jour{SAUT}taire la minorité malfaisante..."
   },
   {
     "id": "MSG_009_1",
     "en": "...and finally find peace and tranquility{SAUT}within the \"paradise\" of ancient legend!?",
-    "fr": ""
+    "fr": "... et trouver enfin paix et sérénité dans{SAUT}le \"paradis\" des anciennes légendes !?"
   },
   {
     "id": "MSG_010",
     "en": "The greatest, most massive dinosaur movie{SAUT}ever brought to screen:",
-    "fr": ""
+    "fr": "Le plus grand, le plus colossal film de{SAUT}dinosaures jamais porté à l'écran :"
   },
   {
     "id": "MSG_010_1",
     "en": "Junessic Land!",
-    "fr": ""
+    "fr": "Junessic Land !"
   },
   {
     "id": "MSG_011",
     "en": "Now showing!",
-    "fr": ""
+    "fr": "À l'affiche !"
   }
 ]
