@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "And that's the third one!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Good job, everyone. I'm so glad we{SAUT}were able to succeed together!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whew... That sure was a long walk,{SAUT}but I'm feeling almost refreshed.{PAGE}I think everyone got to see me in{SAUT}action... Yep, this movie's gonna be{SAUT}a timeless classic.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "*chuckle* You did well indeed. If only{SAUT}you had such a work ethic all the{SAUT}time.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, it was fun. I guess these kinda{SAUT}screenings ain't so bad.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, I put in work too! If you need a{SAUT}treasure hunter, I'm your guy!",
     "fr": ""
   },

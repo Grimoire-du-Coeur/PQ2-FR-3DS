@@ -7,12 +7,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Voice from monitor",
+    "locuteur_fr": "",
     "en": "I have grown mother-bored with your{SAUT}resistance! Choose now: conform to{SAUT}system specifications or be eliminated!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Blue-eyed girl",
+    "locuteur_fr": "",
     "en": "I will not permit you to destroy us!",
     "fr": ""
   },

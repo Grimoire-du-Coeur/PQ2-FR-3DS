@@ -2,48 +2,56 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa, what's that!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Shh, quiet! Something's happening.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Sonorous voice",
+    "locuteur_fr": "",
     "en": "Hmhm... Hello, and welcome.{PAGE}Today, I have a little diversion{SAUT}prepared for you.{PAGE}That said, it's nothing too difficult.{SAUT}The rules are quite simple.{PAGE}Up ahead, you will see two signs.{SAUT}Each has a question printed on{SAUT}them.{PAGE}Please answer the questions, then{SAUT}proceed in accordance with your{SAUT}answers.{PAGE}*chuckle* I wonder what you will{SAUT}think, once you see where your{SAUT}answers will lead you?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Is it gone...?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Who was that? An enemy?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Hm. I didn't sense any hostility from{SAUT}them... It seemed like they were{SAUT}just explaining the rules.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "So all we have to do is answer{SAUT}questions on signs? We'll have to{SAUT}see the questions first...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right, first order of business is to{SAUT}find those signs. Let's go, Joker.",
     "fr": ""
   }

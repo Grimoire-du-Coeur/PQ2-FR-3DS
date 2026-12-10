@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "This island seems to be quite large.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "True... It may have been necessary,{SAUT}considering how large dinosaurs often{SAUT}are.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "...Hm? Hmmm?",
     "fr": ""
   },
@@ -32,18 +35,21 @@
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Are they FOEs?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh no, could they actually be the{SAUT}T-Rexes that we were discussing{SAUT}a moment ago!?  ",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Holy shit... Just hearin' it could be{SAUT}a T-Rex is one thing, but them being{SAUT}FOEs is even more insane.",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Sheesh, are you all seriously freaking{SAUT}out?",
     "fr": ""
   },
@@ -116,6 +123,7 @@
   {
     "id": "MSG_019",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It's true that carnivorous dinosaurs are{SAUT}dreadful... but I'm sure we'll be okay{SAUT}if we all stick together!",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha, then I'll roast it alive with my{SAUT}hottest flames!",
     "fr": ""
   },

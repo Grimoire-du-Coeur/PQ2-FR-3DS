@@ -119,12 +119,14 @@
   {
     "id": "FCL_NETWORK_PERSONA_DELE",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Are you sure that you want to discard{SAUT}this P-Book?",
     "fr": ""
   },
   {
     "id": "FCL_NETWORK_PERSONA_DELE#2",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Do you wish to discard this{SAUT}P-Book?",
     "fr": ""
   },

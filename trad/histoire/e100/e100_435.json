@@ -7,12 +7,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I can understand wanting your friends{SAUT}back, but... you're up against someone{SAUT}so strong...{PAGE}It'll be hard to win, so... why?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It'll be hard, huh...",
     "fr": ""
   },
@@ -25,6 +27,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "But, if we abandon our friends just{SAUT}because it'll be hard to win, it'd tarnish{SAUT}the Phantom Thieves' name.{PAGE}I mean... You get what I'm saying,{SAUT}right, {f 6 1 30 0 0 0}?",
     "fr": ""
   },

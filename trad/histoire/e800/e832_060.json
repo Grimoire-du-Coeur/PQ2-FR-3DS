@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "We have reached our destination. Will{SAUT}this location suffice?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yes. It looks like there's a lot of people{SAUT}here, so it should work out okay... This'll{SAUT}definitely take some courage, though.{PAGE}Oh, do we need permission from the{SAUT}police? Or can we just get started?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hmm, I think we'll be all right?{SAUT}Remember, this is for the special{SAUT}screening.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hrm, hrm, hrm... It's finally time for my{SAUT}big debut!{PAGE}So, how do we draw a crowd?",
     "fr": ""
   },
@@ -116,18 +120,21 @@
   {
     "id": "MSG_019",
     "locuteur": "Excited boy",
+    "locuteur_fr": "",
     "en": "Hey, look! Someone popped out of that{SAUT}bear suit!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Curious girl",
+    "locuteur_fr": "",
     "en": "Hey, Daddy! What's that teddie bear{SAUT}doing?",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Middle-aged garbage man",
+    "locuteur_fr": "",
     "en": "What's goin' on here? That bear{SAUT}costume for some kind of event?",
     "fr": ""
   },
@@ -170,12 +177,14 @@
   {
     "id": "MSG_028",
     "locuteur": "Calm man",
+    "locuteur_fr": "",
     "en": "Wow, is there a festival today?",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "Happy lady",
+    "locuteur_fr": "",
     "en": "Ahaha, I can't remember the last time I{SAUT}had fun like this!",
     "fr": ""
   },

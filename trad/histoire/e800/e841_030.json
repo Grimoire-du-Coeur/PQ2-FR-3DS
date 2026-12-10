@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "So this is the singing flower...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Singing flower",
+    "locuteur_fr": "",
     "en": "My wings are plucked. I yearn for the{SAUT}sky... I know what I am, a tragic effigy...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh? What the hell's this guy sayin'?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Wow... I can feel so much of its pathos!{PAGE}My wings are plucked. I yearn for the{SAUT}sky... Yes, I am an angel, fallen in love!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I don't get it... Is poetry supposed to{SAUT}make you feel itchy?",
     "fr": ""
   },
@@ -62,12 +67,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Damn, she writes fast. Of course, our{SAUT}team has someone like that, too...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Who are you talking about? Anyway,{SAUT}this is pretty normal for Marie.{PAGE}How's it going, Marie? You have{SAUT}enough to go on, now?",
     "fr": ""
   },
@@ -92,6 +99,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Is it saying we should go to the floor{SAUT}below?{PAGE}I think I saw a similar flower down there.",
     "fr": ""
   },
@@ -146,6 +154,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "To the other floor, to get some more. So{SAUT}that Marie won't be a bore! What do{SAUT}you think of that verse, Emmy-chan?",
     "fr": ""
   },

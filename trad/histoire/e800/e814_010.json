@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "A new special screening has been{SAUT}added. It concerns...{PAGE}Finding a poor, young dinosaur{SAUT}and its mother.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It got separated from its mom?",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "If it's wounded and separated from its{SAUT}family, we'll wanna hurry, yeah?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "It's probably really lonely right now...{PAGE}I'm sure it's scared and doesn't know{SAUT}what to do.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Haru-san...{PAGE}Yeah, I want to help it too. What do you{SAUT}think, {f 6 1 30 0 0 0}-kun?",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Okay then, let's get going!",
     "fr": ""
   }

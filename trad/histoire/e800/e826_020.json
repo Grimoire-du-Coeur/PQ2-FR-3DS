@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Is everyone ready? Do you remember{SAUT}the treasure's location?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "You betcha!{PAGE}This is nothing. We'll be there in bear-ly{SAUT}any time at all!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oh? What's this...?{PAGE}There's something blocking the path to{SAUT}the target; it doesn't look like we're{SAUT}gonna be able to get through...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hah, amateurs.{PAGE}At times like this, you gotta remain{SAUT}calm and search for an alternate{SAUT}route.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof...",
     "fr": ""
   },
@@ -50,12 +55,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Joker-san! You can understand{SAUT}Koromaru-san too?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "No, that one was obvious...",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "It's a longer path, but there is another{SAUT}route to the south.{PAGE}They say slow and steady wins the race.{SAUT}There's no need to rush.",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I don't think he can hear you...",
     "fr": ""
   }

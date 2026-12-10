@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Here, this must be what Theodore{SAUT}found.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oho? Let's see... *sniff* *sniff*{PAGE}...Hrrrm?",
     "fr": ""
   },
@@ -26,18 +28,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What!?{PAGE}Let me see... *sniff*{PAGE}You're right... It's not there―the smell{SAUT}that shot straight through my nose and{SAUT}into my head!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What are you, a dog?{PAGE}But this is definitely what we came here{SAUT}for, right? What else can we do...?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh, that's right. Theodore said he used{SAUT}a \"certain something\" to give the final{SAUT}product its charge.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "An electrifying flavor... What would{SAUT}you have to do to get something like{SAUT}that?",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "...What if we actually electrify it?",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Using electricity to get an electrifying{SAUT}taste? No way it's that simple...",
     "fr": ""
   },
@@ -122,6 +130,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Time for me to step in?",
     "fr": ""
   },
@@ -134,6 +143,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Theodore did mention using a \"certain{SAUT}something,\" like he was really clever{SAUT}for figuring it out...",
     "fr": ""
   },
@@ -170,6 +180,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "How would he know where lightning is{SAUT}going to strike?",
     "fr": ""
   },

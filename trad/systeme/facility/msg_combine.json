@@ -8,12 +8,14 @@
   {
     "id": "combine_check_zyusu",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "This Persona?",
     "fr": ""
   },
   {
     "id": "combine_check_karo",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "You sure you want this Persona?",
     "fr": ""
   },
@@ -50,6 +52,7 @@
   {
     "id": "combine_money",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "It seems you lack the funds.",
     "fr": ""
   },
@@ -91,6 +94,7 @@
   {
     "id": "combine_fool_accident_Ex",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "My... This is a \"Wild Card.\"",
     "fr": ""
   },
@@ -405,6 +409,7 @@
   {
     "id": "msg_combine_NETWORK_STOC",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "This isn't gonna work. You don't have{SAUT}any Sub-Personas with you.{PAGE}You need at least one Sub-Persona{SAUT}in order to communicate, so go get{SAUT}one of those first.",
     "fr": ""
   },

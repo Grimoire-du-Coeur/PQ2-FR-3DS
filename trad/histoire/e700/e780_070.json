@@ -2,6 +2,7 @@
   {
     "id": "WSHOP_1ST_IN_MES_NAG",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Ah, you're here. May I have a moment{SAUT}of your time?",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "WSHOP_1ST_IN_MES_NAG_02",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, yeah? Let's see it!",
     "fr": ""
   },
@@ -32,12 +34,14 @@
   {
     "id": "WSHOP_1ST_IN_MES_NAG_04",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Huh? So using this'll bring us back{SAUT}to the theater?",
     "fr": ""
   },
   {
     "id": "WSHOP_1ST_IN_MES_NAG_05",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Securing an escape route is important;{SAUT}it may be best to have one on hand{SAUT}before we head out.",
     "fr": ""
   },

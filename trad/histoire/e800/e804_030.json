@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, here come the FOEs.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well, the opposition is heavier than{SAUT}usual. We're not gonna be able to{SAUT}sneak past 'em like always.",
     "fr": ""
   },
   {
     "id": "MSG_001_02",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "They look pretty frenzied too... They'll{SAUT}probably be even more aggressive, so{SAUT}watch out!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ohh... I'm starting to get nervous.",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I hear about that a lot. Does it really{SAUT}work, though?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Simple tasks are said to help calm one's{SAUT}mind.",
     "fr": ""
   },
@@ -56,12 +62,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "What, you too!?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, you said the best way to learn{SAUT}something is to go out and do it! Come{SAUT}on, let's go!",
     "fr": ""
   },

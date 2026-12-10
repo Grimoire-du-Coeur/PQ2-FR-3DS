@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ribbon-chan... Come on, Ribbon-chan!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "What's wrong with her!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "She's not moving! That attack earlier{SAUT}must have done something to her...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oracle, can you see if there's anything{SAUT}you can do!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah, I'll take a look!",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Sh-She's back!",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "REBOOT COMPLETE... INITIATING{SAUT}DIAGNOSTIC SCAN...",
     "fr": ""
   },
@@ -62,6 +69,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, good! I'm glad you're alright,{SAUT}Ribbon-chan!",
     "fr": ""
   },
@@ -92,18 +100,21 @@
   {
     "id": "MSG_016",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "That's complicated. People cry when{SAUT}they're sad, but sometimes when{SAUT}they're happy, too.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "When my dinner tastes delicious, or{SAUT}when I'm having fun with everyone,{SAUT}that makes me want to cry, too.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "True, we also cry when we feel relieved{SAUT}or especially moved.",
     "fr": ""
   },
@@ -116,6 +127,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I guess you could say there are many{SAUT}different emotions that can evoke such{SAUT}a reaction when felt intensely enough.",
     "fr": ""
   },
@@ -128,6 +140,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "To what are you referring?",
     "fr": ""
   },
@@ -146,12 +159,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "...Right. It's only natural to get pissed off{SAUT}if someone tries to deny your existence{SAUT}as an individual.",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I get that...{PAGE}Someone else decidin' all on their own{SAUT}what you're supposed to be? That totally{SAUT}pisses me off too.",
     "fr": ""
   },
@@ -170,6 +185,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Well, that's because you've got to{SAUT}experience 'em more to be able{SAUT}to figure 'em out.",
     "fr": ""
   },
@@ -188,12 +204,14 @@
   {
     "id": "MSG_032",
     "locuteur": "Overseer",
+    "locuteur_fr": "",
     "en": "Attention, all units on patrol!",
     "fr": ""
   },
   {
     "id": "MSG_033",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Wha―The Overseer!?",
     "fr": ""
   },
@@ -218,6 +236,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "A Mother Computer?",
     "fr": ""
   },
@@ -254,6 +273,7 @@
   {
     "id": "MSG_043",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We're all on the same wavelength here.{SAUT}There's no need to fuss over it!",
     "fr": ""
   },
@@ -332,6 +352,7 @@
   {
     "id": "MSG_056",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Excuse me, you two―we need to get{SAUT}moving.",
     "fr": ""
   },
@@ -344,6 +365,7 @@
   {
     "id": "MSG_058",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well then, what say we wait until those{SAUT}two are ready?",
     "fr": ""
   },
@@ -362,6 +384,7 @@
   {
     "id": "MSG_061",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "You know, we obtained a key card from{SAUT}the Overseer―where do you suppose{SAUT}it's used?",
     "fr": ""
   },

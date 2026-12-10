@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "So we go in through the screen, right?{SAUT}I'm getting kinda nervous...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...You're going too?",
     "fr": ""
   },
@@ -50,6 +52,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Would your missing friends happen{SAUT}to be Persona-users as well?",
     "fr": ""
   },
@@ -62,6 +65,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, that's cool―it's like proof that{SAUT}you're all part of a team.",
     "fr": ""
   },
@@ -74,6 +78,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Don't worry, we've got your back!{SAUT}Let's do our best―together!",
     "fr": ""
   },
@@ -98,12 +103,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa, daaaamn... Her social skills are{SAUT}seriously god-tier...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, you'll end up getting hurt or{SAUT}worse if you just jump into this{SAUT}line of work without thinking.",
     "fr": ""
   },
@@ -122,6 +129,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Body painting is always an option.{SAUT}I'm quite curious about how it feels{SAUT}to brush directly onto a person's skin.",
     "fr": ""
   },
@@ -152,6 +160,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Hikari-san...",
     "fr": ""
   },

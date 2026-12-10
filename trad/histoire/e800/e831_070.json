@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Thanks to you, I was able to get a{SAUT}glimpse of the city's nightlife.{PAGE}I appreciate your hard work. Here is{SAUT}your reward.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Well, we finished our mission, but it still{SAUT}feels like there's somethin' missing...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "We were so close to finally experiencing{SAUT}the thrill of the adult world...{PAGE}But one of these days, I'll be able to{SAUT}keep up with our two masters of the{SAUT}night!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I thought {f 6 1 12 0 0 0} was your{SAUT}Sensei. You cheating on him?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "-san is really{SAUT}mature for his age, but it looks like{SAUT}you are too, {f 6 1 30 0 0 0}-san.{PAGE}You know so many people and places{SAUT}we don't.",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It's hard to believe he came to Tokyo{SAUT}only half a year ago.{PAGE}Watching {f 6 1 30 0 0 0} makes{SAUT}me feel like I should get out more often.",
     "fr": ""
   },
@@ -62,12 +68,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, better be careful. Keep him out too{SAUT}late, and you'll get rolled by the police{SAUT}again.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "*chuckle* You really are amazing,{SAUT}{f 6 1 30 0 0 0}.",
     "fr": ""
   },
@@ -110,12 +118,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Oh? You're going to run off again?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Haven't you guys learned your lesson?",
     "fr": ""
   },

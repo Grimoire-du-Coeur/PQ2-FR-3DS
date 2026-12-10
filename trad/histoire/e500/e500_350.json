@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Languid man's voice",
+    "locuteur_fr": "",
     "en": "What's happening?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Despondent woman's voice",
+    "locuteur_fr": "",
     "en": "The movie changed...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Tired schoolgirl's voice",
+    "locuteur_fr": "",
     "en": "Wow...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "Is this... Hikari-san's movie? But, how?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Sorry―we swapped out all the film{SAUT}in your projectors.",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "It's about time you threw in the towel,{SAUT}lady!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "We're letting everybody out of the{SAUT}theaters! Your scheme is done for!",
     "fr": ""
   },
@@ -56,24 +63,28 @@
   {
     "id": "MSG_009",
     "locuteur": "Upset woman's voice",
+    "locuteur_fr": "",
     "en": "B-But... I'm still...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Morose schoolboy's voice",
+    "locuteur_fr": "",
     "en": "I'm still scared to leave...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Listless man's voice",
+    "locuteur_fr": "",
     "en": "I just don't wanna be hurt anymore...",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Oh, no...",
     "fr": ""
   }

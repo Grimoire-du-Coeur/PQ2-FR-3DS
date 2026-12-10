@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Those two seem so dependable. I was{SAUT}rather surprised at first with their...{SAUT}divergent personalities.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yes, I appreciate their support. It{SAUT}should really improve our odds in{SAUT}combat.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Alright, that means the exploration's{SAUT}only gonna go better from here!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Mmhm! It'll make searching for Yosuke{SAUT}easier too, so why don't we pop back{SAUT}in there?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Hang on... I have a suggestion first.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hm? What is it?",
     "fr": ""
   },
@@ -44,6 +50,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Confusion about the chain of command{SAUT}is a common cause of defeat. I think such{SAUT}a decision would be very wise.",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What's there to think about? I know{SAUT}you'd crush it as our overall leader.",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Now that we've wrapped that up, let us{SAUT}venture forth into the movie! Here we{SAUT}gooooo!",
     "fr": ""
   }

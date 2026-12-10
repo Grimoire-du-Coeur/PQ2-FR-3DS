@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Here we are.",
     "fr": ""
   },
@@ -32,12 +33,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I wonder if Mitsuru-senpai'll be okay...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "It's not like you to be worried about{SAUT}your senpai, Yuka-tan.",
     "fr": ""
   },
@@ -50,12 +53,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "That's exactly why she volunteered for{SAUT}such a dangerous role.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Tch, reckless of her...",
     "fr": ""
   },
@@ -92,6 +97,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "They're here! Everyone ready!?",
     "fr": ""
   },
@@ -128,6 +134,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Here they come! Get ready...",
     "fr": ""
   }

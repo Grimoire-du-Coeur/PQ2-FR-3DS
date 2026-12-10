@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "Great! We did it!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Nice job, partner! That's why you're{SAUT}the star of the Investigation Team!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That was impressive, {f 6 1 12 0 0 0}-kun.{SAUT}You stayed calm throughout that{SAUT}entire battle.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "No, that was only because I had{SAUT}everyone backing me up. I hope{SAUT}I can keep counting on you.",
     "fr": ""
   },
@@ -37,6 +41,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ooh, it's another piece of film!",
     "fr": ""
   },
@@ -60,6 +65,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Nice job taking that one down.{SAUT}Now all we gotta do is report in!",
     "fr": ""
   }

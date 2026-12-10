@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Aw, a dead end!?{PAGE}Why's this place so complicated?{SAUT}All these movie theaters are making{SAUT}me feel like we're lost!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Even as we speak, those theaters are{SAUT}filled with people watching negative{SAUT}films...",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What's that?",
     "fr": ""
   },
@@ -32,30 +35,35 @@
   {
     "id": "MSG_005",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Oh... I've actually wondered the same{SAUT}thing.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You too!?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "So, do you think there's another movie{SAUT}out there that's got a bunch of, uh...{SAUT}fluffy, cute shit?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Ooh―Uh, I mean, hmm, I wonder...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Haha, busted! I can't believe THAT'S{SAUT}the movie you wanna go inside!{PAGE}In my case, I wanna go in a sports movie!{SAUT}I'd play the super-good-looking major{SAUT}leaguer so I could show off my skills!",
     "fr": ""
   },
@@ -68,12 +76,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Haha, you're all so open with your{SAUT}desires...{PAGE}But, considering how the films work{SAUT}here, even if we managed to find them,{SAUT}I doubt we'd get what we want.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "While we're on the subject, what kind{SAUT}of movie would you want to go inside,{SAUT}Crow?",
     "fr": ""
   },
@@ -86,12 +96,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes―I'm curious about the ruses and{SAUT}schemes that could only occur in a film.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You'd be perfect as the star, Naoto.{SAUT}A lady detective disguised as a man{SAUT}is perfect for a story like that.{PAGE}And then, you fall for a forbidden love―{SAUT}the outlaw with a shocking past! How's{SAUT}that float your boat?",
     "fr": ""
   },
@@ -104,6 +116,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "*giggle* It'd be so fun to watch{SAUT}the movies you all want to be in.{PAGE}Even if it's not made into a wild genre{SAUT}flick, I think turning everyday life into{SAUT}a movie would be interesting too.{PAGE}Just watching people live their lives to{SAUT}the fullest can be really encouraging.",
     "fr": ""
   },
@@ -116,6 +129,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "C'mon, everybody―let's keep this{SAUT}energy up as we get moving!",
     "fr": ""
   },

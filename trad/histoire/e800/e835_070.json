@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well done on finding the Easter egg and{SAUT}reaching the tear-jerking conclusion.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "I definitely felt like crying. Oh well...{SAUT}it was still fun.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "There's still one thing that's bothering{SAUT}me.{PAGE}What did they mean by \"find the Easter{SAUT}egg\"?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Why...? Hmm, never really thought{SAUT}about it.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hehehe. Yeah, whoever organized this{SAUT}must've been in the Easter spirit.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* Just ignore him,{SAUT}{f 6 1 30 0 0 0}-kun.",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "*giggle* How clever. So that's what{SAUT}was going on in A.I.G.I.S.",
     "fr": ""
   },

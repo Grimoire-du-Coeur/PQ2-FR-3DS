@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Target located. This must be the broken{SAUT}robot.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Let's see, it's missing a component,{SAUT}right? I wonder which one...",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Okay, so that's all we need? Let's get to{SAUT}it, then!",
     "fr": ""
   },
@@ -56,12 +60,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Now, wait just a minute! I've got a pretty{SAUT}good sense of smell myself, you know!{PAGE}Witness the power of my all-smelling{SAUT}nose! Let's see...*sniff sniff*{PAGE}...Ah, this scent! It's coming from{SAUT}Yosuke's pocket!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hey! That's my gum, you idiot!{PAGE}Look, just sit down and let Koromaru{SAUT}handle it!",
     "fr": ""
   },

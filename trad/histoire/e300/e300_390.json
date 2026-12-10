@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": ".{SAUT}It's nice to meet you.{PAGE}And you're the one who's been leading{SAUT}everyone here, right?{PAGE}Would it be okay for me to ask you{SAUT}to continue on as our leader and{SAUT}give me commands as well?",
     "fr": ""
   },
@@ -20,24 +21,28 @@
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Yes. We're the newcomers in this place.{SAUT}The wisest strategy would be to follow{SAUT}their lead.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Koromaru seems to agree. I also have{SAUT}no objections.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "What the―It's like he's doing an{SAUT}impression of somebody he just{SAUT}met!",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "You should know!",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "-chan recognizes{SAUT}everyone else in SEES, but they{SAUT}don't know her... Is that it?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mmhm. The only one that I don't know{SAUT}is {f 6 1 16 0 0 0}-kun... or at least,{SAUT}I think so...{PAGE}But, when I first saw him... he didn't{SAUT}feel at all like a stranger to me.{PAGE}I can't explain it well, but it was{SAUT}almost like nostalgia... or some{SAUT}kind of closeness.",
     "fr": ""
   },
@@ -98,6 +106,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I'm not sure I understand, but those{SAUT}people in blue had said that normally,{SAUT}they aren't supposed to cross paths.",
     "fr": ""
   },
@@ -128,12 +137,14 @@
   {
     "id": "MSG_022",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Wha―What are you talking about!?",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hmhm... So, it's like how I am also such{SAUT}a pretty boy, and that pretty boy is{SAUT}also me?",
     "fr": ""
   },
@@ -188,6 +199,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Hey, now's not the time to be making{SAUT}movie trailers.{PAGE}This problem affects you too, right?{SAUT}You should be more serious about this.",
     "fr": ""
   },
@@ -200,6 +212,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "The residents of the Velvet Room,{SAUT}correct?",
     "fr": ""
   },
@@ -212,6 +225,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Are you sure you should be walkin'{SAUT}around already?",
     "fr": ""
   },
@@ -224,18 +238,21 @@
   {
     "id": "MSG_038",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "What a relief... Now all our members{SAUT}are safe.",
     "fr": ""
   },
   {
     "id": "MSG_039",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Excuse me―my apologies for rudely{SAUT}interrupting your rejoicing of your{SAUT}friend's recovery...",
     "fr": ""
   },
   {
     "id": "MSG_040",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "We sensed as if someone was calling{SAUT}for us, and so we have made ourselves{SAUT}present.",
     "fr": ""
   },
@@ -254,12 +271,14 @@
   {
     "id": "MSG_043",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "There is meaning to this phenomenon.{SAUT}After all, nothing meaningless happens{SAUT}there, correct?",
     "fr": ""
   },
   {
     "id": "MSG_044",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Most assuredly.{PAGE}If this meeting was a necessity, then{SAUT}the reason should eventually reveal{SAUT}itself.",
     "fr": ""
   },
@@ -284,24 +303,28 @@
   {
     "id": "MSG_048",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heheh, looks like that wrapped up{SAUT}real nice.",
     "fr": ""
   },
   {
     "id": "MSG_049",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "To think this many with the power of the{SAUT}wild card would converge... This is quite{SAUT}the spectacle.",
     "fr": ""
   },
   {
     "id": "MSG_050",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Whoa! You scared the shit outta me!{SAUT}You're so tiny, I didn't even{SAUT}see ya there...",
     "fr": ""
   },
   {
     "id": "MSG_051",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Did you just call us tiny!? Watch your{SAUT}mouth, you bottle-blond gorilla!",
     "fr": ""
   },
@@ -314,18 +337,21 @@
   {
     "id": "MSG_053",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Snrk... Heehee... Kanji-kun, a gorilla...{SAUT}Pfft... Ahaha! Ahahahahahaha!",
     "fr": ""
   },
   {
     "id": "MSG_054",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* Y-You shouldn't laugh at that,{SAUT}Yukiko-chan... *giggle*",
     "fr": ""
   },
   {
     "id": "MSG_055",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Heheh...",
     "fr": ""
   },
@@ -338,6 +364,7 @@
   {
     "id": "MSG_057",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "This movie theater used to be too quiet...{SAUT}It's grown so lively now that everyone's{SAUT}gathered here.",
     "fr": ""
   },
@@ -368,6 +395,7 @@
   {
     "id": "MSG_062",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, it looks like we've got ourselves{SAUT}some new companions.{PAGE}We should make sure to prepare them{SAUT}before heading back into the movie.",
     "fr": ""
   }

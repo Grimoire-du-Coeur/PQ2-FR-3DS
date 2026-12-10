@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Phew... Looks like we made it past the{SAUT}gates somehow.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Those security changes didn't mean{SAUT}squat to us. We got this―no problem.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Don't relax just yet, Skull. You're gonna{SAUT}get tripped up if you don't pay{SAUT}attention.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I have to say, though, the amount of{SAUT}machines coupled with the lack of{SAUT}people is pretty unsettling...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Oh? You scared, Queen?",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "No, no, no! Stop! I don't wanna hear it!",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "No, we definitely heard something.{SAUT}We're just not sure what...",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "They say talking like that attracts{SAUT}ghosts, you know?",
     "fr": ""
   },
@@ -98,6 +106,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yuki-chan, how could you!? I'm just a{SAUT}sweet, little bear!",
     "fr": ""
   },

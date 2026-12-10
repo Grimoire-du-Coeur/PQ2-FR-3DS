@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All right! So much for that dumbass{SAUT}FOE!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Huh. I guess we can afford to{SAUT}do this at our own pace...",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Be careful! We got another FOE!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like they called for backup...{SAUT}Should've known it wouldn't be that{SAUT}easy.",
     "fr": ""
   }

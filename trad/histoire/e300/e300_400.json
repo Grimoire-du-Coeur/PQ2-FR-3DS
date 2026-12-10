@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Thank you for tending to me earlier.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Aigis-san... You're going with everyone{SAUT}too?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "It's kind of you to be worried about{SAUT}Aigis. Thanks.",
     "fr": ""
   },
@@ -116,6 +119,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, c'mon! Let's get back in that{SAUT}movie!",
     "fr": ""
   },
@@ -128,12 +132,14 @@
   {
     "id": "MSG_022",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yosuke says we're gonna leave you{SAUT}behind if you don't hurry!",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I did not!",
     "fr": ""
   },

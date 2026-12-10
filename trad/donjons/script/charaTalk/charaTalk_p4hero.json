@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Looks like we can gather items here.{SAUT}What do you think?",
     "fr": ""
   },

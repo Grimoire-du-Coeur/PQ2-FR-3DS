@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, you see that sign? There's a{SAUT}shit-ton of people here too.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This place looks quite popular. This{SAUT}must be it.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Well, Elizabeth said all we needed to do{SAUT}was find the place, so it looks like we're{SAUT}done here.{PAGE}Let's―",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hold up! You wanna go home!?{PAGE}We came this far, and you don't even{SAUT}wanna see what it's like!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "That's right! Sometimes a bear's gotta{SAUT}fight for his right to party!{PAGE}And with that... Charge!",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "H-Hey! Guys!",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "It's VIP only. We probably need some{SAUT}kinda membership or something.",
     "fr": ""
   },
@@ -86,12 +93,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Nope.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "*sigh* You're going to use us? And you{SAUT}call yourself a gentleman...",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_016_1",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You can start by not bein' such a baby...{SAUT}C'mon, let's go back.",
     "fr": ""
   },

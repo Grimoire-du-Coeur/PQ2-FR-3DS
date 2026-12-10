@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm!? Hey! Hold up, stoooop!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Aaah! What is it!? You scared me!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "S-Sorry―but, Hikari-chan's reading{SAUT}just came up, close to your current{SAUT}location!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Really!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Mmhm. She should definitely be nearby!{SAUT}Try looking around!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Um, you say that, but... There doesn't{SAUT}seem to be anyone around here?",
     "fr": ""
   }

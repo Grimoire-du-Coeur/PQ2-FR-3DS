@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well done, everyone.{PAGE}This screening refused to remain{SAUT}as just a riveting treasure hunt.{PAGE}When the robot reawakened, it was as if{SAUT}my feelings were, how should I put it,{SAUT}\"hit by a truck\"―I burst into tears.{PAGE}You have my deepest gratitude for{SAUT}taking me through such a moving story.{PAGE}Please accept this as your reward.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san says he enjoyed{SAUT}spending time with you,{SAUT}{f 6 1 27 0 0 0}-san.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "That reminds me, Aigis-san... You said{SAUT}both you and Koromaru sensed{SAUT}something in {f 6 1 27 0 0 0}-san.{PAGE}What exactly was it?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ahaha, weird.{PAGE}Well, no sense worrying about it, right?{SAUT}I mean, the fact that we're all here in{SAUT}the first place is weird too!{PAGE}I'm just glad to be here with everyone.{SAUT}Is that okay? Or is that weird?",
     "fr": ""
   },

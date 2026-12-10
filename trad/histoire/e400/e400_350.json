@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "This is just... It's so horrible.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "*growl* Bark, bark!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san seems to dislike it as well.{PAGE}He said, \"Hikari-san is Hikari-san.{SAUT}Why is that fact being rejected?\"",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Based on Hikari's appearance, this{SAUT}incident appears to have occurred{SAUT}quite recently.{PAGE}To think she'd been on the receiving{SAUT}end of such awful pressure from her{SAUT}relatives...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "High school Hikari",
+    "locuteur_fr": "",
     "en": "I'm different from all the other girls...{SAUT}I'm strange... A no-good abnormality...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "That doesn't matter! I'm just a little bit{SAUT}different from what's normal...{PAGE}But everyone's still accepted me as their{SAUT}friend!",
     "fr": ""
   },
@@ -44,6 +50,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Th-That's not true! Individuality's not{SAUT}some kind of error!",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You can't lose yourself like that!{PAGE}The anxiety of feeling like the only one{SAUT}who's different... I truly understand that{SAUT}now.",
     "fr": ""
   },
@@ -116,6 +124,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "She's right, Hikari! Let's get outta here{SAUT}and all go home together!",
     "fr": ""
   },
@@ -128,12 +137,14 @@
   {
     "id": "MSG_023",
     "locuteur": "Hikari's uncle",
+    "locuteur_fr": "",
     "en": "That's just you being selfish, Hikari.{SAUT}Stop being such a bother to everyone!",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Hikari's aunt",
+    "locuteur_fr": "",
     "en": "That's right―you're not normal.{SAUT}Keep going with that attitude and{SAUT}you'll only wind up miserable!",
     "fr": ""
   },
@@ -158,12 +169,14 @@
   {
     "id": "MSG_028",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "No way we're letting this happen!",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, we've got to stop them―let's go!",
     "fr": ""
   }

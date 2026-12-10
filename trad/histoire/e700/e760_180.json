@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It's a dead end... Just a bunch of movie{SAUT}posters.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Oh, this movie!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You recognize it, Hikari? Is that a{SAUT}famous one?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh yeah? What makes it so good?",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_006",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Wow, it must be really good! I kinda{SAUT}wanna see it too, now.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Movies are supposed to be nice―like{SAUT}how Hikari-chan described that one...{PAGE}But the only ones playing here are{SAUT}all negative... It's a real bummer.",
     "fr": ""
   },

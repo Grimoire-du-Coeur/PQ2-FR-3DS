@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "This special screening will take place in{SAUT}A.I.G.I.S.{PAGE}The title of \"Easter Egg Hunt!\" seems to{SAUT}suggest you will be searching for{SAUT}something.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Easter egg...?{PAGE}I mean, obviously people do that on{SAUT}Easter...",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yeah, Easter is a holiday that's{SAUT}celebrated overseas.{PAGE}But why A.I.G.I.S. of all places?",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Looking for eggs in a sci-fi city... Hmm,{SAUT}that's a pickle.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There she goes, dumping all the work{SAUT}on us again!{PAGE}Whatever, I've come to expect this{SAUT}kinda stuff from Zabby at this point!",
     "fr": ""
   },

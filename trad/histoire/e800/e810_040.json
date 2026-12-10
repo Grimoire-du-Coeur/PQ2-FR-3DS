@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "There we go. This should be enough,{SAUT}yeah?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like this one's just as fat as the{SAUT}last one we found...",
     "fr": ""
   },
@@ -19,6 +21,7 @@
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Er...{PAGE}Sorry about that. You probably found{SAUT}it before me.",
     "fr": ""
   },
@@ -49,12 +52,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Yo, we got a ton of bait. Now we just{SAUT}need to reel in that fi―{PAGE}Why're you two glarin' at each other{SAUT}like that!?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Two people staring intensely at one{SAUT}another... They call this...",
     "fr": ""
   },
@@ -85,6 +90,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Can't one of you take this seriously...?",
     "fr": ""
   },
@@ -103,12 +109,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It's possible that you two understand{SAUT}each other so well, no words are{SAUT}necessary.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Now that you mention it, they do seem{SAUT}alike.",
     "fr": ""
   },
@@ -163,6 +171,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh! And they both look good in glasses!",
     "fr": ""
   },
@@ -187,6 +196,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Wow! We're sure to catch a big one{SAUT}with this!",
     "fr": ""
   },
@@ -223,6 +233,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Amagi-san, what's wrong?",
     "fr": ""
   },

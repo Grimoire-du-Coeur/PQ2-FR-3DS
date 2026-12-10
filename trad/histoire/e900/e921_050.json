@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Okay, so lemme explain about how to{SAUT}{f 0 1 2}communicate with other worlds{f 0 1 0}.{PAGE}The deal is, there are apparently a ton{SAUT}of worlds besides this one out there.{PAGE}So, like, in those other worlds, there{SAUT}are other \"you\"s...{PAGE}And they're all trying to communicate{SAUT}with your world from theirs.",
     "fr": ""
   },
@@ -32,6 +33,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "A P-Book Name, huh...",
     "fr": ""
   },

@@ -7,6 +7,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I hope you're ready, dammit―",
     "fr": ""
   },
@@ -19,24 +20,28 @@
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Aw man, did we go the wrong way?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Everyone! Look up there!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "My... You simply can't get enough of{SAUT}your interfering here, eh?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Enlil!",
     "fr": ""
   },
@@ -49,12 +54,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I can understand the feeling―wanting to{SAUT}run away, and not wanting to get hurt...{PAGE}But, that's why I can't just walk away{SAUT}from what you're doing!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "If I ran away from this, I wouldn't be{SAUT}acting on my beliefs―and I'd never{SAUT}do something like that!",
     "fr": ""
   },
@@ -67,6 +74,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "The time has come: thrust our plan{SAUT}into her face, Joker!",
     "fr": ""
   },
@@ -91,36 +99,42 @@
   {
     "id": "MSG_015",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Unless we change these theatergoers'{SAUT}beliefs, driving you off for good will{SAUT}be impossible.{PAGE}That's why we had to devise a plan.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yes―we came up with a way to{SAUT}radically change the hearts of{SAUT}everyone here.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oracle! All set!?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yup! Ready to go on this end!",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Alright! Let 'em have it, Hikari!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Mmhm! Let's do this, everyone!",
     "fr": ""
   }

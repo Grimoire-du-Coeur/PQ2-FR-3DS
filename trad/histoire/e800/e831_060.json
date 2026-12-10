@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Phew... That takes care of that.{PAGE}A nightclub for Shadows, huh...? You{SAUT}don't see that everyday.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "We had to bust our asses because{SAUT}SOMEONE had to rush up and try every{SAUT}stupid trick in the book to get in...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Sorry 'bout that... I guess that was pretty{SAUT}immature... Being an adult's harder{SAUT}than I thought.{PAGE}But I ain't giving up yet. Plenty more{SAUT}adult paradise waitin' for us out there in{SAUT}the city that never sleeps!",
     "fr": ""
   },
   {
     "id": "MSG_002_1",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "That's the spirit, Junpei! I'm stickin' with{SAUT}you tonight!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Umm...",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_005_1",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "You're all going to take responsibility{SAUT}for acting so recklessly.",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Heheheh. Ooh, you guys are in{SAUT}trouble. Looks like you're all gonna get{SAUT}it.",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Sir!",
     "fr": ""
   },

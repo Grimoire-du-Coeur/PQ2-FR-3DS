@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yikes, what's that? There's a big heap{SAUT}of junk over there.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Is that... all rubbish? That's quite a lot.",
     "fr": ""
   },
   {
     "id": "MSG_001_1",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Ugh, who the hell left all this trash{SAUT}in the middle of the road?",
     "fr": ""
   },
   {
     "id": "MSG_001_2",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Getting through that seems too risky.{SAUT}Is there any way to get around it?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Should we just haul it all out of the{SAUT}way? We could think of it as strength{SAUT}training...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "There goes the muscle-brained idiot{SAUT}again... Stay outta this. We're trying{SAUT}to come up with a real solution here.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Then, shall we destroy it?",
     "fr": ""
   },
@@ -56,18 +63,21 @@
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "You're right, we'd need some kind of{SAUT}heavy machinery. Is there anything{SAUT}nearby we can use?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "...I see nothing of the sort around here.{SAUT}Oh well, let's search the area and try{SAUT}to find another method.{PAGE}Ah―and it'd be best to note this down{SAUT}on the map for later, just in case.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Then I'll design a special symbol for it.{SAUT}This heap of trash has inspired me!",
     "fr": ""
   },

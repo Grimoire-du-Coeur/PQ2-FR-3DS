@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There he is! Get him!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "*chuckle* We're only here to ask him{SAUT}questions.",
     "fr": ""
   },

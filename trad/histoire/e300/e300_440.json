@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "*sigh* There are enemies everywhere{SAUT}here. This is putting a real damper{SAUT}on our progress.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hmph, what a pain in the ass. We don’t{SAUT}even get the time to rest up.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ooh, ooh―that reminds me! Are you{SAUT}all better now, Ai-chan?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Yes, I've fully recovered. I apologize for{SAUT}worrying everyone.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Um, about your... Orgia Mode, was it?{SAUT}That was quite the surprise.",
     "fr": ""
   },
@@ -44,18 +49,21 @@
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Damn, it must feel super-badass to just{SAUT}mow down enemies like that!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mm, it does have its drawbacks, though.{SAUT}Once she uses it, all of her functions are{SAUT}temporarily disabled until she recovers.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hear hear! Being able to shift gears{SAUT}and transform like that is a mech-lover's{SAUT}dream!",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "So, it’s a risky attack―a double-edged{SAUT}sword, if you will.",
     "fr": ""
   },
@@ -104,12 +113,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Eh? Oracle's powered by a battery!?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Oh come on, there's no way he's{SAUT}being serious!{PAGE}...Right?",
     "fr": ""
   },
@@ -122,12 +133,14 @@
   {
     "id": "MSG_020",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "IS THERE A POSSIBILITY THAT I ALSO{SAUT}HAVE AN ORGIA MODE?",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I’m not sure... Based on your model's{SAUT}appearance, that doesn’t seem like{SAUT}a standard function...",
     "fr": ""
   },
@@ -140,6 +153,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Wait, it’s disappointing to you? Do you{SAUT}mean you want to use Orgia Mode too,{SAUT}Ribbon?",
     "fr": ""
   },
@@ -158,6 +172,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "But, if Ribbon-san had her own Orgia{SAUT}Mode, what do you think it would be?",
     "fr": ""
   },
@@ -170,12 +185,14 @@
   {
     "id": "MSG_028",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "That sounds pretty cliché.",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Oh no, it’s way more thrilling than it is{SAUT}cliché! Rocket Punches are what boys{SAUT}dream of!",
     "fr": ""
   },
@@ -242,6 +259,7 @@
   {
     "id": "MSG_040",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Oh dear, it seems this is starting to{SAUT}really get out of hand... We should get{SAUT}going.",
     "fr": ""
   },

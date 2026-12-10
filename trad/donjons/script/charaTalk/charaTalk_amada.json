@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Uh, it looks like we could gather some{SAUT}items here. What do you want to do?",
     "fr": ""
   },

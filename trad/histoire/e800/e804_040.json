@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "The manhole is just through here.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "That's great, but I'm sensing a ton of{SAUT}Shadows up ahead...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Sorry to say it, but that's the only way{SAUT}through.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uhh, what would a phantom thief do{SAUT}in this situation?",
     "fr": ""
   },
@@ -32,12 +36,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Cautious yet bold... That's what being{SAUT}a phantom thief is all about.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We can do this! Let's go!",
     "fr": ""
   }

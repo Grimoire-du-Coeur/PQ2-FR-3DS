@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Okay, bring it on!",
     "fr": ""
   },
@@ -14,24 +15,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...Something's not right. Don't you{SAUT}think it's a little too quiet?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa! Enemies!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "But, they're not after us! What is this{SAUT}I'm reading, though...!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hey. Look over there!",
     "fr": ""
   }

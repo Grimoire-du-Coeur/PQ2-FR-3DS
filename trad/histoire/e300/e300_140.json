@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...What's that?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Mysterious man's voice",
+    "locuteur_fr": "",
     "en": "There is no conflict, no crime, no greed{SAUT}in this world of ours...{PAGE}It is a perfect world, where a perfect life{SAUT}is promised to all.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "\"A perfect world\"?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Based on the content of this speech, the{SAUT}speaker is likely the robots' Overseer.",
     "fr": ""
   },
@@ -38,18 +42,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "...Was that a pun combining \"robot\"{SAUT}and \"but\"?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh, is that what that was? I couldn't{SAUT}tell at all.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "That lame-ass pun―no wonder it's got{SAUT}the face of Ikutsuki-san.",
     "fr": ""
   },
@@ -62,18 +69,21 @@
   {
     "id": "MSG_010",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ahaha, that was so bad that I'd smack{SAUT}him if he were in front of me right now!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You'd really smack your own school's{SAUT}chairman...?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Oh, let's be fair―I think they're pretty{SAUT}much on the same level.",
     "fr": ""
   },
@@ -98,30 +108,35 @@
   {
     "id": "MSG_016",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Junpei is making fun of you, Joker...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Mass produced robot",
+    "locuteur_fr": "",
     "en": "NO IFS, ANDS, OR RO-BUTS...",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Mass produced robots",
+    "locuteur_fr": "",
     "en": "HAHAHAHAHAHAHAHAHA!",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "What's with these robots? They suddenly{SAUT}started laughing... Are they{SAUT}malfunctioning?",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Um, could it be possible that they were{SAUT}actually amused by the pun?",
     "fr": ""
   },
@@ -152,12 +167,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hmph... A world where everyone's{SAUT}forced to be the same, huh? That's just{SAUT}disgusting.",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Isn't it suffocating to live every day like{SAUT}that? Do they not care about the issue{SAUT}because they're robots?",
     "fr": ""
   },
@@ -170,6 +187,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "It's rare to find a robot with as much{SAUT}personality as she has, but she's still{SAUT}a good example of that.{PAGE}I don't think someone has to always{SAUT}behave a certain way, whether they're{SAUT}a person or a robot.",
     "fr": ""
   },
@@ -188,6 +206,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "U-Um... How do you think she would{SAUT}respond if I were to ask her if... if I{SAUT}could check out her parts as well?",
     "fr": ""
   },

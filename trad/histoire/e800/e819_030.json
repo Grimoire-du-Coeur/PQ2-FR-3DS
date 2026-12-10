@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I've confirmed one FOE down!{SAUT}You did it!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "All right. So far, so good.",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "One down, one to go! Keep it up, guys!",
     "fr": ""
   }

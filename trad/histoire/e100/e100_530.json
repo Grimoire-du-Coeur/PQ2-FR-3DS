@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "So, this is the movie theater you{SAUT}mentioned... Wow, we really were{SAUT}inside a movie...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "It's a strange feeling to know that we{SAUT}could be seen from here.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "And, it's still a mystery why{SAUT}Kamoshida was in it.",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Right―he seems to have changed to{SAUT}Kamoshidaman after we got here.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Supposedly, someone totally different{SAUT}initially filled his role.",
     "fr": ""
   },
@@ -50,12 +55,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "If what Makoto says is true...{PAGE}A person symbolically similar to this{SAUT}movie's character was pulled from{SAUT}our real world.{PAGE}So, in other words, he was \"cast\" into{SAUT}that role.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Everyone―thank goodness you're safe.{SAUT}I hope none of you are hurt?",
     "fr": ""
   },
@@ -92,6 +99,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ah, she's a little shy... Sorta like how{SAUT}Futaba used to be.",
     "fr": ""
   },
@@ -110,6 +118,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...Yes, I did.",
     "fr": ""
   },
@@ -218,6 +227,7 @@
   {
     "id": "MSG_039",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I wonder what that could be...",
     "fr": ""
   },
@@ -284,6 +294,7 @@
   {
     "id": "MSG_048",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "S-So... What about you, Hikari?{PAGE}I think companions and friends that{SAUT}help you out are... really important.",
     "fr": ""
   },
@@ -350,6 +361,7 @@
   {
     "id": "MSG_0000",
     "locuteur": "Doe",
+    "locuteur_fr": "",
     "en": "Ngh... Nnnnnnnghhhhh!",
     "fr": ""
   },
@@ -560,6 +572,7 @@
   {
     "id": "MSG_0039",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "And that doesn't make you want to try it?",
     "fr": ""
   },
@@ -584,6 +597,7 @@
   {
     "id": "MSG_0043",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Ah, does this costume pique your{SAUT}curiosity? I was ordered to wear it as{SAUT}part of the \"grand opening\" ritual, so―",
     "fr": ""
   },

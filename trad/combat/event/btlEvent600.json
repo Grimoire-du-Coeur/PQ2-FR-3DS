@@ -2,12 +2,14 @@
   {
     "id": "MSG_BTL_600_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Ngh, it's too strong! If this keeps up...!",
     "fr": "Ngh, c'est bien trop fort !{SAUT}Si ça continue... !"
   },
   {
     "id": "MSG_BTL_600_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's no ordinary enemy! Everyone,{SAUT}run!",
     "fr": "Ce truc n'a rien d'ordinaire !{SAUT}Tout le monde, courez !"
   }

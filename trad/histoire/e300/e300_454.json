@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Hmm...{PAGE}This door seems to be locked. I don’t{SAUT}think you can go through there...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "But, there’s no other path to take...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san says, “There was that{SAUT}air duct.\"",
     "fr": ""
   },
@@ -32,18 +36,21 @@
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Once you get used to ductwork, it’s{SAUT}surprisingly not that bad.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha... Getting used to something like{SAUT}that is a bit unsettling as well.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "If we've got our plan figured out, then{SAUT}let’s do it. Get ready for some air duct{SAUT}infiltration!",
     "fr": ""
   }

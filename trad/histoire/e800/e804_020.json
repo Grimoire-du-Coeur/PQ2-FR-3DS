@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Is everybody ready?{PAGE}The location Elizabeth specified is a{SAUT}manhole just north of here.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "If I remember right, we'll have to sneak{SAUT}by a bunch of searchlights to get there.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "This kind of thing's the Phantom Thieves'{SAUT}specialty, right?",
     "fr": ""
   },
@@ -26,36 +29,42 @@
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes, avoiding detection is commonplace{SAUT}when infiltrating a Palace.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "How are you always so calm? It's almost{SAUT}disturbing...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "*chuckle* We're counting on you.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah! At the end of the day, it's all{SAUT}about brute force!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "And you guys call yourselves phantom{SAUT}thieves!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "So we just gotta avoid gettin' spotted,{SAUT}right?",
     "fr": ""
   },
@@ -80,18 +89,21 @@
   {
     "id": "MSG_013",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Chie is pretty nimble too. Maybe she'd{SAUT}be a good fit?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Well, I am pretty athletic, but I'm not{SAUT}exactly graceful, you know...?",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Don't worry! Just follow my lead!",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hell yeah, another day of class{SAUT}complete! Man, was that hellish!",
     "fr": "Putain, enfin un autre jour de cours{SAUT}terminé ! C'était un enfer !"
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "C'mon Ryuji, pull yourself together!{SAUT}Don't get all lazy on us now.",
     "fr": "Aller Ryuji, reprends toi !{SAUT}Ne nous lâche pas maintenant."
   },
@@ -74,6 +76,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, hello everyone.",
     "fr": "Oh, bonjour tout le monde."
   },

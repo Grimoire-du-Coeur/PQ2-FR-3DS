@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "A-ANOTHER ONE!? C'mon, partner!{SAUT}We've gotta run for it!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Tch, again? If we have to go through this{SAUT}every time a carnivore shows up, it's{SAUT}really gonna slow us down.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, this time, perhaps we should{SAUT}make use of that...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh, it's that gate―the electric one!{PAGE}...Ah, I gotcha! Wait―we have to trap{SAUT}that huge carnivore by ourselves!?{SAUT}But, how?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Unfortunately, that wouldn't do us any{SAUT}good at the moment anyway, unless we{SAUT}were to open up the gate as well.",
     "fr": ""
   },

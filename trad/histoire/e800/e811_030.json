@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "There! Seidoptera dead ahead!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "It's so fearsome...{PAGE}That beak looks like it could tear{SAUT}Yosuke clean in two...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You mind not sayin' stuff like that!?{SAUT}I can't get the image outta my head{SAUT}now!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Look, there's a Treasure Spot over{SAUT}there!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That seems like the best place to hide{SAUT}one's treasure... It's probably worth{SAUT}investigating.",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Don't worry, Joker's with you! We're{SAUT}counting on you to get that treasure!",
     "fr": ""
   }

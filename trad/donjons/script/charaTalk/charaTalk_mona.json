@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I'm sensing Treasure here! Should we{SAUT}take a look?",
     "fr": ""
   },

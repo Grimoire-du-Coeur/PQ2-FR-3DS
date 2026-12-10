@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Grrr, I just can't hold back anymore...{SAUT}I'm too curious!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What's the matter? Feel free to ask me{SAUT}whatever you'd like...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wha-Whatever!? No, don't―!!!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Do you really mean it―whatever{SAUT}we like!?",
     "fr": ""
   },
@@ -80,6 +84,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Uh, we don't really know. I guess it's,{SAUT}well... Y'know, it's like...{PAGE}...Pass. You explain it, Fox.",
     "fr": ""
   },

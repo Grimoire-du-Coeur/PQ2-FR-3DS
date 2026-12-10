@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "This special screening concerns the{SAUT}graffiti in the Kamoshidaman movie...{PAGE}It would seem that one of those{SAUT}drawings has changed drastically.{PAGE}Your orders this time are to find the{SAUT}drawing that is different from the rest...{SAUT}That is all.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "When you say graffiti, you mean street{SAUT}art, right?{PAGE}Are you saying that there's a new one{SAUT}out there somewhere?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "No. Elizabeth said that one of them{SAUT}has \"changed\".{PAGE}That would mean that one of the{SAUT}existing drawings has been overwritten.",
     "fr": ""
   },
@@ -26,18 +29,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That wasn't much of an explanation...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Heh... Heheh... Hahahahaha!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa! What's gotten into you, Inari!?",
     "fr": ""
   },
@@ -50,12 +56,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hmm, it's true we don't see street art{SAUT}that often.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Yeah, you'd cause quite a scene if you{SAUT}tried that in Inaba.",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Sounds good. There's a reward in it,{SAUT}and we can boost our strength too,{SAUT}so why not?",
     "fr": ""
   },

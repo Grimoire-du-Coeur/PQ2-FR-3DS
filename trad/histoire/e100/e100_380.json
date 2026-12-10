@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Careful! There's a man standing guard{SAUT}up ahead.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hmm, he doesn't seem to be guarding{SAUT}anything in particular...{PAGE}So, why's he standing there?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Maybe he's just slackin' off? He kinda{SAUT}looks like the lazy type.",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Just forget it. Look! Isn't that an open{SAUT}manhole behind him?",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That would make sense. I doubt they'd{SAUT}have someone stand guard somewhere{SAUT}without good reason.",
     "fr": ""
   },
@@ -140,6 +145,7 @@
   {
     "id": "MSG_023",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Huh? Me!? Impersonating a cop?{PAGE}Ooh, that sounds so fun! Pick me, pick{SAUT}me! Can I, Joker?",
     "fr": ""
   },
@@ -182,6 +188,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Okay―now that that's decided, let's{SAUT}deal with that cop! Ready, Joker?",
     "fr": ""
   },
@@ -194,6 +201,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Policeman on guard",
+    "locuteur_fr": "",
     "en": "Ah―Suspicious characters! You're all{SAUT}under arrest!",
     "fr": ""
   }

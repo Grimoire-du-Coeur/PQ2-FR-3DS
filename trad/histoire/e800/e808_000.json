@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Tsk. 'Nother dead end.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "What's wrong, Naoto? Something on your{SAUT}mind?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Oh, nothing. There's just something I've{SAUT}been trying to figure out.{PAGE}Why are these movies set up like{SAUT}labyrinths...?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Make sure you're filling out the map so{SAUT}that doesn't happen!",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Now that you mention it... It is weird.{SAUT}Why ARE they like that?",
     "fr": ""
   },
@@ -74,6 +79,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yeah, I don't know what's going on, but{SAUT}it definitely makes you use your head.{PAGE}If it were just me, I wouldn't be able to{SAUT}solve any of these gimmicks.",
     "fr": ""
   },
@@ -92,6 +98,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "We also have Naoto-kun. She is a{SAUT}detective, after all.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It appears to be a dead end. We should{SAUT}turn back.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "One more step, and my back's done{SAUT}for... It's time for a break.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You know, if you're tiring out this fast,{SAUT}your hourly wage's never gonna go up.",
     "fr": ""
   },
@@ -50,12 +53,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "*giggle* Honestly, I'm curious about the{SAUT}robots too.{PAGE}Such detailed actions would require{SAUT}some truly impressive technology.{SAUT}I wonder what their AI is like...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Y-You like that kinda stuff?",
     "fr": ""
   },
@@ -86,12 +91,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Looks like they've hit it off.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "If we leave 'em be, they're gonna be{SAUT}talkin' forever. Let's find a good place{SAUT}to stop 'em, and keep going.",
     "fr": ""
   },

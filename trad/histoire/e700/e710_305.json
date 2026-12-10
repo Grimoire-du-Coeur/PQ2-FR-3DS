@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You know, there's something about{SAUT}the citizens here... They're sort of eerie.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, you got that feeling too,{SAUT}{f 6 1 27 0 0 0}-chan?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, none of 'em are even tryin' to{SAUT}think for themselves...{PAGE}Kamoshidaman ain't right in the first{SAUT}place, but these people don't make{SAUT}any sense, either!",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, that's even more of a reason for us{SAUT}to not dally around here, then.{PAGE}Let's hurry up with the rescue operation.",
     "fr": ""
   }

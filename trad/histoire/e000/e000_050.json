@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Another brilliant victory, Joker!",
     "fr": "Encore une sacrée victoire, Joker !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Mementos...{PAGE}So, this place was formed by society's{SAUT}collective unconscious? That makes it{SAUT}the entire population's Palace...{PAGE}This seems to be another, different{SAUT}form of the cognitive world.",
     "fr": "Le Mementos...{PAGE}Cet endroit a été formé par l'inconscient{SAUT}collectif de la société ? C'est donc le{SAUT}palais de la population toute entière...{PAGE}On dirait bien qu'il s'agit d'une toute{SAUT}autre forme du monde cognitif."
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Who knows what lies within its depths?{SAUT}It strikes at the heart of my intellectual{SAUT}curiosity.",
     "fr": "Que peut-il bien se cacher dans ses{SAUT}profondeurs ? Cela touche au cœur même{SAUT}de ma curiosité intellectuelle."
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "On the other hand, it's pretty frightening{SAUT}as well...",
     "fr": "D'un autre côté, c'est quand même{SAUT}assez effrayant..."
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I still remember hating this place when{SAUT}we first started coming here.",
     "fr": "Je me souviens encore à quel point{SAUT}je détestais cet endroit quand on a{SAUT}commencé à venir ici."
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "If we keep dallying like this, we're{SAUT}gonna end up meeting some mobs.{SAUT}Mona, you oughta transform.",
     "fr": "Si on continue a traîner comme ça,{SAUT}on va finir par tomber sur des mobs.{SAUT}Mona, tu devrait te transformer."
   },
@@ -56,12 +62,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Different how?",
     "fr": "Différent ?"
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "...Ain't this what it's always like? Hey,{SAUT}Joker, what do you think?",
     "fr": "... C'est pas comme ça depuis toujours ? Hé,{SAUT}Joker, t'en pense quoi ?"
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It's no use. They're not here at all...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We even found that whole row of doors{SAUT}that won't open. What's going on here?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It's as if we've been spirited away...{SAUT}This whole place is a true mystery.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "All signs do point to this being a movie{SAUT}theater, but something still feels off...{PAGE}We haven't found a trace of anyone else{SAUT}here.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Seriously―how the hell'd we end up{SAUT}here?",
     "fr": ""
   },
@@ -74,6 +79,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Morgana's voice",
+    "locuteur_fr": "",
     "en": "Hey, everybody! C'mere for a second!",
     "fr": ""
   },

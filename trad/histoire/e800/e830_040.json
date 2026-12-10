@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hey, we got two more warp spots{SAUT}over here. Which do we take?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I got it! It's the one to the left!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You seem certain, Panther.{SAUT}Did you figure out the hint?",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Which one do you think is right,{SAUT}Aragaki-kun?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Huh? How the hell should I know?",
     "fr": ""
   },

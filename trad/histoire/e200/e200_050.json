@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Everyone, look over there!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa, it's huge! Is... that a bird?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Those wings have quite the interesting{SAUT}profile... I'd love to do a sketch of it.",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, wait a sec―be careful! That's{SAUT}an FOE!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "What!? Well, looks like we can't just{SAUT}kick back and gawk at it.",
     "fr": ""
   },
@@ -44,12 +49,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Weren't you listening? IT'S AN ENEMY!{SAUT}And an FOE at that!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I suspect we'd be critically injured{SAUT}if we were to get attacked by such{SAUT}massive wings... We should be careful.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whoa!? What was that noise!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Perhaps that FOE {f 0 1 2}destroyed the debris{f 0 1 0}{SAUT}that we saw earlier?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I'll check on that for you. Let's see...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Man, that thing really is too strong.{SAUT}If it ever catches us, we're done for...",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Right. When the time comes, make sure{SAUT}you lure the FOE towards the debris,{SAUT}Joker!",
     "fr": ""
   }

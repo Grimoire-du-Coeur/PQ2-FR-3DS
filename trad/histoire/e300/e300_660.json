@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, what's happened!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Everyone―Hikari-san's been kidnapped{SAUT}by Doe!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "She got kidnapped!? Wh-What are you{SAUT}talking about!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Hikari-chan was watching the end of{SAUT}the movie right here with us.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Then, Doe came and spit out the{SAUT}third key.{PAGE}Fuuka-chan went to pick it up, and I was{SAUT}trying to contact you guys to tell you{SAUT}about it.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Dammit... That spongy sack of shit!",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "To think Doe would do such a thing...{SAUT}We had left our guard down ourselves.{PAGE}And on top of that, Doe's true identity{SAUT}has remained a mystery all this time...",
     "fr": ""
   },
@@ -62,12 +69,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "If Hikari-san's been kidnapped, then{SAUT}that seems like a strong possibility{SAUT}at this point...{PAGE}But none of us felt a shred of malice{SAUT}from him until now, and that especially{SAUT}bothers me.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Now that I think about it, he was{SAUT}staring at Hikari-chan a little too{SAUT}much, and...{PAGE}That type of look isn't normal at all.",
     "fr": ""
   },
@@ -80,6 +89,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "If he wants to be a mascot, he needs to{SAUT}be adorably mischievous like me, not{SAUT}some... some ruffian!{PAGE}He was disqualified from being a mascot{SAUT}the moment he kidnapped Hikarin!",
     "fr": ""
   },
@@ -92,6 +102,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Futaba-san...",
     "fr": ""
   },
@@ -104,12 +115,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Futaba... I can understand how you feel,{SAUT}but you should try to calm down.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "He's right. It's frightening, but we need{SAUT}to keep our wits about us now more{SAUT}than ever.",
     "fr": ""
   },
@@ -140,12 +153,14 @@
   {
     "id": "MSG_023",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "...He's got a point. Runnin' around in{SAUT}one big pack won't do us much good.",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Okay―we'll go look for Hikari-chan!{PAGE}Can you and your friends go and open{SAUT}the lock, {f 6 1 30 0 0 0}-kun?",
     "fr": ""
   },
@@ -158,12 +173,14 @@
   {
     "id": "MSG_026",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey! No griping!",
     "fr": ""
   },
   {
     "id": "MSG_027",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "We'll go search around the theater too.{SAUT}Good luck with the lock.",
     "fr": ""
   },

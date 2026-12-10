@@ -2,18 +2,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Is something on your mind?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes―why did Doe take Hikari-san into{SAUT}the movie now, of all times?{PAGE}I just can't think of a motive...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, he's obviously the one who locked{SAUT}us all up here, yeah?{PAGE}Since we keep changin' the movies and{SAUT}tryin' to get out, maybe he freaked out?",
     "fr": ""
   },
@@ -68,6 +71,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Yet he does nothing besides generating{SAUT}keys and playing different films...{PAGE}It's almost as if he's taunting us to try{SAUT}and change them.",
     "fr": ""
   },
@@ -80,36 +84,42 @@
   {
     "id": "MSG_014",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I'm one baffled bear! If I don't hold my{SAUT}head in place, it might start spinning!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hrgh... I-I'm passing on this convo too!{SAUT}This all makes no sense!",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "If we can't figure this out, then all we've{SAUT}gotta do is go ask him directly...{PAGE}To do that, we just have to keep going,{SAUT}right?",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Sheesh, you're always so―well, actually,{SAUT}you're right for once.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, no matter what we can't just leave{SAUT}Hikari alone with Doe like this!",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "True. We have to find her as quickly{SAUT}as possible!",
     "fr": ""
   }

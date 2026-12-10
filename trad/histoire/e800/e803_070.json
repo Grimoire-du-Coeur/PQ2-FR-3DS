@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "A macho enemy and a thrilling brawl!{PAGE}It was a rather sweaty―excuse me―heated{SAUT}screening, and it left me very satisfied.",
     "fr": ""
   },
@@ -20,12 +21,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "...And that's when we beat the{SAUT}ever-lovin' crap outta the Shadow!{PAGE}Whaddya think? It's a special attack I{SAUT}just thought up!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Yeeeah! That's perfect! Friggin' AMAZING!{PAGE}So, first I'll go, \"Raaah,\" and then...?",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like you two are getting along just{SAUT}fine now.",
     "fr": ""
   },

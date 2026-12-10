@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well done. You managed to defeat all{SAUT}eight Basalts.{PAGE}My palms were sweating so intensely,{SAUT}I nearly lost hold of both my popcorn{SAUT}and my cola...{PAGE}Watching Makoto and Haru steadfastly{SAUT}mow down their enemies was truly{SAUT}exhilarating.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Did we really mow them down...?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, with the way you two were{SAUT}kickin' ass and takin' names, I{SAUT}believe it.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, Makoto. You said you had{SAUT}something on your mind earlier.{SAUT}What was it?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I wasn't going to say anything, but since{SAUT}you already know this much...",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I see. So your eagerness stemmed from{SAUT}a desire to help everyone.",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha! But you're still super reliable!",
     "fr": ""
   },
@@ -104,12 +111,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed. You helped us as well.{PAGE}Besides, it's natural for friends to help{SAUT}one another. There's no need to repay{SAUT}us.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa... I'm proud of you, Inari.{SAUT}I thought you'd want payment more{SAUT}than anyone.",
     "fr": ""
   },
@@ -140,12 +149,14 @@
   {
     "id": "MSG_023",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah! Count me in!",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Likewise, we're glad to be here too.",
     "fr": ""
   },

@@ -288,8 +288,9 @@ def verifier_fichier(chemin: Path, trad: Path = commun.TRAD, base: list | None =
                 if champ == "locuteur" and a.get(champ) and n.get(champ):
                     # Le geste naturel : traduire le nom là où on le voit.
                     message = (f"« locuteur » garde le nom anglais du jeu : remettre « {a[champ]} », "
-                               "puis écrire le nom français juste en dessous, sur une seule réplique "
-                               "de la scène : \"locuteur_fr\": "
+                               "et écrire le nom français dans la case « locuteur_fr » qui est sous "
+                               "la première réplique de ce personnage (une seule fois suffit pour "
+                               "toute la scène) : \"locuteur_fr\": "
                                f"{json.dumps(n[champ], ensure_ascii=False)},")
                 remarques.append(Remarque("ERREUR", rel, ident, message,
                                           _ligne_du_champ(lignes, ident, champ)))

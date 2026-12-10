@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hold on, guys! I'm getting multiple{SAUT}strong readings from beyond that door!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huh!? Uhhh, just how strong are they?{SAUT}What should we do!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "...I've sensed this kind of reading before.{PAGE}It's similar to when we ran across{SAUT}{f 6 1 27 0 0 0}, or {f 6 1 12 0 0 0}'s{SAUT}team...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "So, does that mean {f 6 1 27 0 0 0}-san's{SAUT}companions are over there?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, that's concerning...{PAGE}Joker, what's your call? Regrouping{SAUT}before we head in there is always{SAUT}an option.",
     "fr": ""
   },

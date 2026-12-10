@@ -7,30 +7,35 @@
   {
     "id": "MSG_001",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "So, in order to leave this place, you{SAUT}believe we need to revise the contents{SAUT}of the movies shown in these theaters...{PAGE}Do I understand your explanation{SAUT}correctly?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yes, that's what we think so far.{PAGE}Based on the contents of the movie and{SAUT}its trailer, I believe its aim is to paint{SAUT}individuality in a negative light.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "So what you're sayin' is that we just{SAUT}hafta destroy their shitty way{SAUT}of thinking, right?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Also, we need to find our leader{SAUT}and Aigis-san.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "I don't get all this \"going inside movies\"{SAUT}and whatnot, but it looks like we don't{SAUT}have any time to waste discussing it...{PAGE}I'm really worried about our{SAUT}companions, too. I'm ready{SAUT}to let my fists lead the way!",
     "fr": ""
   },
@@ -43,12 +48,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Uh, um...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "What's the matter, Futaba-chan?",
     "fr": ""
   },
@@ -61,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What? You wanna come into the movie{SAUT}with us!?",
     "fr": ""
   },
@@ -79,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah, I get that... but isn't it kinda{SAUT}dangerous for your navigator to{SAUT}do something like that?",
     "fr": ""
   },
@@ -97,12 +106,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I see. She makes a valid point.{PAGE}Since this movie's world is controlled{SAUT}with electronics, having Futaba with us{SAUT}would be especially helpful.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "What's your call? Personally, I think{SAUT}she'd be fine, but it's up to you.",
     "fr": ""
   },
@@ -133,6 +144,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...You really want to go in there,{SAUT}Futaba-chan?",
     "fr": ""
   },
@@ -175,6 +187,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Be careful, everyone. Please don't do{SAUT}anything reckless...",
     "fr": ""
   },

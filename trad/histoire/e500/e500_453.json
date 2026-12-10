@@ -2,48 +2,56 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "The doors to the theaters are shining?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "A short moment ago, a change seems to{SAUT}have occurred to space and time...{PAGE}Each door is connected to one of your{SAUT}worlds.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "We will serve as your guides on your{SAUT}journeys back. Have no fear.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Y'know, now that we can go back an'{SAUT}all, it's kind of a bummer...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yeah. We wanted to get home so badly,{SAUT}but now I'm just feeling a bit sad.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "B-But, hey! If we want to meet again,{SAUT}won't we be able to?{PAGE}I mean, those blue doors we've been{SAUT}using are connected to all our different{SAUT}worlds, right!?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "O-Oh, I get it! So, we can just get in{SAUT}touch with Hikari and―",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Unfortunately, that will be impossible.",
     "fr": ""
   },
@@ -62,6 +70,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "So, we won't remember anything from{SAUT}this once we leave?",
     "fr": ""
   },
@@ -74,12 +83,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Seriously...?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "No... We're all going to forget each{SAUT}other?",
     "fr": ""
   },
@@ -104,6 +115,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Cease your whining, Inmate! Once you{SAUT}get back, we're returning to your{SAUT}rehabilitation immediately!",
     "fr": ""
   },
@@ -152,12 +164,14 @@
   {
     "id": "MSG_020",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Even if our memories from here are lost,{SAUT}our bond won't ever fade away.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Our meeting each other here's led to{SAUT}a whole new part of myself being born...{PAGE}And that part of me isn't going{SAUT}anywhere. I know it won't{SAUT}disappear.",
     "fr": ""
   },
@@ -176,6 +190,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "You mean the one we were drawing{SAUT}the maps in?{PAGE}So, that originally belonged to{SAUT}Hikari-san...",
     "fr": ""
   },
@@ -206,12 +221,14 @@
   {
     "id": "MSG_029",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Then you better be sure to take that{SAUT}notebook back with you.",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes, I believe it'll be vital to your{SAUT}efforts, Hikari-san.",
     "fr": ""
   },
@@ -235,6 +252,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You told us that life is like a movie,{SAUT}right?{PAGE}That means the time we've spent{SAUT}together is all part of your life―your{SAUT}movie!",
     "fr": ""
   },
@@ -247,30 +265,35 @@
   {
     "id": "MSG_035",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yep yep! I mean, everyone here is..",
     "fr": ""
   },
   {
     "id": "MSG_036",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "No matter where we may be...",
     "fr": ""
   },
   {
     "id": "MSG_037",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "No matter when it may be...",
     "fr": ""
   },
   {
     "id": "MSG_038",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "We will always be precious friends{SAUT}and companions to each other.",
     "fr": ""
   },
   {
     "id": "MSG_039",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf arf!",
     "fr": ""
   },
@@ -283,6 +306,7 @@
   {
     "id": "MSG_041",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I can't wait to watch it! It's a promise,{SAUT}okay?",
     "fr": ""
   },

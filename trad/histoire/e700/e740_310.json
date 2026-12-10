@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey, look at that... That's one helluva{SAUT}wicked axe it's luggin' around.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mmhm, and what a scary face it has...{SAUT}Could it be upset for some reason?{PAGE}We have Hikari-chan with us, so it{SAUT}would be best to try and avoid enemies{SAUT}who would give us trouble in a fight.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Then, what should we do now?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "N-No! ...We should go with a more solid{SAUT}plan this time.{PAGE}Why don't we ask Noir for advice, as our{SAUT}resident axe expert?",
     "fr": ""
   },
@@ -44,12 +48,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Well... axes have a rather short attack{SAUT}range, so it's best not to get too close.{PAGE}Also, an axe that large seems awfully{SAUT}heavy, so I doubt it can swing that{SAUT}continually―only one whack at a time.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I see... \"Don't approach it if possible,\"{SAUT}and, \"Time it well if you must approach{SAUT}it,\" seem to be the best tactics here.",
     "fr": ""
   },

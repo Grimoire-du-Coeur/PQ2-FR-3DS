@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Well, we're here! Man, this place{SAUT}screams sci-fi everywhere you look.{PAGE}So we gotta find an egg, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, look over there!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "The picture on the monitor changed?{SAUT}It's an arrow now.",
     "fr": ""
   },

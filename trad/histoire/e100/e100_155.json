@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "The hell is this? It sure is shiny...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It appears to be a segment of film...{SAUT}Its beauty really is quite stunning.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That may come into use somehow―why{SAUT}don't we take it with us?",
     "fr": ""
   }

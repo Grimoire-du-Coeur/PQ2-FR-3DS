@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "...However, {f 6 1 16 0 0 0}'s stomach truly{SAUT}knows no limit.{PAGE}Certainly, I believe his gastronomic{SAUT}capacity is far beyond that of{SAUT}ordinary humans...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "I wonder. You'll find my guest{SAUT}has quite an uncanny skill for it{SAUT}as well.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Yikes, sparks are flyin'. Are those{SAUT}two glaring at each other?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Well, it began innocently enough...{PAGE}They were discussing the capabilities{SAUT}of their respective guests, {f 6 1 16 0 0 0}{SAUT}and {f 6 1 13 0 0 0}...{PAGE}They could not agree on who was{SAUT}the more voracious eater, and now{SAUT}it's become quite an argument.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "How does this stuff happen...?{PAGE}Geez. If those two aren't even here,{SAUT}this is just gonna go on forever.",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_006",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "...I have a bad feeling about this.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. I'm starting to think we need{SAUT}an escape plan...",
     "fr": ""
   },
@@ -92,24 +99,28 @@
   {
     "id": "MSG_015",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yeah, it's like an all-you-can-eat{SAUT}contest. But what food do we even{SAUT}have around here?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You're not joining in, are you?",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Please don't complicate this further...{PAGE}Besides, do we even have that much{SAUT}food for them to eat?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "We have a lot of popcorn, but I'm{SAUT}not sure that's suitable for a{SAUT}competition like this...",
     "fr": ""
   },
@@ -122,6 +133,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "We... might have some cooking{SAUT}supplies.",
     "fr": ""
   },
@@ -152,6 +164,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oh... This is a sieve for a deep fryer.",
     "fr": ""
   },
@@ -164,6 +177,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "We wouldn't have the ingredients for{SAUT}that. All we've got is a ton of flour...",
     "fr": ""
   },
@@ -272,12 +286,14 @@
   {
     "id": "MSG_047",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa!",
     "fr": ""
   },
   {
     "id": "MSG_048",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "All we can eat!?",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Phew... We're finally back... No more{SAUT}carnivores, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "No, I'm not sensing any around here.{SAUT}Looks like we can fish in peace.",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "A big one, huh...? Okay, I'm ready.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oh? You're starting to sound like a{SAUT}real hunter. {PAGE}With this many, I bet we can{SAUT}legitimately grab the fish outta the{SAUT}water! Go! Hunters of the Jungle!",
     "fr": ""
   },
@@ -60,18 +64,21 @@
   {
     "id": "MSG_010",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "This'll be enough. Between the fish and{SAUT}the herbs, we should be able to make{SAUT}something decent.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, we have the ingredients and the{SAUT}cookware. The only thing left to do is{SAUT}cook.{PAGE}Now I'm getting hungry too. I wonder{SAUT}what he's gonna make!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "*chuckle* You know it'll be good if{SAUT}it's Shinjiro-senpai's cooking!{PAGE}Not only will it fill your stomach, but it'll{SAUT}also make you feel all fuzzy inside!",
     "fr": ""
   },
@@ -84,6 +91,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ohh? Are you blushing, Shinjiro-san?",
     "fr": ""
   },
@@ -102,6 +110,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This is it for me... I'm losing{SAUT}consciousness...",
     "fr": ""
   },
@@ -162,6 +171,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I can't stop drooling. Where's ours?",
     "fr": ""
   },
@@ -174,6 +184,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof! Woof!",
     "fr": ""
   },
@@ -192,6 +203,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Meow~! Shinjiro! I want some more{SAUT}too!",
     "fr": ""
   },
@@ -215,6 +227,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "You're putting too much praise on the{SAUT}food. It's Shinji you should be thanking.",
     "fr": ""
   },

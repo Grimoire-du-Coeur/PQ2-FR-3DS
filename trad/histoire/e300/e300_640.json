@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yessss! Now THAT'S a happy ending!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I feel like I'm tearing up... How was it{SAUT}for you, Hikari-chan?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Mm... That was nice. I think it really was{SAUT}a wonderful ending.",
     "fr": ""
   },
@@ -86,6 +89,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Doe",
+    "locuteur_fr": "",
     "en": "Ngh... Nnnngh!",
     "fr": ""
   },

@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Whoa, he's parrying all of Joker's{SAUT}attacks...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Now's not the time to be impressed.{SAUT}According to Oracle, there are more{SAUT}humans with strong powers here...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Energetic girl",
+    "locuteur_fr": "",
     "en": "Whoa, whoa, what's happening!?{SAUT}They're totally duking it out...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Menacing-looking boy",
+    "locuteur_fr": "",
     "en": "Holy shit―that masked guy's an equal{SAUT}match for Senpai!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Reserved girl",
+    "locuteur_fr": "",
     "en": "Huh? A masked―{PAGE}You're right! Those people are all{SAUT}dressed up! Are they trying to win{SAUT}some sort of costume contest?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Person in bear costume",
+    "locuteur_fr": "",
     "en": "HELLOOOO! Rise-chan's in serious{SAUT}trouble!{PAGE}I know we're all worried about Yosuke{SAUT}too, but there's no time for chatting{SAUT}like this!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Intelligent-looking boy",
+    "locuteur_fr": "",
     "en": "But, the current situation―how do we{SAUT}get this under control?",
     "fr": ""
   },
@@ -50,6 +57,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "What!? You're the one dressed weird!",
     "fr": ""
   },
@@ -62,6 +70,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You... know about Personas!?",
     "fr": ""
   },
@@ -74,12 +83,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Perhaps we could consider each other{SAUT}compatriots instead of enemies―we're{SAUT}Persona-users as well.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Composed boy",
+    "locuteur_fr": "",
     "en": "You're what!?",
     "fr": ""
   },
@@ -92,6 +103,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That doesn't shoot bullets. It's a mere{SAUT}model gun.",
     "fr": ""
   },
@@ -170,6 +182,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, why don't we all just chill out for{SAUT}a sec?",
     "fr": ""
   },
@@ -188,12 +201,14 @@
   {
     "id": "MSG_031",
     "locuteur": "Limp girl",
+    "locuteur_fr": "",
     "en": "*gasp* *gasp*",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "She's sweating buckets! And her face{SAUT}is so pale... Is she sick!?",
     "fr": ""
   },

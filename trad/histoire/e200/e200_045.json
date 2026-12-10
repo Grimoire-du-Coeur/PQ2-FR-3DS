@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Looks like everyone's on a roll.{SAUT}Let's keep it up!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right! Time to continue{SAUT}exploring!",
     "fr": ""
   }

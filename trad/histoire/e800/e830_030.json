@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "There's two warp spots here!{SAUT}Which one do we take?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Hmm... This is the first actual fork{SAUT}in the road we've encountered.{PAGE}If we guess wrong here, it could{SAUT}significantly slow down our{SAUT}efforts.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Uhh, what about that paperback{SAUT}there? What did it say?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No, it was \"GROW.\" I'm pretty sure{SAUT}there weren't any extra L's in there.",
     "fr": ""
   },
@@ -50,18 +54,21 @@
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You actually have a tongue in there...?{SAUT}That's news to me.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That's right, it was \"GROW.\"{SAUT}Like a plant growing larger. Or a{SAUT}person maturing, I suppose.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Man, that's how you say it? I thought{SAUT}it rhymed with \"chow.\"",
     "fr": ""
   },
@@ -92,6 +99,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Crow, huh? Wasn't that Akechi-san's{SAUT}codename?",
     "fr": ""
   },
@@ -104,18 +112,21 @@
   {
     "id": "MSG_017",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* It takes guts to deliver a pun{SAUT}that bad with that kind of{SAUT}enthusiasm.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey, you're not gonna join the{SAUT}conversation?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well well, a chat with Aragaki-kun!{SAUT}This is rare.{PAGE}I'm still fairly new to the group, and{SAUT}I'm not good with crowds, so I prefer{SAUT}to keep my distance.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Ah, just as I thought... We can reach{SAUT}the tree trunks from this side.{PAGE}It may be best to chop these into smaller{SAUT}pieces and get them out of our way.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "We would need some kind of axe for{SAUT}that. Thankfully, we don't absolutely{SAUT}need to open this path up―",
     "fr": ""
   },
   {
     "id": "MSG_001_05",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh―! If you need an axe, why not just{SAUT}leave it to me?",
     "fr": ""
   },
@@ -44,12 +47,14 @@
   {
     "id": "MSG_005_02",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wh-Whoa... Holy cow, Noir! How...{SAUT}How are you twirling while doing that!?",
     "fr": ""
   },
   {
     "id": "MSG_005_04",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Wooooow! She's totally splendiferous!",
     "fr": ""
   },
@@ -74,6 +79,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Aw, it was nothin'!",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_009_04",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "All YOU did was watch! Sheesh...",
     "fr": ""
   },

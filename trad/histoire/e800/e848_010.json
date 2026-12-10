@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "These special screenings have been{SAUT}one masterpiece after another...",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* Well, I suppose we have{SAUT}completed a fair number of them.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ah, then... another task that calls{SAUT}for a specific cast.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Man, this lady won't take no{SAUT}for an answer.",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "So, does {f 6 1 29 0 0 0}-kun have to fight{SAUT}this one too?",
     "fr": ""
   },
@@ -80,6 +85,7 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Me...?",
     "fr": ""
   },

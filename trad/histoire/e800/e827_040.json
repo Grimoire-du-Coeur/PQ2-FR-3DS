@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "One more to go.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "The all-you-can-eat donut feast is{SAUT}almost upon us!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "There should be more Treasure Spots!{SAUT}Keep looking for more!",
     "fr": ""
   }

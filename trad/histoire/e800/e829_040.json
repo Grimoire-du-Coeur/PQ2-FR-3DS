@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "You've defeated the almighty{SAUT}Tyranniqueen! Good work, warriors!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Heh! Take that, shitbag! I don't wanna{SAUT}see your ugly face here ever again!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "You can't say it like that, Kanji-san.{SAUT}Heroes don't curse like that.{PAGE}Try to have some finesse.",
     "fr": ""
   },
@@ -56,6 +59,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I'm not sure what's going on, but it{SAUT}looks like we're all done here. Let's head{SAUT}back.",
     "fr": ""
   }

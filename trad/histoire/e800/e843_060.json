@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Huh? Is this a dead end?{SAUT}Then that means we're done!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "H-Hey, wait a sec. What if this{SAUT}goal is a trap...?{PAGE}Is the floor gonna open up and{SAUT}drop us down a spike pit or{SAUT}something...?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Sonorous voice",
+    "locuteur_fr": "",
     "en": "Well done, everyone. You have{SAUT}reached the goal.",
     "fr": ""
   },
@@ -118,24 +121,28 @@
   {
     "id": "MSG_020",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ugh. That's the first thing out of{SAUT}your mouth? We need to find a cart{SAUT}to push YOU under.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Sheesh, I've had tests that were{SAUT}easier than those two measly{SAUT}questions!",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "They were rather thought-provoking.{PAGE}Plus, we got a glimpse of the way{SAUT}Joker thinks. I quite enjoyed that.",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like that's the end of it.{SAUT}It's about time we headed back.",
     "fr": ""
   }

@@ -2,36 +2,42 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Sweet, it unlocked!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "To think, it would truly work!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Heheh! You see―just as we suspected!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "So, does that mean our captor is that{SAUT}being you call Doe, since he had{SAUT}the key?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "We don't know if he's acting alone or{SAUT}not, but there's no mistake that he's{SAUT}involved in some way.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "But then, why would he present us with{SAUT}the key?{PAGE}He looked like he was in pain, too...{SAUT}I'm totally lost here.",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "All that \"Nnghhh\" business was creepy,{SAUT}too... I feel like he'll blow up if we piss{SAUT}him off. Then, it's game over for us.",
     "fr": ""
   },
@@ -104,6 +111,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Are there any other movies being shown{SAUT}in the theater?",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...Huh?",
     "fr": ""
   },
@@ -182,6 +191,7 @@
   {
     "id": "MSG_031",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You've been alone ever since you{SAUT}awoke―I can understand why you{SAUT}feel uneasy...{PAGE}But, don't worry! You've got Nagi-san{SAUT}and us with you now.",
     "fr": ""
   },
@@ -212,12 +222,14 @@
   {
     "id": "MSG_036",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm!?",
     "fr": ""
   },
   {
     "id": "MSG_037",
     "locuteur": "Theater intercom",
+    "locuteur_fr": "",
     "en": "We have an announcement for{SAUT}our customers.{PAGE}A new movie will begin showing in{SAUT}Theater 2 momentarily. I repeat...",
     "fr": ""
   },

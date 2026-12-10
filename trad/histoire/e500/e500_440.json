@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "What? The theaters are fading away?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Maybe everyone's returning to reality...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Hey, if this keeps up, isn't Hikari-chan's{SAUT}movie theater going to disappear too!?  ",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "We should get back there right away!",
     "fr": ""
   }

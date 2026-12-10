@@ -2,24 +2,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ah... Quite a different atmosphere from{SAUT}the previous film.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "This one seems to be a sci-fi movie―but,{SAUT}that trailer left a rather bad aftertaste.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Bein' different's evil, huh? What bullshit!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "So, individuality is inexcusable...",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Say, Hikari-san: what are your feelings{SAUT}on this movie so far?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "That robot's being treated so badly...{SAUT}all for being different... Even being{SAUT}called \"evil\"...{PAGE}If it just tried to be the same as everyone{SAUT}else... couldn't it avoid all that trouble?",
     "fr": ""
   },
@@ -56,12 +62,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ohhh nooo... Everybody has to be{SAUT}the same...{PAGE}Then, why do I exist as Teddie instead?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Teddie...",
     "fr": ""
   },
@@ -74,6 +82,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "He's got the right idea! Teddie is Teddie,{SAUT}and I'm me―just like it should be.",
     "fr": ""
   },
@@ -104,18 +113,21 @@
   {
     "id": "MSG_019",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Aaaaalright! Let's get up in that movie!{PAGE}The sooner we change it, the sooner{SAUT}we're outta here! It's time to revise{SAUT}this crappy plot!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Right! And, if we do that, Hikari may{SAUT}not feel so confused about her feelings{SAUT}either.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hang on, everyone! There's something{SAUT}you should hear before we jump into{SAUT}the movie...{PAGE}The main robot in that trailer was{SAUT}familiar to me―the same goes for{SAUT}the title, too.",
     "fr": ""
   },
@@ -140,6 +152,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "The movie trailer pronounced the title{SAUT}as \"A-I-gis,\" but you pronounced it as{SAUT}\"AI-gis\"?{PAGE}So, the \"AI\" part stands for artificial{SAUT}intelligence, but the \"GIS\" part...",
     "fr": ""
   },
@@ -158,6 +171,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, this is really taking a turn{SAUT}for the strange.",
     "fr": ""
   },
@@ -212,6 +226,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "So, what we've determined thus far is,{SAUT}someone we know has been cast into{SAUT}this movie as well.",
     "fr": ""
   },
@@ -224,6 +239,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, maybe third time's the charm and{SAUT}{f 6 1 27 0 0 0}-chan's companions are{SAUT}in this one, right?",
     "fr": ""
   },
@@ -248,12 +264,14 @@
   {
     "id": "MSG_043",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "...Theo. Your guest wishes to reconvene{SAUT}with her companions most earnestly.{PAGE}During times such as these―*munch{SAUT}munch* What do you believe would be{SAUT}the best course to take?",
     "fr": ""
   },
   {
     "id": "MSG_044",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "We'll just have to watch over her.{SAUT}That's all we can do...",
     "fr": ""
   },

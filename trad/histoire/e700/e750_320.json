@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Meow!? I-It moved!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa there, folks!{PAGE}That thing's {f 0 1 2}copying your movement{f 0 1 0}!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh!? Whaddaya mean, \"copy\"? It's{SAUT}doin' the opposite of us!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well actually, that's not true.{PAGE}The point-of-view has been reversed,{SAUT}not the direction. For example, if it{SAUT}faces us, and we move to the right...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ohhh, I see―it'll look like it moved left! ",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uhhh...",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Indeed. All we must do is consider its{SAUT}movement as we proceed onward.{SAUT}You have the lead, Joker.",
     "fr": ""
   }

@@ -2,12 +2,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "How about it? Did you come up with{SAUT}a regimen for Chie and Akihiko?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well, the thing is... I can't actually find{SAUT}any weaknesses in either of them...",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Coach! Is something wrong?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "You see anything missing in our{SAUT}performance? Don't hesitate―{SAUT}just tell me straight.",
     "fr": ""
   },
@@ -146,6 +150,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Sorry to interrupt, but I'm detecting{SAUT}a lot of Shadows gathering up.{PAGE}You guys better skedaddle.",
     "fr": ""
   },

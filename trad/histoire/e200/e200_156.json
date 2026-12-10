@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "*sigh* Well, listen up. I'm gonna{SAUT}explain this once...{PAGE}I'll help you connect with \"worlds that{SAUT}aren't here.\" There are people just like{SAUT}you in those.{PAGE}And when I say just like you, they're{SAUT}trapped in their worlds as well.{PAGE}It's called \"StreetPass.\" I'm pretty sure{SAUT}they'll help you out in some way.",
     "fr": ""
   },
@@ -19,12 +20,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, I gotcha. We'll leave all that to you,{SAUT}then.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "*chuckle* You've grown quite{SAUT}accustomed to providing such{SAUT}explanations...{PAGE}All that's left for you now is to improve{SAUT}your poetry―",
     "fr": ""
   },
@@ -67,6 +70,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "It's grown pretty obvious by now, but{SAUT}Margaret's quite the sadist, isn't she?",
     "fr": ""
   },
@@ -79,12 +83,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wow, she's like an open book! She's{SAUT}the easiest to read!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I wonder whether it's human nature or{SAUT}my phantom thief side that makes me{SAUT}wanna check those out even more now...",
     "fr": ""
   },
@@ -97,6 +103,7 @@
   {
     "id": "MSG_015",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Right, thanks.{PAGE}, let's be grateful for their{SAUT}help and come back when we need it.",
     "fr": ""
   }

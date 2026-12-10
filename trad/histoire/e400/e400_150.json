@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Was that... Could that have actually{SAUT}happened to Hikari in the past?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yeah. I heard the words \"class{SAUT}assembly,\" so it must've been back{SAUT}when she was in elementary school.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "What's right, and what's wrong, huh?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It is indeed difficult to judge what is{SAUT}right or wrong when you lack definite{SAUT}rules...{PAGE}But, that situation just now―that was{SAUT}no different from a dictatorship.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What the teacher says is absolute, eh?{SAUT}No effin' way I'm buyin' THAT one!",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Elementary school Hikari",
+    "locuteur_fr": "",
     "en": "Teachers aren't allies of the weak.{SAUT}There are no such things as heroes...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Oh, is that Hikari-san from the past?",
     "fr": ""
   },
@@ -56,36 +63,42 @@
   {
     "id": "MSG_008",
     "locuteur": "Hikari?",
+    "locuteur_fr": "",
     "en": "...That's right. My teacher wasn't a hero{SAUT}at all.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Wait, what the―Another Hikari-chan?{SAUT}Is she the real one!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There's no question―that one's real! ",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hikarin, you're safe! I'm going to{SAUT}rescue you this instant!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Just wait a sec. Both of them are acting{SAUT}sorta weird...",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Why did you defy the teacher? You knew{SAUT}you'd only get in more trouble...",
     "fr": ""
   },
@@ -104,6 +117,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Elementary teacher",
+    "locuteur_fr": "",
     "en": "Hikari-san... Are you still defying me!?",
     "fr": ""
   },
@@ -140,12 +154,14 @@
   {
     "id": "MSG_022",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hikari-chan! Look out!",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Tch, we gotta save her!",
     "fr": ""
   }

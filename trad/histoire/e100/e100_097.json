@@ -7,30 +7,35 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "M-My hand!?{PAGE}My hand, like, went INTO the screen!{PAGE}That really happened, right!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "This is absolutely unbelievable...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hold on a sec. If Makoto and Haru were{SAUT}with us inside the movie earlier...{PAGE}Does that mean we left them behind{SAUT}in that place on the other side of the{SAUT}screen?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "I'm afraid that appears to be the case...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Basically, if we wanted to rescue them,{SAUT}our only option is to go back inside{SAUT}the film.",
     "fr": ""
   },
@@ -49,12 +54,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right, then let's get to―Wait, are we{SAUT}supposed to just... jump in?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Oh―Nagi-san...",
     "fr": ""
   },
@@ -102,6 +109,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "...Hikari?",
     "fr": ""
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Graceful woman",
+    "locuteur_fr": "",
     "en": "Would you please stop that? You're{SAUT}frightening Hikari-san...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "They're... not enemies?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Seems as much.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...A cat?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "We apologize for startling you two.{SAUT}And, you are...?",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "A curator!? So, this theater isn't really{SAUT}abandoned!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Could it be... that you've all been{SAUT}trapped here as well?",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "U-Uhhh... Um... I―U-Um...",
     "fr": ""
   },
@@ -134,6 +142,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I could if I had some supplies.",
     "fr": ""
   },

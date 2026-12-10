@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf! Woof, woof!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Look, more bones! We're really making{SAUT}progress, huh?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, thanks to Koromaru-kun. All right,{SAUT}it looks like it's my turn.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "What!? Is it finally time for the{SAUT}face-off!?",
     "fr": ""
   },
@@ -80,6 +84,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wow, Crow and Koro-chan make a{SAUT}pretty good team.{PAGE}Okay then, we're heading east!",
     "fr": ""
   }

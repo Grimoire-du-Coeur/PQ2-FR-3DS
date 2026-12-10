@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "The wind's suddenly grown quite strong{SAUT}around here.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Isn't this some kind of wind tunnel?{SAUT}Maybe it's because there are so many{SAUT}big buildings around here...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ack... Can we pick up the pace? The{SAUT}wind's too strong―it's messing up{SAUT}my hair...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "*gasp* Ladies first! Please, go right{SAUT}ahead!",
     "fr": ""
   },

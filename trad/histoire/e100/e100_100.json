@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...The concession stand?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Would the merchandise here be of any{SAUT}use to you?{PAGE}Since the anomaly occurred, the stock{SAUT}here appears to have changed quite{SAUT}a bit...",
     "fr": ""
   },
@@ -19,24 +21,28 @@
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wow! This'll be really helpful, don't you{SAUT}think?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, definitely. We should prep here{SAUT}before heading into the movie...{PAGE}After all, we could get attacked by those{SAUT}weird guys again.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "The cops are one thing, but that huge{SAUT}one―what the hell was with that giant{SAUT}birdlike thing?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "\"Giant birdlike thing\" is gonna be too{SAUT}much effort to say every time you're{SAUT}near one. Rename it.",
     "fr": ""
   },
@@ -187,6 +193,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "But why were we being pursued in the{SAUT}first place?",
     "fr": ""
   },
@@ -301,6 +308,7 @@
   {
     "id": "MSG_049",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "You're really going in there... Even{SAUT}though it's dangerous...",
     "fr": ""
   },

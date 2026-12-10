@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh! This hole is so deep... I can't even{SAUT}see the bottom.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "This would be awfully dangerous to{SAUT}fall into―Whoa... Just looking into it{SAUT}is making me sorta dizzy...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ooh, are you trying to say, \"I hope{SAUT}nobody comes along and accidentally{SAUT}pushes me from behind\"? Wink wink?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Um, more importantly... Please take{SAUT}a look at this.",
     "fr": ""
   },
@@ -50,18 +54,21 @@
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Nose?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Aaaand... Teddie?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Nose?",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "We're done with that joke already,{SAUT}dammit!{PAGE}And you've got nothin' to do with this,{SAUT}Teddie! Get outta here!",
     "fr": ""
   },

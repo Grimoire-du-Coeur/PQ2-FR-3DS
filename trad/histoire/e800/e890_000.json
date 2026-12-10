@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Everyone, I apologize deeply for the{SAUT}long wait.{PAGE}I've studied that film you discovered,{SAUT}and come up with some theories.",
     "fr": ""
   },
@@ -44,6 +45,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hmm... That seems like a bit of a{SAUT}reach to me, but let's suppose this{SAUT}film actually is a \"key\" to his power.",
     "fr": ""
   },
@@ -68,6 +70,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Th-That's enough, Sister!",
     "fr": ""
   },
@@ -80,6 +83,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "The hell kinda PTSD is that...?{SAUT}What did she do to you, man?",
     "fr": ""
   },
@@ -170,6 +174,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "How is fighting Theodore going to{SAUT}solve anything?",
     "fr": ""
   },
@@ -188,6 +193,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa, Zabby's hyped.",
     "fr": ""
   },

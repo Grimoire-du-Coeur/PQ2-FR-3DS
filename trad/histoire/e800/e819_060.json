@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All riiight, the fight's over! That's{SAUT}back-to-back wins for us!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Heheheh. Nothing like a little action{SAUT}before swooping in for the win! Talk{SAUT}about a happy ending.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Man, we rock! All that's left is to roll{SAUT}some emotional end credits and make{SAUT}our triumphant return!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I wonder if the twins were watching?{SAUT}Hopefully, they enjoyed the show.",
     "fr": ""
   }

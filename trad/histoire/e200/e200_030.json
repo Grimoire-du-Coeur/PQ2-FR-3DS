@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoooa, this is amazing! Where{SAUT}are we!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "It looks just like the movie trailer we{SAUT}saw earlier. I've never seen any of these{SAUT}plants before... They're incredible!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "This is like a real jungle... I swear, some{SAUT}ferocious dinosaur could pop out{SAUT}at any moment.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "In \"Kamoshidaman,\" the characters{SAUT}that were in the trailer appeared just{SAUT}as we saw them...{PAGE}It naturally follows that dinosaurs will{SAUT}appear in this movie.",
     "fr": ""
   },
@@ -32,12 +36,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Seriously. Well, it can't be helped{SAUT}if one shows up.{PAGE}Let's just be sure to move with caution{SAUT}and stay on guard to deal with anything{SAUT}that could happen.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What!? Are you planning on chasing{SAUT}down dinosaurs or something?{SAUT}Seriously, please don't...",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...By the way, I know we intend to{SAUT}change this movie, but what exactly{SAUT}are we supposed to do here?",
     "fr": ""
   },
@@ -128,6 +135,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm... Seems like this place gets pretty{SAUT}complicated the further in you go...{PAGE}Joker―make sure you keep up the map{SAUT}drawing, just in case something comes{SAUT}up!",
     "fr": ""
   }

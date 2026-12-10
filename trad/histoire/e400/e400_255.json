@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "This again... Was that another one of{SAUT}Hikari's memories?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "It certainly fits the pattern.{PAGE}The Hikari-san in that clip was the{SAUT}same one from the musical again.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "But those aren't the same as the musicals{SAUT}though... they're more of an ordinary{SAUT}slice-of-life kinda thing.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "They feel like my memories...{SAUT}Really precious ones...{PAGE}But, I can't remember...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Hikari-chan...",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Right―you've got us by your side too.{SAUT}Let's go.",
     "fr": ""
   }

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Joker! It's too dangerous to go that way.{SAUT}Let's focus on escaping.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes, it would be best for us to retreat.",
     "fr": ""
   }

@@ -2,6 +2,7 @@
   {
     "id": "WSHOP_HELLO_NAGI_0",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Oh my, you're here.",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "WSHOP_HELLO_THEODORE_0",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Hello and welcome.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf arf!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "It seems we are close to the missing{SAUT}part.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "It's in this room, then. Let's keep{SAUT}searching!",
     "fr": ""
   }

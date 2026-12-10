@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "That looks like one helluva dangerous{SAUT}gate...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, my phantom thief intuition is{SAUT}screaming \"DANGER\" right now.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Please, wait a moment. I believe it'd be{SAUT}best not to touch it so carelessly.",
     "fr": ""
   },
@@ -38,18 +41,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "Oh! I know what that is!{PAGE}It's a machine for trapping carnivores.{SAUT}{f 0 1 2}If you touch it, you get a super-shock{f 0 1 0}!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? Does that mean there's an electric{SAUT}current running through it?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait a sec―if this is for big, scary{SAUT}dinosaurs, then wouldn't it be extra{SAUT}bad if a human touched it!?",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Do you know how to bypass this?",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "So, all we gotta do is pass through it{SAUT}while it's still off?",
     "fr": ""
   },

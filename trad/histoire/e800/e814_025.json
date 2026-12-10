@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, I just remembered. Did you happen{SAUT}to see any places covered in vines{SAUT}around here?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You mean those doors with the vines{SAUT}up top?{PAGE}If that's what you're talking about,{SAUT}I saw plenty of those when I was{SAUT}separated from you guys.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Wow, Noir, I didn't know you knew so{SAUT}much about plants.",
     "fr": ""
   },
@@ -32,24 +35,28 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "It is amazing, though. She's always{SAUT}getting herself covered in mud taking{SAUT}care of the school's flower beds.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Not only that, but she's been growing{SAUT}her own vegetable garden as well.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "She grows her own vegetable garden...?{SAUT}I'd like to hear more about that{SAUT}sometime.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Y'know, she don't seem like the{SAUT}daughter of a big company president.",
     "fr": ""
   },
@@ -62,6 +69,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Such a beautiful and kind-hearted girl...{SAUT}Her compassion is truly moving!",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "There's something to the northeast!{SAUT}I'm surprised you guys noticed.",
     "fr": ""
   },

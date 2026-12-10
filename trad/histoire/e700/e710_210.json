@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? What's that?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, it looks like something's shining...",
     "fr": ""
   },
@@ -32,12 +34,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "He ain't listenin' at all!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Fox is useless once he gets like{SAUT}this. Just ignore what he says.{PAGE}But―more importantly! It looks like{SAUT}there's something unusual there.{SAUT}Check it out, Joker!",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Dude―who turned out the lights!?",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Tch, is this some kinda trap!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Exam system AI",
+    "locuteur_fr": "",
     "en": "UNITS TK-00, 01. UNITS YS-02, 05, 07.{PAGE}UNITS IW-02, 03, 09. UNIT UIY-2249.{PAGE}BEGINNING THE \"POWER\" EXAM.{SAUT}PLEASE CARRY ONE FULL TON TO{SAUT}THE SPECIFIED LOCATION.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wha―ONE TON!? We've gotta carry{SAUT}1000 effin' kilograms!?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "What kind of place is this!? And what's{SAUT}with that \"disposed of\" part!?",
     "fr": ""
   },
@@ -56,12 +61,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Oh, a scale...{PAGE}So, we just gotta carry those boxes over{SAUT}there and make the weight add up to{SAUT}one ton.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Heh, piece of cake! If we haul multiple{SAUT}boxes in each trip, this'll be over in―{PAGE}Hold up, this shit's heavy! How many{SAUT}kilograms are these things, anyway!?",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Guh... I'm not too confident about{SAUT}carrying 40 kg at once...",
     "fr": ""
   },
@@ -116,6 +124,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "I AM SORRY, BUT MY MAXIMUM LIFT{SAUT}CAPACITY IS 20 kg.",
     "fr": ""
   },
@@ -618,12 +627,14 @@
   {
     "id": "MSG_104",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Great job, partner! Another right{SAUT}answer!",
     "fr": ""
   },
   {
     "id": "MSG_105",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Cheering us on is fine and all, but you{SAUT}need to contribute too, Hanamura-kun.{SAUT}You haven't answered yet.",
     "fr": ""
   },
@@ -636,12 +647,14 @@
   {
     "id": "MSG_107",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I'm counting on you, Yosuke. Let's all{SAUT}get through this together.",
     "fr": ""
   },
   {
     "id": "MSG_108",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Right―you can do this!",
     "fr": ""
   },
@@ -653,36 +666,42 @@
   {
     "id": "MSG_110",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I'll go first, so―everyone, just follow{SAUT}my lead!",
     "fr": ""
   },
   {
     "id": "MSG_111",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Right! I'll do my best!",
     "fr": ""
   },
   {
     "id": "MSG_112",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Yeah, me too!",
     "fr": ""
   },
   {
     "id": "MSG_113",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wow, {f 6 1 27 0 0 0}-chan's really{SAUT}doing a great job.",
     "fr": ""
   },
   {
     "id": "MSG_114",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Yeah, she's a natural leader.",
     "fr": ""
   },
   {
     "id": "MSG_115",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   }

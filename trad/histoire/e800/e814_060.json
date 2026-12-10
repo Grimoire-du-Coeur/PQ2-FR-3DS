@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "We're back with some herbs. Hang on{SAUT}just little bit longer, okay?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Young herbivore",
+    "locuteur_fr": "",
     "en": "*whimper*",
     "fr": ""
   },
@@ -19,6 +21,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "There we go. He should feel better soon.",
     "fr": ""
   },
@@ -43,12 +46,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "When did you name him!?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I still don't see his mother though.{PAGE}We could ask Margaret to look after{SAUT}him, but...",
     "fr": ""
   },
@@ -73,12 +78,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, wait a sec! That voice...",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It's faint, but I hear it as well. Could it{SAUT}be...",
     "fr": ""
   },
@@ -91,12 +98,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Mother herbivore",
+    "locuteur_fr": "",
     "en": "Rrrr!",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That must be his mother... I'm glad they{SAUT}found each other.",
     "fr": ""
   },
@@ -241,6 +250,7 @@
   {
     "id": "MSG_040",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Guess that's it for now. Let's head back.",
     "fr": ""
   }

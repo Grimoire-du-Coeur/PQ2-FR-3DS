@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Oh! I'm sensing some water close by.{SAUT}You guys are almost there!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, are we really gonna find one of{SAUT}those ammonite things here? They lived{SAUT}in the ocean, didn't they?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That's right. Supposedly, ammonites{SAUT}lived at the bottom of the ocean.{PAGE}It's been said that fossils have been{SAUT}found in rivers and lakes that were{SAUT}once a part of the ocean.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ahh. We'll be able to dig up the ancient{SAUT}world with our own hands... This will{SAUT}surely arouse my creativity!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Um... Is Fox always like this?",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Actually, he's not so bad right now.{PAGE}I mean, the other day he wanted to{SAUT}hike Mt. Fuji just so he could paint the{SAUT}sunrise.",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yeah... At least we were able to stop him{SAUT}from going up there in just his uniform.",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Doesn't know how to hold himself back,{SAUT}huh...? Honestly, I'm a little jealous.",
     "fr": ""
   },

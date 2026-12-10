@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "There's another arrow! It's pointing{SAUT}right!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Got it, Panther! Hard to starboard!",
     "fr": ""
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh... It's stopped moving.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Hey, are we gonna be okay? It's so dark,{SAUT}I can't see a thing!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Exam system AI",
+    "locuteur_fr": "",
     "en": "UNITS TK-00, 02, 04, 07. UNIT YS-03.{PAGE}UNITS IW-01, 07, 08. UNIT UIY-2249.{PAGE}BEGINNING THE \"ADAPTATION\" TEST.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This doesn't seem to be a trap, but what{SAUT}exactly do they intend for us to do in{SAUT}this darkness?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Huh? There's a metal beam spanning{SAUT}over some massive blast furnace...",
     "fr": ""
   },
@@ -44,18 +49,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait―\"disposed of \"!?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Well, if we can't adapt, we'll end up{SAUT}in the blast furnace―that sure is one{SAUT}way to dispose of something...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "THAT IS HOW DISPOSAL WORKS HERE.{SAUT}ANY ROBOT WITH A FATAL ERROR IS{SAUT}IMMEDIATELY SCRAPPED.",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
@@ -699,36 +708,42 @@
   {
     "id": "MSG_116",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Now that I think about it, wouldn't this{SAUT}be easier if we just put ourselves on{SAUT}the scale?",
     "fr": ""
   },
   {
     "id": "MSG_117",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Now that's our Sensei for you! I've been{SAUT}thinking the same thing this entire time!",
     "fr": ""
   },
   {
     "id": "MSG_118",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Don't gimme that bullshit! You looked{SAUT}like you were wetting your suit until like{SAUT}three seconds ago!",
     "fr": ""
   },
   {
     "id": "MSG_119",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Heh... That's pretty good.",
     "fr": ""
   },
   {
     "id": "MSG_120",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey, quit wastin' time chuckling at{SAUT}frivolous shit and line up for the scale!",
     "fr": ""
   },
   {
     "id": "MSG_121",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ah―Hang on! Can we, uh... not hop on{SAUT}there one at a time? Please!?",
     "fr": ""
   },
@@ -740,24 +755,28 @@
   {
     "id": "MSG_123",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Excellent, Mona, another right answer.{SAUT}You're the last one, Hanamura-kun.",
     "fr": ""
   },
   {
     "id": "MSG_124",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "R-Right... Time to flex my skills as{SAUT}chief of operations!",
     "fr": ""
   },
   {
     "id": "MSG_125",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Just calm down, Yosuke-kun. You'll be{SAUT}fine if you think it through.",
     "fr": ""
   },
   {
     "id": "MSG_126",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "-san's right―focus on{SAUT}maintaining your cool.",
     "fr": ""
   },
@@ -770,12 +789,14 @@
   {
     "id": "MSG_128",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ah... She's quite good at this, isn't she?",
     "fr": ""
   },
   {
     "id": "MSG_129",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Yes, she's holding us together well.{SAUT}I can tell she's a natural leader.",
     "fr": ""
   }

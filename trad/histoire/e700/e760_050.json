@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, can't go this way. Guess we'll just{SAUT}hafta―",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "How magnificent... The shape and{SAUT}smoothness... You couldn't possibly{SAUT}recreate such natural beauty!",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, yo! Couldn't we take this back{SAUT}with us and get it made into a{SAUT}weapon?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, dinosaur bone weapons would be{SAUT}a dream come true!",
     "fr": ""
   },
@@ -44,12 +48,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Weapons made from bones, hm...?{SAUT}You don't really see those outside of{SAUT}movies, so that could be interesting.{PAGE}But I'd be a bit worried about how{SAUT}brittle they are. These bones seem to be{SAUT}rather weathered after all.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. It's unfortunate, but they're{SAUT}probably not suited for any kind of{SAUT}combat.",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hey, me too! I'll take meat over bones{SAUT}any day! Waaay more important!",
     "fr": ""
   },
@@ -92,12 +99,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Wait, don't tell me you want to try{SAUT}eating some!?",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I'd like to try some as well. I imagine{SAUT}it'd be both filling and energizing.",
     "fr": ""
   },
@@ -110,6 +119,7 @@
   {
     "id": "MSG_017",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I'm also curious about how it tastes.{SAUT}I call dibs on the drumsticks!",
     "fr": ""
   },
@@ -122,6 +132,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Hmm, I was a little curious myself, but{SAUT}I believe I'd be hesitant to actually take{SAUT}a bite...",
     "fr": ""
   },
@@ -158,6 +169,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "So is yours...",
     "fr": ""
   }

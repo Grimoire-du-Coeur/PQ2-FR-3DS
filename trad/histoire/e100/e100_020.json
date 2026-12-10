@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wh-Where the hell are we!? It was a{SAUT}whole, entire city just a second ago!",
     "fr": "O-On est où, bordel !? Y avait une{SAUT}ville entière il y a une seconde !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Look, there's some kind of screen.",
     "fr": "Regardez, on dirait une sorte d'écran."
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Is this... a movie theater?",
     "fr": "C'est... une salle de ciné ?"
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Why are we the only ones here?{SAUT}It's kind of creepy...",
     "fr": "Pourquoi on est les seuls ici ?{SAUT}C'est flippant..."
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hmm... I genuinely have no clue{SAUT}what's going on.{PAGE}First we were in Mementos, then we{SAUT}ended up in some city... Now, a movie{SAUT}theater?",
     "fr": "Hmm... J'ignore ce qui nous arrive.{PAGE}Au départ, nous étions dans Mementos,{SAUT}puis dans une sorte de ville...{SAUT}Et maintenant, dans un cinéma ?"
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Although, it seems we can't use{SAUT}the Meta-Nav in here, either...{PAGE}We seem to be somewhere different{SAUT}from that city―but still in a bizarre{SAUT}situation...",
     "fr": "Cela dit, il semblerait que le Meta-Nav{SAUT}soit inutilisable ici aussi...{PAGE}Nous avons certes quitté cette ville,{SAUT}mais notre situation est toujours{SAUT}aussi bizarre..."
   },

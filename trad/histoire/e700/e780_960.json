@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Ah, so you're here...",
     "fr": ""
   },
@@ -13,6 +14,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "...Are you looking for Marie? She's{SAUT}conducting an errand for Margaret...",
     "fr": ""
   },
@@ -24,6 +26,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "\"The Seven Deadly Sins\"",
     "fr": ""
   },
@@ -53,6 +56,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "...That's quite enough. You're going to{SAUT}redden your complexion, Lonely Lucifer.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Boy with earphones",
+    "locuteur_fr": "",
     "en": "So, this is the theater... I can't believe{SAUT}we were just inside a movie.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Right? I finally got to make my silver{SAUT}screen debut!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm glad they found you in time...",
     "fr": ""
   },
@@ -68,30 +71,35 @@
   {
     "id": "MSG_012",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Just as Mitsuru-senpai suspected, she{SAUT}seems to only be temporarily down.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Futaba, could you lend a hand there?{SAUT}You're good at techy stuff like that,{SAUT}right?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well, I've got hacking skills, but I'm no{SAUT}mechanic...{PAGE}But! I'll do what I can―lemme take{SAUT}a gander.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "In that case, please follow me...",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "How did it go, Futaba?",
     "fr": ""
   },
@@ -110,6 +118,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I don't understand it at all either, but{SAUT}I do grasp the idea that it's insane.",
     "fr": ""
   },
@@ -122,6 +131,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "All of her functions seem to be operating{SAUT}normally. There are no problems for{SAUT}the time being.",
     "fr": ""
   },
@@ -140,12 +150,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Sorry to be such a bother, but we're{SAUT}going to have to leave Aigis in their care{SAUT}here until she's recovered.",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "At least that's one less concern to{SAUT}worry ourselves with.",
     "fr": ""
   },
@@ -158,6 +170,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Oh yeah, we haven't introduced{SAUT}ourselves yet! I'm Kanji Tatsumi,{SAUT}a first-year at Yasogami High.",
     "fr": ""
   },
@@ -170,6 +183,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Um, technically, he might be even{SAUT}younger than you think...",
     "fr": ""
   },
@@ -182,6 +196,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "We've all originated in different places...{SAUT}and different times.{PAGE}Not only that, some of us are apparently{SAUT}dealing with even more anomalous{SAUT}experiences...",
     "fr": ""
   },
@@ -200,6 +215,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You're just fine with that!?{PAGE}Hey, I'm starting to get a feeling from him{SAUT}that reminds me a lot of {f 6 1 30 0 0 0}...",
     "fr": ""
   },
@@ -224,6 +240,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "So, you're Takeba-san and Iori-kun's{SAUT}leader too?",
     "fr": ""
   },

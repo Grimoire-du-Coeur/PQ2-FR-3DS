@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I don't need to keep my personality~{PAGE}Ugh, dammit! I can't get that trailer's{SAUT}song outta my head!{PAGE}And those shitty-ass lyrics are makin'{SAUT}me even more depressed...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Then, let's fight against it and sing{SAUT}lots of cheerful, happy songs!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Count me in! I'll go first!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "No.",
     "fr": ""
   },
@@ -44,24 +48,28 @@
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well then, why don't I do a medley of{SAUT}my stuff?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uh, we'd obviously rather hear{SAUT}Rise-chan, Yosuke.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, that'd be great! I'd love to hear{SAUT}Risette sing live!{PAGE}How often do we get to hear an idol sing{SAUT}for just us!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "*giggle* If it'll cheer everyone up, I'd be{SAUT}happy to.",
     "fr": ""
   },
@@ -86,12 +94,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Skull's completely wrapped around her{SAUT}finger.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That's our Rise. She really knows how to{SAUT}handle her fans.",
     "fr": ""
   }

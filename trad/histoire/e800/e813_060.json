@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Now then, let's get to gathering those{SAUT}ingredients, shall we?{PAGE}All we need are Tingly Kernels,{SAUT}isn't that right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes, but it wouldn't be wise to search{SAUT}blindly.{PAGE}Theodore gave us a tip on where to{SAUT}find some...",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oh? He said that?",
     "fr": ""
   },

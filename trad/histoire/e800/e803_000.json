@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like it's a dead end.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Can we take a break? It's so hot here,{SAUT}and I'm so thirsty.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, it's no wonder it's hot. This place{SAUT}was specially designed for dinosaurs,{SAUT}after all.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Are you okay, Mona? Maybe you{SAUT}should take that off?",
     "fr": ""
   },
@@ -37,6 +41,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heeey! Joker!",
     "fr": ""
   },

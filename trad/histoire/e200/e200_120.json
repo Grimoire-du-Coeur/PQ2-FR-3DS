@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Reserved girl",
+    "locuteur_fr": "",
     "en": "Well then, I guess we can finally relax.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Person in bear costume",
+    "locuteur_fr": "",
     "en": "But wow, Sensei... To think you were{SAUT}acquainted with such a gorgeous lady!{PAGE}I had no idea! Why couldn't you{SAUT}introduce me to her sooner?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Energetic girl",
+    "locuteur_fr": "",
     "en": "Okay, okay, we can talk about{SAUT}that later.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Intelligent-looking boy",
+    "locuteur_fr": "",
     "en": "That's right. Once Rise-san recovers, we{SAUT}need to immediately go back and search{SAUT}for Yosuke-senpai.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Rise...? Rise... Kujikawa?",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey! Don't yell like that right next to me!",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah, I've been curious too―she's{SAUT}way beyond mere resemblance...{PAGE}But, that can't be―Risette's not{SAUT}a high-schooler anymore.",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Menacing-looking boy",
+    "locuteur_fr": "",
     "en": "...Huh?",
     "fr": ""
   },
@@ -92,12 +100,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It is most assuredly not 2011.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mmhm, that's right. It's the year 2009.",
     "fr": ""
   },
@@ -110,6 +120,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Composed boy",
+    "locuteur_fr": "",
     "en": "No, I'm pretty sure that it's 2011. What's{SAUT}the meaning of this?",
     "fr": ""
   },
@@ -158,6 +169,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "My, my. A rather sizable addition to{SAUT}those who have been guided here.",
     "fr": ""
   },
@@ -176,12 +188,14 @@
   {
     "id": "MSG_028",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Sister!? Isn't this treatment just a tad{SAUT}too callous!?{PAGE}Ahem... Please excuse my outburst.{SAUT}My name is Theodore.{PAGE}Along with my older sisters, Margaret{SAUT}and Elizabeth, I am a resident of{SAUT}the Velvet Room.",
     "fr": ""
   },
   {
     "id": "MSG_031",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "He really is wearing that popcorn{SAUT}outfit...",
     "fr": ""
   },
@@ -206,6 +220,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Time travel, hm? That's a bit difficult{SAUT}to believe.",
     "fr": ""
   },
@@ -224,6 +239,7 @@
   {
     "id": "MSG_038",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Who're you calling a cat!? AND, you're{SAUT}not taking care of me at all!",
     "fr": ""
   },

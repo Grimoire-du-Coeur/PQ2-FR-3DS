@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The objective of this next special{SAUT}screening is quite simple.{PAGE}You must defeat one of the KNS-1000s{SAUT}found within \"A.I.G.I.S.\"",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I take it, by \"KNS-1000,\" you mean the{SAUT}surveillance-type FOE, correct?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I see. A troublesome opponent indeed.{SAUT}However, I do possess some data on{SAUT}said enemy.{PAGE}This is a perfect opportunity to{SAUT}calibrate my energy levels.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Aigis, do you still need some time?",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That's... pretty cool.",
     "fr": ""
   },

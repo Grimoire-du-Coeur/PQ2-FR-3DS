@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It seems that's all of the hints we're{SAUT}going to get for the time being.{PAGE}Oracle, let's compare the data we've{SAUT}acquired thus far.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "All right! Write it down if you need to.",
     "fr": ""
   },

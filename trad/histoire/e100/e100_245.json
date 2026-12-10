@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It's nice to meet you all.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Some sort of fate must have led our{SAUT}paths to cross―it's a pleasure meeting{SAUT}you as well.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ohhh shit, this is bad! Did she figure{SAUT}out who we are!?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Skull, you moron! Stop digging our{SAUT}graves!",
     "fr": ""
   },
@@ -56,6 +60,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Y-Yeah... something like that! We're all{SAUT}like, \"Par-tay, woot wooooot!\"",
     "fr": ""
   },
@@ -116,6 +121,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Could you possibly be unaware{SAUT}of the Phantom Thieves?",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Ngh... Looks like he actually beat us.{SAUT}I'm impressed, Inmate.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "What a surprise... I didn't know{SAUT}you had amassed such power.",
     "fr": ""
   },
@@ -44,6 +46,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "That was a splendid bout. Both sides{SAUT}gave a splendid showing of power.",
     "fr": ""
   },
@@ -61,6 +64,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "All right! There it goes!",
     "fr": ""
   },
@@ -72,6 +76,7 @@
   {
     "id": "MSG_011",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Whoa, I think all three of them are{SAUT}resonating... There's something really{SAUT}mystic about all this.",
     "fr": ""
   },
@@ -83,12 +88,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hunh? It went back to how it was.{SAUT}Was that still not enough?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "But from the looks of it, we're only{SAUT}one step away from the truth.",
     "fr": ""
   },
@@ -119,6 +126,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Mweheheh, they're still keeping up{SAUT}the act... One day they're gonna go{SAUT}full dere, and it's gonna be awesome.",
     "fr": ""
   },
@@ -137,12 +145,14 @@
   {
     "id": "MSG_022",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Wow, she seems pretty worked up.{SAUT}I didn't know she liked these{SAUT}so much.",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I almost feel kind of bad taking it...",
     "fr": ""
   },
@@ -179,6 +189,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Man, {f 6 1 30 0 0 0}-san, do ya have to be{SAUT}so tough on kids...?",
     "fr": ""
   },
@@ -203,6 +214,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What was that about?",
     "fr": ""
   },

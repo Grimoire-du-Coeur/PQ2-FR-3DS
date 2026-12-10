@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh, look!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Young herbivore",
+    "locuteur_fr": "",
     "en": "*whimper*",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "There he is. This must be our missing{SAUT}dinosaur.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That wound looks like it really hurts...{SAUT}I don't think he can move.",
     "fr": ""
   },
@@ -38,18 +42,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Mhm. If we can find one, I should be{SAUT}able to locate some herbs.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "A door with vines... It's prolly a shortcut.{PAGE}There should be a few around here.{SAUT}Let's check it out.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All right! Then, let's go grab some!",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Don't worry about it. I've got him on{SAUT}my end, so I'll be sure to keep watch!",
     "fr": ""
   },

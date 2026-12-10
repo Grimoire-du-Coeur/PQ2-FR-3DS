@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Time to pay for your crimes!{SAUT}Come quietly and no one gets hurt!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "So what do we do? Just charge in{SAUT}and grab it?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Wait... You might scare it again.{PAGE}Come here.",
     "fr": ""
   },
@@ -31,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Whoa! Hikari-chan, that was amazing!{SAUT}How did you do that!?",
     "fr": ""
   },
@@ -67,12 +71,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "A gorgeous girl, and a pretty little{SAUT}butterfly on her finger. Like a{SAUT}princess right outta Destinyland...",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right. We got the butterfly!{SAUT}Mission accomplished!{PAGE}Let's go home.",
     "fr": ""
   },
@@ -85,6 +91,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "You're right! What a lovely scent,{SAUT}too... It really is a wonderful place.",
     "fr": ""
   },
@@ -96,6 +103,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hey, we've been walking for ages.{SAUT}Why don't we take a break here?",
     "fr": ""
   },
@@ -114,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "We might as well relax. It's a nice{SAUT}place to do it.",
     "fr": ""
   },
@@ -143,6 +152,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "There's a lot here, too. Probably{SAUT}going for the flowers, I guess.",
     "fr": ""
   },
@@ -172,12 +182,14 @@
   {
     "id": "MSG_029",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I'm sensing a lot of Shadows nearby{SAUT}all of a sudden! Everyone, get ready{SAUT}to defend yourselves!",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "They're all Shadows! Here they come!",
     "fr": ""
   }

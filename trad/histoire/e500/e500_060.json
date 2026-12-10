@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "So, I've been wondering about these{SAUT}paths we're walking on―are they made{SAUT}of some kind of film?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. No matter where we look,{SAUT}everything here's been fabricated{SAUT}by her.",
     "fr": ""
   },
@@ -20,24 +22,28 @@
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "The being that created this world, huh...{PAGE}I guess that means identifying herself as{SAUT}the theater's curator wasn't exactly a lie.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I wonder if those people we saw earlier{SAUT}are stuck watching nothing but distorted{SAUT}movies, like I'd been.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Considering what Enlil had told us,{SAUT}they're most likely stuck with{SAUT}those movies...{PAGE}Nothing but collections of nasty{SAUT}memories cut from their own lives.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Cutting and pasting their memories...{SAUT}In a way, they're similar to real movies.",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "True, movies are products of edited{SAUT}material... One could even edit them{SAUT}with malicious intent.",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Go on... Obviously there's something{SAUT}you feel like getting off your chest, yeah?",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What's up, Hikari?",
     "fr": ""
   },

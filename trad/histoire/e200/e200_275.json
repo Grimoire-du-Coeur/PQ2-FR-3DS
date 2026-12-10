@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Gaudy carnivore",
+    "locuteur_fr": "",
     "en": "GRRRROOOOOOOAR!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "*gasp* *pant*{PAGE}I jumped in to help without thinking...{SAUT}Damn, what am I gonna do now?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Timid herbivore",
+    "locuteur_fr": "",
     "en": "Oh no! You're hurt...",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yosuke! Are you all right!?",
     "fr": ""
   }

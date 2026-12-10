@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well! I believe we all know the{SAUT}drill by now...{PAGE}You have acquired a new piece of film{SAUT}containing hidden possibilities of the{SAUT}power of the wild card.{PAGE}Accordingly, I have found accomplices{SAUT}to assist in restoring its light.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Hmph. We're not here for your sake.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "We happened to find ourselves bored.{SAUT}That is the only reason we're{SAUT}indulging you.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, double tsundere blast!",
     "fr": ""
   },
@@ -92,6 +96,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hot dogs again...? Man, you guys{SAUT}are obsessed.",
     "fr": ""
   },

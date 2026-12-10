@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Ah... That was...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Wh-What was that? Was that a part of{SAUT}Hikari-chan's memories too?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, that was also from her time in{SAUT}elementary school. The speaker called{SAUT}her \"Hikari.\"{PAGE}And since she called him \"Dad,\" that{SAUT}would mean...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Are you okay, Hikari? If it's too much{SAUT}for you, just take it easy. Don't push{SAUT}yourself too hard here.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It's okay to take it a bit at a time,{SAUT}Hikari-chan. We'll retrace the past{SAUT}at your own pace, okay?",
     "fr": ""
   },

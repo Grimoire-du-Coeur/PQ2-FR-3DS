@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whew! We managed to slip past that{SAUT}thing...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "To think something like that is{SAUT}wandering around here...{SAUT}What is this place, truly?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Kamoshidaman's city... I believe it{SAUT}was called \"Kamo City\" by the{SAUT}police officer earlier.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Kamo City, eh... Seriously, what do you{SAUT}think of that name?",
     "fr": ""
   },

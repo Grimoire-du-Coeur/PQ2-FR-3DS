@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, so are Easter eggs, like... real eggs?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Sometimes they're hard-boiled eggs,{SAUT}but they can also be egg-shaped{SAUT}containers filled with candy and stuff.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I think there's also really famous ones{SAUT}too―like the ones from Imperial Russia.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I've heard of those. You're referring to{SAUT}Fabergé eggs, yes?{PAGE}They come in many different colors and{SAUT}designs. They're worth several hundred{SAUT}million yen at least.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Remember where we are, though.{SAUT}I don't think we're gonna find anything{SAUT}like that here.{PAGE}...Aaand he's not listening.",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Thank you most kindly for obtaining{SAUT}what I requested.{PAGE}This is beautiful indeed. I will take{SAUT}excellent care of it.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm glad you like it... We worked{SAUT}really hard to catch it.",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "It got a little bumpy near the end,{SAUT}but I think I enjoyed it.{PAGE}Let's go again sometime, Hikari-chan.",
     "fr": ""
   },

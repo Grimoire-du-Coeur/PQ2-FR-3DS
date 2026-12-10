@@ -2,54 +2,63 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Great! It really was a key to this door!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Hell yeah! One more step closer to{SAUT}gettin' outta here... right?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "I... think?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Um, there is one thing that I'm curious{SAUT}about: didn't Doe seem much calmer{SAUT}than he did before?{PAGE}The first time that he produced a key,{SAUT}he seemed to be in much more pain{SAUT}than he did this time around.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm, now that you mention it...{SAUT}The difference seems rather slight,{SAUT}though.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I see what you mean... Perhaps our edits{SAUT}of the movies are affecting him.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Are you feeling better now,{SAUT}Hikari-chan? You were shaking{SAUT}a lot earlier...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "M-Mmhm... Sorry, I'm okay.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hikari-san seems to become extremely{SAUT}nervous in Doe's presence.",
     "fr": ""
   },
@@ -62,12 +71,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I wonder... Would something pop out{SAUT}of him if we ripped his head off, like{SAUT}how Teddie works?",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I just felt a shiver ripple down my{SAUT}spine...",
     "fr": ""
   },
@@ -80,18 +91,21 @@
   {
     "id": "MSG_013",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I'm glad to see that you're starting to{SAUT}get back into better spirits.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Welp, no need to fear! We swear we're{SAUT}gettin' you outta here!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah, what he said―just leave this to us.{SAUT}You figure out what you want to do{SAUT}when you get back home.",
     "fr": ""
   },
@@ -104,6 +118,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "My recommendation is the Featherman{SAUT}crane game―it's only found in Akiba!",
     "fr": ""
   },
@@ -116,18 +131,21 @@
   {
     "id": "MSG_018",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You really do love that game, don't you,{SAUT}Futaba...? Well, if it gets you out of{SAUT}the house, that's for the best.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "There it is―we've got a new movie.",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Theater intercom",
+    "locuteur_fr": "",
     "en": "We have an announcement for{SAUT}our customers.{PAGE}A new movie will begin showing in{SAUT}Theater 3 momentarily. I repeat...",
     "fr": ""
   },

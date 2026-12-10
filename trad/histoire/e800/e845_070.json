@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Thus ends the showdown... It was{SAUT}a thrilling battle that will surely{SAUT}go down in ursine history.",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I'm the best! Announcing the Bear{SAUT}Supreme, the Ursa Major, the{SAUT}one bear to rule them all!",
     "fr": ""
   },
@@ -38,12 +40,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Dude, if that's what it'll take for you{SAUT}to chill out, I'm rooting for him.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "But the way you stood up to that big,{SAUT}strong enemy without any fear...{SAUT}You looked really cool, Teddie.",
     "fr": ""
   },

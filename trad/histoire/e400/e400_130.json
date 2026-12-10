@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elementary school teacher",
+    "locuteur_fr": "",
     "en": "We will now begin the class assembly{SAUT}discussing the problem of how our pet{SAUT}rabbit got sick.{PAGE}Everyone who was in charge of taking{SAUT}care of it, please stand now.",
     "fr": ""
   },
@@ -20,12 +21,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Timid girl",
+    "locuteur_fr": "",
     "en": "I'm sorry, Teacher...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Mischievous boy",
+    "locuteur_fr": "",
     "en": "I'm sorry.",
     "fr": ""
   },
@@ -44,6 +47,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Elementary school Hikari",
+    "locuteur_fr": "",
     "en": "Th-There was a vegetable in the rabbit's{SAUT}food you gave us that's bad for them...{PAGE}That's what... I told the other two, too...{PAGE}I said, \"We can't give it that{SAUT}vegetable...\"",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Whew! This place is massive. It feels{SAUT}like we've still got a long ways to go,{SAUT}too...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "What, tired already?",
     "fr": ""
   },
@@ -20,24 +22,28 @@
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That raises a good point, though―we{SAUT}have quite a few members who are new{SAUT}to our process. We shouldn't overdo it.{PAGE}Let's take periodic breaks as we{SAUT}proceed. This would all be pointless{SAUT}if we drove ourselves to exhaustion.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "So, I've grown curious about you{SAUT}Phantom Thieves―does your attire{SAUT}not weigh you down?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "I've been wondering about that too...{PAGE}Parts of your costume, like the cape and{SAUT}the spikes, look so heavy―but you move{SAUT}around so quickly.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ooh, are we really going there?{PAGE}Cuz I wanna know too! What are{SAUT}the secrets behind your clothes?",
     "fr": ""
   },
@@ -56,24 +62,28 @@
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It's just how they're spec'd. Done.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Heheh... If only I had a better{SAUT}explanation for it...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I think they're great. Everyone's attire{SAUT}is really stylish, and suits them well.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, our personalities are expressed{SAUT}quite clearly through them. I actually{SAUT}like mine quite a bit.",
     "fr": ""
   },
@@ -86,6 +96,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "That's true, but wouldn't it poke anyone{SAUT}standing in front of him in the head?",
     "fr": ""
   },
@@ -116,6 +127,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "That's right.",
     "fr": ""
   },
@@ -152,12 +164,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Didn't we already learn where this{SAUT}kind of conversation leads us...?",
     "fr": ""
   },
@@ -176,6 +190,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Yeah, just go with that. He even loves{SAUT}dumping protein powder on his rice.",
     "fr": ""
   },
@@ -200,6 +215,7 @@
   {
     "id": "MSG_033",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Okay, so Akihiko-senpai is Protein!{PAGE}Now, how about Miss Pink for Yukari?",
     "fr": ""
   },
@@ -212,6 +228,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Ooh, that's spot-on! It's got that air of{SAUT}authority to it, but it sounds cute, too!",
     "fr": ""
   },
@@ -236,6 +253,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Amada-kun is a spear wielder, so{SAUT}perhaps... Lancer? Is that too plain?",
     "fr": ""
   },
@@ -272,6 +290,7 @@
   {
     "id": "MSG_045",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Let's see... For Koromaru, how about,{SAUT}Hellbeast Summoned from the Infernal{SAUT}Depths!?",
     "fr": ""
   },
@@ -320,6 +339,7 @@
   {
     "id": "MSG_053",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You two are havin' too much fun{SAUT}with this...",
     "fr": ""
   },
@@ -398,12 +418,14 @@
   {
     "id": "MSG_066",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "So, the guy loves dogs, but he keeps it{SAUT}a secret, huh...?",
     "fr": ""
   },
   {
     "id": "MSG_067",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "You really know everyone so well,{SAUT}{f 6 1 27 0 0 0}-chan. It's amazing!",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Calm man's voice",
+    "locuteur_fr": "",
     "en": "...Hikari, aren't you going to play{SAUT}superhero today?{PAGE}That's the only thing you've wanted to{SAUT}do until lately―you love superheroes...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Young girl",
+    "locuteur_fr": "",
     "en": "No... I think I'm done. I got bored{SAUT}playing superhero.",
     "fr": ""
   },

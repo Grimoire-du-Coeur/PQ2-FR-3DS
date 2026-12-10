@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Alright! Let's hurry up and save Makoto{SAUT}and Haru!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "The inside of this movie seems pretty{SAUT}complex, though. I hope we don't{SAUT}get lost...{PAGE}Futaba, can you navigate us?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm... I've been doing some testing,{SAUT}and it seems I can't do it like usual.{PAGE}It seems somewhat unstable, or...{SAUT}like I can't get a clear grasp of any{SAUT}location info.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Perhaps you're suffering from some{SAUT}form of interference?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It's possible that whoever brought about{SAUT}this anomaly is tampering with her{SAUT}readings.",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I don't trust that in the least!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Um―would this help you?",
     "fr": ""
   },
@@ -146,6 +153,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "You still intend to go in there... Please{SAUT}be sure that you don't push yourselves{SAUT}too hard.",
     "fr": ""
   },

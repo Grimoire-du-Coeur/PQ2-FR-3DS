@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Now, for this special screening...{PAGE}You are to go to Junessic Land and end{SAUT}the unchecked tyranny of the{SAUT}Ravenous Beast.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Carnivorous... Wait, so it's not one of{SAUT}those FOEs?",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "The shit you're sayin' sure doesn't{SAUT}match your expression...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Wow, that sounds like one terrifying{SAUT}opponent.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Good idea. All we have to do is look for{SAUT}the tracks left behind by this{SAUT}Ravenous Beast.{PAGE}If it's attacking and eating everything it{SAUT}lays eyes on, then we can follow its{SAUT}feeding trail...",
     "fr": ""
   },

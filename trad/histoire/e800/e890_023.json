@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Come on, Inmate. You'd better not{SAUT}hold anything back!{PAGE}We're practically bending the rules{SAUT}to have this bout with you. How do{SAUT}you like that special treatment?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "I've never seen you so high in spirits,{SAUT}Caroline.{PAGE}I suppose you can be as enthusiastic{SAUT}as you like, as long as you don't{SAUT}trip us up.",
     "fr": ""
   },
@@ -44,6 +46,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, well. Sounds like a fixation to me,{SAUT}Joker.",
     "fr": ""
   },
@@ -74,6 +77,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well! This introduction is running a{SAUT}tad long.",
     "fr": ""
   },

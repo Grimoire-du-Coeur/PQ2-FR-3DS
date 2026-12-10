@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We really CAN use our Personas here!",
     "fr": "On PEUT vraiment utiliser nos Personae{SAUT}ici !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Since we're still in phantom thief attire,{SAUT}does that mean this place is still inside{SAUT}Mementos?",
     "fr": "Puisque nous portons encore nos tenues{SAUT}de Voleurs Fantômes, cet endroit est-il{SAUT}toujours dans le Mementos ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Except, we couldn't use our guns.",
     "fr": "Sauf que nous n'avons pas pu{SAUT}utiliser nos armes."
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Right, they turned into ordinary{SAUT}model guns.",
     "fr": "Exact, elles sont redevenues{SAUT}de banales armes factices."
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "For real? Maybe it's just yours―",
     "fr": "Sérieux !? C'est p't-être juste{SAUT}le tien..."
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That appears to be the case―but if so,{SAUT}where exactly have we gone?",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey―I'm sensing another Shadow!{SAUT}It's headed this way!",
     "fr": ""
   },

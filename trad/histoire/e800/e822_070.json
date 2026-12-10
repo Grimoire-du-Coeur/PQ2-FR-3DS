@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Welcome back, everyone.{PAGE}What a thrill it was to see you{SAUT}annihilate your enemies; I was on{SAUT}the edge of my seat the whole time.{PAGE}Now then, here is your reward.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "We did it!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah! Having come this far, I'd say{SAUT}you're basically a Junior Phantom Thief.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I don't blame you―I wouldn't wanna be{SAUT}trained by a cat either. Y'know, you can{SAUT}always be my apprentice, Ken.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "There they go again... and in front of{SAUT}Ken-kun too. Maybe you should say{SAUT}something, {f 6 1 30 0 0 0}.",
     "fr": ""
   },

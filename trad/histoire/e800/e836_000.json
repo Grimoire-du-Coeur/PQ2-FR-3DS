@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Rise-chan, Futaba-chan... Could I{SAUT}have a moment?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "What's wrong?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "For sure. I'm getting a bunch of{SAUT}\"final boss coming up\" vibes.",
     "fr": ""
   },

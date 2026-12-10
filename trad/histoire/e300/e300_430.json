@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "I HAVE A QUESTION FOR EVERYONE.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "What's the matter?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Why...?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "That's an easy one...{PAGE}It's because she's our companion.{SAUT}No other reason besides that.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "When it comes to recognizing somebody{SAUT}as one of our own, it doesn't matter{SAUT}whether they're organic or inorganic.{PAGE}We fight together and push forward{SAUT}together. Those reasons are more{SAUT}than enough for us.",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hey, Ribbon-chan―how would you{SAUT}describe a \"companion\"?",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Your use of that word... \"Error\"... I can't{SAUT}explain why, but I sure don't like it.",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Man, all those words sound like the shit{SAUT}some high'n'mighty asshole would say.{PAGE}It's bullshit how they're forcing these{SAUT}selfish rules on the whole society!",
     "fr": ""
   },
@@ -116,12 +124,14 @@
   {
     "id": "MSG_019",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That sounds like a great idea.{PAGE}You don't have to keep following some{SAUT}self-centered Overseer's nonsense!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Mmhm. And if those bots try something{SAUT}again, we'll protect you with everything{SAUT}we got!",
     "fr": ""
   },
@@ -146,12 +156,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I comprehend.",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Heheh, their speech patterns are{SAUT}syncing up.",
     "fr": ""
   },
@@ -176,6 +188,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Heh, that's the spirit. Keep it up.",
     "fr": ""
   },

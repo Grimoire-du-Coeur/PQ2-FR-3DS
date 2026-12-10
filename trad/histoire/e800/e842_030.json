@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Look! Over there!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Whoa! Isn't that one a little too big!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Such majesty... I can feel an aura{SAUT}of resplendent dignity...",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah, if anything is gonna be Zabby's{SAUT}lunker, it's this huge boy.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, sure, lemme just roll up and―",
     "fr": ""
   },
@@ -79,6 +84,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "A bug that big doesn't come along{SAUT}every day. We might not get another{SAUT}chance.{PAGE}Use that switch there! Let's catch it!",
     "fr": ""
   }

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Phew... Thank you for waiting,{SAUT}everyone.{PAGE}The popcorn is ready now. Please help{SAUT}yourselves.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Thank you.{PAGE}Also, if it's not too much to ask, we'd{SAUT}appreciate it if you kept this new batch{SAUT}a secret.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Now then, all we have to do is leave{SAUT}Teddie's costume in front of the{SAUT}screening room.",
     "fr": ""
   },

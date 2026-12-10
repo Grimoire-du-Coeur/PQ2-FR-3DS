@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, how's everyone holdin' up? You{SAUT}feelin' pooped yet?{PAGE}C'mooon... Answer meee, Phantom{SAUT}Thiiieves....",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ha, don't underestimate us. This is but―",
     "fr": ""
   },
@@ -20,30 +22,35 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oh boy... No collapsing on us before{SAUT}we deal with Enlil, got it?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I'm definitely still good to go! How's{SAUT}everyone else doing?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I'm fine―this is nothing for a phantom{SAUT}thief. How about you, Hikari?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm okay too. I used to walk around a lot{SAUT}while carrying a pretty heavy camera.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hmm... Y'know, Hikari, you've had{SAUT}a lot more pep in your step lately.",
     "fr": ""
   },
@@ -116,6 +123,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "There's no need to be modest.{PAGE}While everyone may have a dream,{SAUT}taking real action to attain it isn't{SAUT}something just anyone can do.",
     "fr": ""
   },

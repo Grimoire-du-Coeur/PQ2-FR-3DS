@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "So you've returned, Inmate.",
     "fr": ""
   },
@@ -13,6 +14,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Ah, welcome to the Velvet Room.{PAGE}Marie is unfortunately away at this time.",
     "fr": ""
   },
@@ -24,6 +26,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Another one? What's it about now?",
     "fr": ""
   },
@@ -35,6 +38,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "\"The Mongrels' Lullaby\"",
     "fr": ""
   },

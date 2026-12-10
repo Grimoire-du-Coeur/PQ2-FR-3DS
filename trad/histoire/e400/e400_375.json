@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Ah! A-Ahhh...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa, are you alright!? You've gone{SAUT}so pale!",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, Hikari!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Hikari-san's rejection of her memory{SAUT}has grown stronger than ever before.{PAGE}I believe it would be best to let her rest{SAUT}for a time.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hikari-chan...{PAGE}...Well, alright. But don't push yourself{SAUT}too hard, okay? You have to promise.",
     "fr": ""
   },

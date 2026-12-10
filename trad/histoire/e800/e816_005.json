@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "This container's busted. Looks like it's{SAUT}open too.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It's too dark to see anything, but it's{SAUT}certainly big enough for a person to{SAUT}fit inside.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "...Hellooo!{PAGE}Yosukeee! If you're in there, come on{SAUT}out! It's us!",
     "fr": ""
   },
@@ -25,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I don't think he's here.",
     "fr": ""
   },
@@ -37,18 +41,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Super sexy panther...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Masked beauty...!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Spike lady...?",
     "fr": ""
   },
@@ -67,6 +74,7 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "It doesn't look like he's in there. Let's{SAUT}keep looking.",
     "fr": ""
   },

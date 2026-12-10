@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Is everyone ready?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, totally!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Perfect on our end, too!",
     "fr": ""
   },
@@ -43,6 +46,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Once we're ready, let's head to{SAUT}Kamoshida Square!",
     "fr": ""
   },

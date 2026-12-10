@@ -2,66 +2,77 @@
   {
     "id": "MSG_000",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Now then, I shall return with{SAUT}{f 6 1 13 0 0 0} and his friends.{PAGE}Come, Marie. You guide the way.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Fine, fine. Are you all ready? Right{SAUT}this way...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "When we meet again, let's go relax{SAUT}at a café together.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I vote for ramen. I know a great place,{SAUT}so let's go eat there.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ooh, ramen, you say? There's a special{SAUT}joint we know about, too.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ramen sounds nice and all, but how{SAUT}about a dessert buffet?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Sounds great! I wanna do a girls-only{SAUT}get-together too!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Hrgh, here come the calories...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Yukari-san―the proper response to{SAUT}such a suggestion is, \"I'll start my diet{SAUT}right after that.\"",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "If we're gonna meet up, our own food{SAUT}court's not a bad contender either.{PAGE}So, please consider patronizing{SAUT}the Yasoinaba branch of Junes!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "You walking ad!",
     "fr": ""
   },
@@ -74,24 +85,28 @@
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Looks like we've gotta go.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Everyone, thank you for everything.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Be sure to keep this bear in mind,{SAUT}everybody!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I look forward to when we meet again.",
     "fr": ""
   },
@@ -110,6 +125,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Thanks for everythin', guys.",
     "fr": ""
   },
@@ -128,18 +144,21 @@
   {
     "id": "MSG_021",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Now, my own guest's world will be{SAUT}this way.",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Um, about me...",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "This way please, {f 6 1 27 0 0 0}.{SAUT}I shall be your guide...",
     "fr": ""
   },
@@ -152,18 +171,21 @@
   {
     "id": "MSG_025",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It's time for us to return as well.{PAGE}I'm grateful for meeting you all.",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Thanks for everything―let's meet again{SAUT}somewhere!",
     "fr": ""
   },
   {
     "id": "MSG_027",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
@@ -176,6 +198,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "*giggle* Oh, Aigis...{PAGE}Well then, please take care{SAUT}of yourselves!",
     "fr": ""
   },
@@ -188,6 +211,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "...I've got a feeling we'll meet you again{SAUT}soon.",
     "fr": ""
   },
@@ -200,12 +224,14 @@
   {
     "id": "MSG_033",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Thanks for everythin'... See ya.",
     "fr": ""
   },
   {
     "id": "MSG_034",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "...Wait, {f 6 1 27 0 0 0}.",
     "fr": ""
   },
@@ -266,12 +292,14 @@
   {
     "id": "MSG_044",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "We went through such a rough time,{SAUT}but when I think back on it, I feel like{SAUT}it went by in a flash.",
     "fr": ""
   },
   {
     "id": "MSG_045",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed―but this was a truly beautiful{SAUT}ending.",
     "fr": ""
   },
@@ -284,6 +312,7 @@
   {
     "id": "MSG_047",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Who knows? However...",
     "fr": ""
   },
@@ -296,6 +325,7 @@
   {
     "id": "MSG_049",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Inmate... I only hope what transpired{SAUT}here will have a positive effect on your{SAUT}rehabilitation.{PAGE}And perhaps... even on others as well...",
     "fr": ""
   },
@@ -320,6 +350,7 @@
   {
     "id": "MSG_053",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Aw, yeah! I wanna hurry back and eat{SAUT}some of Sojiro's curry!",
     "fr": ""
   },
@@ -344,6 +375,7 @@
   {
     "id": "MSG_057",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Geez, where are these people's shame...{SAUT}Well, if we're piling it on, put me down{SAUT}for some top-grade sushi!",
     "fr": ""
   },
@@ -374,6 +406,7 @@
   {
     "id": "MSG_063",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Huh? Oh... Yeah. Sorry, I spaced out{SAUT}for a moment there.",
     "fr": ""
   },

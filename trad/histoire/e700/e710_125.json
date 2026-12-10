@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Joker! I'm getting a Shadow reading{SAUT}from beyond that door.{PAGE}I think you'll probably have to fight it...{SAUT}Are you ready for that?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Alright! Let's roll!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Mm, returning to the movie theater{SAUT}and regrouping is also a wise tactic.{PAGE}Let's proceed onward once we're{SAUT}ready to go.",
     "fr": ""
   }

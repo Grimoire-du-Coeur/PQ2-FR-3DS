@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well, at least we took care of that lock{SAUT}without any issues...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We're down to the last lock...{PAGE}Now's not the time to think about that,{SAUT}though.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's right! We need to hurry and find{SAUT}Hikari!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That buzzer...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Theater intercom",
+    "locuteur_fr": "",
     "en": "We have an announcement for{SAUT}our customers.{PAGE}A new movie will begin showing in{SAUT}Theater 4 momentarily. I repeat...",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...I see.{PAGE}It was the same request as the one{SAUT}written on that invitation letter{SAUT}Hikari-san discovered.",
     "fr": ""
   },
@@ -62,24 +68,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hikari, please be safe...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Arrrgh! There's no point runnin' our{SAUT}mouths here!{PAGE}That thing said Theater 4, right? Let's{SAUT}get in there and save Hikari!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hey, another theater door's opened up!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "That announcement just now...{SAUT}It means another movie's started{SAUT}playing, right? ",
     "fr": ""
   },
@@ -92,30 +102,35 @@
   {
     "id": "MSG_015",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "We couldn't find her anywhere,{SAUT}though... I'm not even sure she's{SAUT}still here in the theater.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Same here―we couldn't find her either.{SAUT}That means, the only place left is...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "...Inside the movie.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Heh, I had a feelin' we were gonna get{SAUT}in there. We're ready to go whenever.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },

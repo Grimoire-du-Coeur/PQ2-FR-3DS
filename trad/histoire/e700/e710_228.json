@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Wait!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh? Whaddaya want!? If we don't{SAUT}hurry up―",
     "fr": ""
   },
@@ -50,6 +52,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I get you, but be cautious! It'll be a real{SAUT}hassle if you get caught by the enemy...{PAGE}Make sure you {f 0 1 2}avoid the searchlights{SAUT}while proceeding{f 0 1 0}, okay?",
     "fr": ""
   }

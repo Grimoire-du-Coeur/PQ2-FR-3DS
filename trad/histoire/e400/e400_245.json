@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Innocent girl",
+    "locuteur_fr": "",
     "en": "You're filming again...{PAGE}Why do you have to keep filming me?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Calm man's voice",
+    "locuteur_fr": "",
     "en": "Well, every moment of yours that I film{SAUT}is a precious part of your life's record.{PAGE}...Listen up, okay? You have the main{SAUT}role in your own life, Hikari.{PAGE}That's why, well... one could call you the{SAUT}starring actress of your own film.",
     "fr": ""
   },

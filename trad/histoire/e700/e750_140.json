@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Agh! This wind... It's too strong...{SAUT}I'm gonna―{PAGE}Mrowww!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Whaaaaaa!? Nooooooo! Heeeeelp!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Huh!? Wait, wha―!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Oh no! Are you guys okay!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa, the wind's so strong that they're{SAUT}actually floating! Awww, Mona looks{SAUT}like a tiny balloon...",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Looks like everyone's all right―wait,{SAUT}where's Teddie?",
     "fr": ""
   },
@@ -74,12 +80,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "To think the wind could be so strong as{SAUT}to make us float... I suppose we're lucky{SAUT}we didn't fall into that hole.{PAGE}It seems we'll need to proceed with{SAUT}even more caution from here on out.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah, we're in Enlil's world―who knows{SAUT}what's waiting for us ahead.{PAGE}Stay on guard, everyone!",
     "fr": ""
   },

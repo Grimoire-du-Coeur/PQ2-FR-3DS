@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Gaudy carnivore",
+    "locuteur_fr": "",
     "en": "GYAAAAAAAAH!",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Woah, the herbivores' attacks are{SAUT}working! Now's our chance!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "That's pretty damn impressive of them!{PAGE}No way we can lose now―we have to{SAUT}pay them back for their efforts!",
     "fr": ""
   },
@@ -42,6 +45,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "It's gotten a lot weaker! Just hang in{SAUT}there a bit longer, guys!",
     "fr": ""
   },

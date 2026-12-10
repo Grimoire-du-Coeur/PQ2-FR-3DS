@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, bones. It's just like you said,{SAUT}Koromaru-kun.",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wow, you're amazing, Koro-chan...{SAUT}Muku would never be able to do that.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Koromaru looks really enthusiastic.{SAUT}He says the trail leads north.",
     "fr": ""
   },

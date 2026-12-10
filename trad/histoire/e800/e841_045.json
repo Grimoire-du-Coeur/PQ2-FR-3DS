@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Singing flower",
+    "locuteur_fr": "",
     "en": "Sweet passion! Like the burst of juice at{SAUT}the first bite of fruit...{PAGE}Let it drown your heart...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Beating wildly... with swirls of love,{SAUT}with kisses of sugar,{SAUT}with sighs of longing...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "What's next, \"with eye of newt\"? She{SAUT}sounds like she's chanting a curse...",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "All right, then. Let's go check out the{SAUT}other flower.",
     "fr": ""
   }

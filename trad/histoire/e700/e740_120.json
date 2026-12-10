@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Um... Could I say something?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Hm? What's up?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "True, we could use it like we do{SAUT}the stairs. I think it's worth a try.{PAGE}Well, that is IF it stops at the floor below{SAUT}us. We could just end up descending{SAUT}forever instead...",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "I had a feeling you were gonna say that,{SAUT}so we've already checked! No worries―{SAUT}it stops at the next floor down!",
     "fr": ""
   },
@@ -62,18 +66,21 @@
   {
     "id": "MSG_010",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well then, let's hop on and―",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa, wait a sec there! You'd better{SAUT}mark this on your map before you go{SAUT}flippin' any tree noses.{PAGE}Moving up and down on these will most{SAUT}likely complicate your map-making.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "In that case, it'd be best if we had{SAUT}a symbol specifically for these.{SAUT}Allow me to design one for you...",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari's father",
+    "locuteur_fr": "",
     "en": "Wha―!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Eek! I-I'm sorry!",
     "fr": ""
   },

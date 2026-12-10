@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whew... We finally made it to those{SAUT}stairs from earlier.{PAGE}Looks like we can go downstairs with{SAUT}these―what should we do?",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hm? We still got somethin' to do first?",
     "fr": ""
   }

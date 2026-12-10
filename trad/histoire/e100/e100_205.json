@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wha―\"punishment exhibition\"!?{SAUT}What the hell did we do!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Now I'm even more concerned for{SAUT}Queen and Noir...{PAGE}Though their capture does explain{SAUT}why they never responded to Oracle's{SAUT}hails.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We don't have any idea what's going{SAUT}to happen to those two! We have to{SAUT}find them as soon as possible!",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hold on―it's possible that we're being{SAUT}lured into a trap.{PAGE}What say you, Joker?",
     "fr": ""
   },
@@ -50,12 +54,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm, I don't think I can... Looks like{SAUT}you'll just have to keep up the progress.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "There are also those wanted posters we{SAUT}saw... That means we're already being{SAUT}targeted.{PAGE}We'll need to proceed with even more{SAUT}caution from here on. Lead the way,{SAUT}Joker!",
     "fr": ""
   },

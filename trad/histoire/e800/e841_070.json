@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well done, everyone. You brought the{SAUT}screening to a crowd-pleasing finish.{SAUT}Quite the auteurs of cinema, you all are.{PAGE}Here is your reward.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "I would like to personally thank you as{SAUT}well. It was kind of you to fulfill Marie's{SAUT}request. {PAGE}Marie? Don't you also have something{SAUT}to give to them?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Um, well... There's this...",
     "fr": ""
   },
@@ -44,12 +47,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, still following that classic{SAUT}tsundere script to the letter... A prickly{SAUT}exterior hides a soft, romantic interior...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "By the way, Marie, did you finish your{SAUT}poem?",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Isn't that basically a poem?",
     "fr": ""
   },

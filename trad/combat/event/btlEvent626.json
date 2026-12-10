@@ -2,18 +2,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Tch, they just keep comin'... We'll just{SAUT}take 'em out one at a time!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wait, Skull―I've got a better idea...{PAGE}Don'tcha think we've gotten used to{SAUT}fighting in this world by now?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed―my movement has become{SAUT}much more fluid than before.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ohhh, you mean Baton Passes!?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That's right, our fighting style should{SAUT}work for us in this world too.",
     "fr": ""
   },

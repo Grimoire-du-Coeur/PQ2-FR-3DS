@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Perhaps this one was a bit too easy for{SAUT}you. You made excellent time.{PAGE}The purpose of this screening was to see{SAUT}how strong you've all become. A very{SAUT}pleasant film indeed.{PAGE}Here is your reward. I look forward to{SAUT}the next showing.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I was able to gather some data as well.{SAUT}Thank you, everyone, for your{SAUT}cooperation. ",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Haha, of course. We're all here to help.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Thank you―that's reassuring. It almost{SAUT}makes being separated from the group{SAUT}feel like some kind of dream.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Speaking of which, what were you two{SAUT}doing all that time, {f 6 1 16 0 0 0}?",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "True, but the two of you were able to{SAUT}hold your own. I'd expect nothing less.{PAGE}Of course, we'll be counting on you as{SAUT}well, Aigis, provided you're willing to{SAUT}help.",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Come to think of it... the Kirijo Group{SAUT}were the ones who created Aigis-san,{SAUT}yes?",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hehehe, don't sweat the small stuff!{SAUT}Robot girls are super moe! Totally legit!",
     "fr": ""
   },

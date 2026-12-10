@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Hey, what do you think that is?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "It looks like some kind of machine, but...{SAUT}Uhh, I have no idea.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hrmmm... I can't really tell from here.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "We might be able to get closer to it{SAUT}if we find a different path. Why don't we{SAUT}try to find one?",
     "fr": ""
   },

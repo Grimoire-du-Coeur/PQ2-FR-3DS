@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oh no... the music...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey... Didn't she warn us not to use{SAUT}a Goho-M?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Aw, that's a shame. Guess we should{SAUT}head back and get the music again...",
     "fr": ""
   },

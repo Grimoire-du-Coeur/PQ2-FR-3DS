@@ -8,6 +8,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Oh... Sorry, I was just looking at this{SAUT}graffiti.",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh yeah, it ain't like the others. Maybe{SAUT}they got bored halfway through?",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Wow, Fox. How did you figure all of{SAUT}that out?",
     "fr": ""
   },
@@ -56,12 +59,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hmm, I've never really cared much for{SAUT}graffiti.{PAGE}But it's a crime, right? If Queen found{SAUT}out, you'd be tasting the iron fist of{SAUT}justice for sure.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, how long are you guys gonna{SAUT}stand there? Queen and Noir are{SAUT}waiting for us! Let's go!",
     "fr": ""
   },

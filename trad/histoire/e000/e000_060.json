@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ugh, now it's even MORE cramped{SAUT}in here, thanks to the new guy...",
     "fr": "Argh, c'est ENCORE plus exigu{SAUT}ici, tout ça a cause du petit nouveau..."
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I'm sorry, but if I'd followed you all{SAUT}on foot, I wouldn't have been able{SAUT}to keep up.",
     "fr": "Désolé, mais si je vous avais suivis à{SAUT}pied, je n'aurais pas été capable{SAUT}de suivre le rythme."
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "To be totally honest, I'm pretty sure{SAUT}we're way over max capacity...",
     "fr": "Pour être honnête, je suis sûr qu'on a{SAUT}largement dépassé la capacité max..."
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Mona-chan, are you okay?",
     "fr": "Mona, tout va bien ?"
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Who do you think you're talkin' to here?{SAUT}Just relax and leave it to―",
     "fr": "À qui crois-tu parler au juste ?{SAUT}Détends-toi un peu et laisse ça à-"
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Huh―what was that!?",
     "fr": "Hein, qu'est-ce que c'était !?"
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I don't think that would cause THIS...",
     "fr": "Je pensai pas que ça provoquerait ÇA..."
   },
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Perhaps he ate something{SAUT}off the ground.",
     "fr": "Il a peut-être mangé{SAUT}quelque chose par terre."
   },

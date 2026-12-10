@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "We'll save a lot of time if we cut through{SAUT}here. Only thing is...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Grrr...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Koro-chan looks tense...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "My nose itches. This smell must be...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, it's an FOE. My whiskers have{SAUT}been on edge for a while now.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Wow, their senses are somethin' else...",
     "fr": ""
   },
@@ -44,6 +50,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "W-Wait!",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "That's a difficult choice to make.{SAUT}Passing through here would shorten{SAUT}our trip considerably.",
     "fr": ""
   },

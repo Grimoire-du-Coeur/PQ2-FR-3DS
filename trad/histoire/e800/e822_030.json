@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "How you holdin' up, Ken? Not runnin'{SAUT}outta steam, are ya?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "*chuckle* Don't underestimate me just{SAUT}because I'm still in grade school.{PAGE}I've honed my skills in Tartarus, you{SAUT}know.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Sounds a lot like Mementos and the{SAUT}Palaces.",
     "fr": ""
   },
@@ -86,6 +89,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I get you. It does sound like something{SAUT}straight out of a comic book.",
     "fr": ""
   },
@@ -104,6 +108,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yeah, you're right. Let's stay focused for{SAUT}these last two!",
     "fr": ""
   }

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "We have to find those police officers{SAUT}first. Let's go see what they have to say!",
     "fr": ""
   },
@@ -20,6 +21,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "That shouldn't be a problem, right?{SAUT}She's usually with us anyway.",
     "fr": ""
   },
@@ -32,12 +34,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "...But with how we're dressed, it might{SAUT}be hard for us to speak with them.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Please allow me to handle this.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Fat Policeman",
+    "locuteur_fr": "",
     "en": "Who're you? Where'd you hear that?",
     "fr": ""
   },
@@ -86,6 +91,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "\"The fake officer is riding in a car{SAUT}marked with double 1s.\"{PAGE}...So this is our lead?",
     "fr": ""
   },
@@ -122,6 +128,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Why you askin' me?",
     "fr": ""
   },

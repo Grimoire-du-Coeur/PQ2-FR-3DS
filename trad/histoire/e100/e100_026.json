@@ -12,12 +12,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "\"Authorized personnel only,\" eh? I guess{SAUT}it's only natural that the door's locked,{SAUT}then.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I could flex my lockpicking skills here...{PAGE}But, finding Makoto and Haru is more{SAUT}important right now. Let's get back to{SAUT}the search.",
     "fr": ""
   }

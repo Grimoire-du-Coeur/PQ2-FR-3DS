@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "As huge as I'd expected...{PAGE}But we can't back down from this. Let's{SAUT}give it everything we've got, Joker!",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Got it! Let's try attacking it together{SAUT}at the same time!",
     "fr": ""
   },

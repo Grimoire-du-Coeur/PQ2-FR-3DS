@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Now, who needs encouraging? I'm{SAUT}ready to cheer some people up with my{SAUT}girly cuteness!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Teddie, that heavy breathing is really{SAUT}creepy.{PAGE}Try to calm down, okay? We're gonna{SAUT}need you for this.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "It's interesting... I wonder why we of all{SAUT}people were chosen...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "According to Skull-san, you are known{SAUT}as the Beauty Thief.{PAGE}That seems to be the reason you were{SAUT}chosen.",
     "fr": ""
   },

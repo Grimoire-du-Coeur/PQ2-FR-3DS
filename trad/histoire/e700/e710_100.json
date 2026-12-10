@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...Is that a ladder? I wonder where{SAUT}it leads.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "It's pretty high up there...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Maybe you can reach it, Skull―you've{SAUT}trained your legs in the Track Team...{PAGE}You should be able to, like, do the high{SAUT}jump and reach it.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_003_05",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Is that so?{PAGE}I was looking forward to seeing your{SAUT}graceful leaping...",
     "fr": ""
   },

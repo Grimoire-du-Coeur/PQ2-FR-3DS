@@ -7,6 +7,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "We finally caught up with 'em!{SAUT}Hey, dinos!",
     "fr": ""
   },
@@ -19,36 +20,42 @@
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hrmm, their bearhavior is quite{SAUT}unusual... Is something wrong?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "...It's not here.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Huh? You're all depressed because{SAUT}you lost something?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "Of course not. It's the paradise for{SAUT}herbivores... It was all made up!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Hold on a moment―this is where your{SAUT}paradise is supposed to be!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It appears to be an empty, walled-in lot.",
     "fr": ""
   },
@@ -79,18 +86,21 @@
   {
     "id": "MSG_015",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "So there's a secret word that we have{SAUT}to guess? Do we get any hints?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "No, Chie―the secret password's always,{SAUT}\"open sesame\"!",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Um... Not to rain on your parade, but{SAUT}it seems there isn't anything here for us{SAUT}to provide a password.",
     "fr": ""
   },
@@ -103,18 +113,21 @@
   {
     "id": "MSG_019",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "It's no use... We checked all over{SAUT}the area, but it looks like this is{SAUT}nothing but a dead end.",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Even when we expanded our range,{SAUT}we didn't see anything like a paradise.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Loud herbivore",
+    "locuteur_fr": "",
     "en": "What a \"paradise\" this is... Don't make{SAUT}me laugh! We've been tricked―we've{SAUT}all been had!",
     "fr": ""
   },
@@ -145,6 +158,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Stubborn herbivore",
+    "locuteur_fr": "",
     "en": "That's right! The life of the entire herd{SAUT}is at risk out here, and it's your fault!",
     "fr": ""
   },
@@ -163,12 +177,14 @@
   {
     "id": "MSG_029",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "So, uh... How should we vote?",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Timid herbivore",
+    "locuteur_fr": "",
     "en": "I-If you're all saying it's his fault... then{SAUT}I guess I think so, too...",
     "fr": ""
   },
@@ -223,12 +239,14 @@
   {
     "id": "MSG_040",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Back off the guy! What're you all{SAUT}baggin' on him for, anyways!?",
     "fr": ""
   },
   {
     "id": "MSG_041",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I can't believe this... There's no way{SAUT}this is how they should handle their{SAUT}problems.",
     "fr": ""
   },
@@ -247,6 +265,7 @@
   {
     "id": "MSG_044",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I agree with Joker―let's jump in and{SAUT}put a stop to this!",
     "fr": ""
   },
@@ -343,6 +362,7 @@
   {
     "id": "MSG_060",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, where'd you get that idea!? That{SAUT}book has nothing to do with us!",
     "fr": ""
   },
@@ -367,6 +387,7 @@
   {
     "id": "MSG_064",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, keep it together―don't just make{SAUT}yourself agree with them!",
     "fr": ""
   },

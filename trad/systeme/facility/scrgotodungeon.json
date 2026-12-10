@@ -2,6 +2,7 @@
   {
     "id": "MSG_BEST_1_1",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I'm feeling up to the task. Mind if I join{SAUT}the fight?",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_BEST_2_1",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Do you think I could join you? I feel like{SAUT}I'll do better than usual.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_BEST_3_1",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hey, mind bringing me along? I'm on a{SAUT}roll right now!",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_BEST_4_1",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "I'm pumped up and ready to bring the{SAUT}\"BAM\"!",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_BEST_5_1",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Hey, let me fight too. I feel like I'm in{SAUT}top form right now.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_BEST_6_1",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yeah, my voice is in great shape right{SAUT}now! Leave the navigating to me!",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_BEST_7_1",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Put me out there! I can take 'em!",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_BEST_8_1",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Do you think I could come along? I'm in{SAUT}excellent shape right now.",
     "fr": ""
   },
@@ -98,6 +106,7 @@
   {
     "id": "MSG_BEST_9_1",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ooh, me! Pick me! I'm feeling bear-y{SAUT}confident!",
     "fr": ""
   },
@@ -110,6 +119,7 @@
   {
     "id": "MSG_BEST_10_1",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Yeah, feelin' good. I can take a hit{SAUT}if you need me to!",
     "fr": ""
   },
@@ -122,6 +132,7 @@
   {
     "id": "MSG_BEST_11_1",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Heh, I'm feelin' it! The legend of Junpei{SAUT}Iori begins, right after this!",
     "fr": ""
   },
@@ -134,6 +145,7 @@
   {
     "id": "MSG_BEST_12_1",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Heh, these fists are ready for a fight. Put{SAUT}me out on the front lines.",
     "fr": ""
   },
@@ -146,6 +158,7 @@
   {
     "id": "MSG_BEST_13_1",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It seems I'm in top form. Would you{SAUT}mind bringing me along?",
     "fr": ""
   },
@@ -158,6 +171,7 @@
   {
     "id": "MSG_BEST_14_1",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Um... I'm feeling pretty good right now.{SAUT}I think I can help!",
     "fr": ""
   },
@@ -170,6 +184,7 @@
   {
     "id": "MSG_BEST_15_1",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Output at maximum. Allow me to test{SAUT}my mettle!",
     "fr": ""
   },
@@ -182,6 +197,7 @@
   {
     "id": "MSG_BEST_16_1",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "I feel great! Let me join the fight!",
     "fr": ""
   },
@@ -194,6 +210,7 @@
   {
     "id": "MSG_BEST_17_1",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark, bark!",
     "fr": ""
   },
@@ -206,6 +223,7 @@
   {
     "id": "MSG_BEST_18_1",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey, mind if I come along? You won't{SAUT}regret it.",
     "fr": ""
   },
@@ -218,6 +236,7 @@
   {
     "id": "MSG_BEST_19_1",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hey, mind if I come with you? I promise{SAUT}to give it my all!",
     "fr": ""
   },
@@ -230,6 +249,7 @@
   {
     "id": "MSG_BEST_64_1",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oho, you're on point. Show us what{SAUT}you're made of!",
     "fr": ""
   },
@@ -242,6 +262,7 @@
   {
     "id": "MSG_BEST_65_1",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, mind if I come along? I feel like{SAUT}lettin' loose for a bit.",
     "fr": ""
   },
@@ -254,6 +275,7 @@
   {
     "id": "MSG_BEST_66_1",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, can I come along? I'm ready to go!",
     "fr": ""
   },
@@ -278,6 +300,7 @@
   {
     "id": "MSG_BEST_68_1",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Please, allow me to come along. I trust{SAUT}I will meet your expectations.",
     "fr": ""
   },
@@ -290,6 +313,7 @@
   {
     "id": "MSG_BEST_69_1",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Could I come along? I feel like I'm in{SAUT}good shape.",
     "fr": ""
   },
@@ -302,6 +326,7 @@
   {
     "id": "MSG_BEST_70_1",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I'm at 3 times the power! Let's go!",
     "fr": ""
   },
@@ -314,6 +339,7 @@
   {
     "id": "MSG_BEST_71_1",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Would it be all right if I handled this?{SAUT}I promise I'll hold my own.",
     "fr": ""
   },
@@ -326,6 +352,7 @@
   {
     "id": "MSG_BEST_72_1",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I feel as though I could help out right{SAUT}now. Shall I come along?",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Welp, time to pop into that air duct―{SAUT}right, Joker?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* Fine, I guess I just hafta suck it{SAUT}up...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "We’ve followed the Phantom Thieves{SAUT}without hesitation―until now...",
     "fr": ""
   },
@@ -32,18 +35,21 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha, sorry... I guess that'll happen{SAUT}when you spend enough time with us.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Aw, it doesn’t bother me one bit. This is{SAUT}an invaluable experience for us!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Well, you’re awfully keen on doing this.{SAUT}What’s with the enthusiasm?",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_018",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Um, it seems like he doesn’t see you{SAUT}that way at all...",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Tsk tsk. If you want to call yourself{SAUT}cool and debonair, you have to be{SAUT}more like me!",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Well then... Should we prepare to head{SAUT}into the duct?",
     "fr": ""
   },
@@ -140,6 +149,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Um... Joker, you’re used to traveling{SAUT}through ducts, right?{PAGE}This is my first time doing it―do you{SAUT}have any advice for me?",
     "fr": ""
   },
@@ -152,6 +162,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That's true. Fear is your enemy.",
     "fr": ""
   },
@@ -188,6 +199,7 @@
   {
     "id": "MSG_038",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "No, Amada-kun... You should definitely{SAUT}keep your eyes open.",
     "fr": ""
   },
@@ -206,18 +218,21 @@
   {
     "id": "MSG_041",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, now that you mention it... How have{SAUT}we managed until now?",
     "fr": ""
   },
   {
     "id": "MSG_042",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Heheheh... Don’t sell my acrobatic skills{SAUT}so short!",
     "fr": ""
   },
   {
     "id": "MSG_043",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I guess we’ll just sort of... jam him{SAUT}through there?",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Alrighty! Now that we've made it{SAUT}through the door, let's find the house.{PAGE}Wait a minute... There are a bunch of{SAUT}houses here! How're we supposed to{SAUT}know which one it is?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "It's at the end of a blocked path. Then{SAUT}again, we could just search them all and{SAUT}use the process of elimination.{PAGE}Of course, I forgot there are scary{SAUT}Shadows waiting for us. So... don't freak{SAUT}out, anyone.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Tsh, who do you think I am? Don't{SAUT}undersell the charge commander{SAUT}of the Phantom Thieves!",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I was just wondering, how do you all{SAUT}stay so strong?{PAGE}You're always so confident, no matter{SAUT}what enemies you face, no matter how{SAUT}scary they are...",
     "fr": ""
   },
@@ -86,12 +90,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Do you think they know that we can{SAUT}hear everything they're saying?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No, they don't realize how loud their{SAUT}voices are, the goofballs.{PAGE}But how does it make you feel, what{SAUT}they're saying?",
     "fr": ""
   },
@@ -104,12 +110,14 @@
   {
     "id": "MSG_018",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Haha. Yeah, it kind of is. It makes me{SAUT}glad, though.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "*giggle* You're trying to deflect, but{SAUT}your face looks pretty happy.",
     "fr": ""
   },
@@ -134,6 +142,7 @@
   {
     "id": "MSG_023",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "We better not let all that goodwill go to{SAUT}waste, that's all I can say!{PAGE}Especially when the house we're{SAUT}looking for is so close. Let's stay sharp{SAUT}out there.",
     "fr": ""
   }

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, we're supposed to be heading to{SAUT}3rd Avenue.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh right―the place packed with FOEs{SAUT}and searchlights, right?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, we'll need to go through there{SAUT}with extra caution. But, first we need{SAUT}to head to 3rd Avenue!",
     "fr": ""
   },

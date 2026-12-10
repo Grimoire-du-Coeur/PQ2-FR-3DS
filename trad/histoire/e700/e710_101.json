@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "There's another of those ladders here{SAUT}like the one we saw earlier.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes―but there's nothing we can do{SAUT}about it right now. Let's keep going...",
     "fr": ""
   }

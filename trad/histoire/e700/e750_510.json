@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Everyone, Enlil's up ahead! This reading{SAUT}I'm getting from her―it's like she's the{SAUT}center of a raging storm...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Well... We made it. Ready, Joker?",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Okay. Everyone, brace yourselves...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "That's right! We've got to stop Enlil!",
     "fr": ""
   },

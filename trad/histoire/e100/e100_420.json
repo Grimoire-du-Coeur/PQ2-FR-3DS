@@ -7,6 +7,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Ah, you've stopped by.",
     "fr": ""
   },
@@ -25,6 +26,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Aha, so this must be what is called an{SAUT}\"interrogation\"... I'm rather excited{SAUT}to be experiencing this firsthand.",
     "fr": ""
   },

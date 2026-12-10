@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Whaaa!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Oh, the door opened.{PAGE}...Wait, why did you freak out over that?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "You're wondering about that too, huh?{SAUT}Well, we should probably keep moving{SAUT}for now, at least.",
     "fr": ""
   }

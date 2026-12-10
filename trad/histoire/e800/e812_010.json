@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Pardon me, {f 6 1 30 0 0 0}.{PAGE}Do you happen to know of this thing{SAUT}that's popular amongst the young and{SAUT}hip called \"chu-rros\"?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You mean \"churros,\" like the snack?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Huh? Really?{PAGE}They're like long, thin donuts covered{SAUT}with cinnamon and sugar!",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "It's crunchy on the outside, super soft{SAUT}on the inside, and jam-packed with{SAUT}sweet, sugary goodness.",
     "fr": ""
   },

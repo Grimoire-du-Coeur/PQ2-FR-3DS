@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Ambling around a fairytale-like world{SAUT}harvesting fruit...{PAGE}Goodness, it was like a dream on the{SAUT}screen. I felt so relaxed I was falling{SAUT}asleep... Oh, did I say that out loud?{PAGE}That was a playful exaggeration. What I{SAUT}meant to say was that I quite enjoyed{SAUT}such a calming and pleasant experience.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "She was sleeping.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Definitely.",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I mean, all we did was walk around, but{SAUT}I had a good time all the same.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "And it provided quality time for talking{SAUT}with companions, an important thing that{SAUT}gets forgotten in a group this size.",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "So I guess it wasn't too bad. Looks like{SAUT}everyone's morale went up, at least.{PAGE}So thank you, Elizabeth.",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "That's Elizabeth, as cunning as ever...",
     "fr": ""
   }

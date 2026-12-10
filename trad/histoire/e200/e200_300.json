@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Whew, that was close!{PAGE}Thanks for coming, guys! You really{SAUT}saved our asses.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yosukeeeee! You're human after aaaall!",
     "fr": ""
   },
@@ -32,12 +34,14 @@
   {
     "id": "MSG_005",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "These are our companions that we met{SAUT}here. They're Persona-users, just like us.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We got sucked into this world just{SAUT}like you did.{PAGE}Now we've teamed up to find a way{SAUT}back to our own worlds. Pleased to{SAUT}meet you!",
     "fr": ""
   },
@@ -68,6 +72,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You fought your way here... all by{SAUT}yourself? That's badass, Yosuke-senpai!",
     "fr": ""
   },
@@ -80,6 +85,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Timid herbivore",
+    "locuteur_fr": "",
     "en": "Um... Thank you...",
     "fr": ""
   },
@@ -92,30 +98,35 @@
   {
     "id": "MSG_017",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "See? We saved her! Aren't you glad?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh yeah! As good an ending as we{SAUT}could ask for!",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Don't they seem to be reacting kinda...{SAUT}strangely?",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Stubborn herbivore",
+    "locuteur_fr": "",
     "en": "So... Should we do the thing?",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "...Y-Yeah, I guess so.",
     "fr": ""
   },
@@ -140,6 +151,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey! What the hell!?",
     "fr": ""
   },
@@ -158,12 +170,14 @@
   {
     "id": "MSG_032",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "But, why?",
     "fr": ""
   },
   {
     "id": "MSG_033",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "......{PAGE}*sigh* It's all your fault...",
     "fr": ""
   },
@@ -194,6 +208,7 @@
   {
     "id": "MSG_038",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "And there they go...",
     "fr": ""
   },
@@ -212,6 +227,7 @@
   {
     "id": "MSG_041",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Yeah―Yosuke-kun seems exhausted,{SAUT}too. It might be better if we talked{SAUT}about it in a safer place.",
     "fr": ""
   },
@@ -230,6 +246,7 @@
   {
     "id": "MSG_044",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Well then, let's return to the movie{SAUT}theater.",
     "fr": ""
   },

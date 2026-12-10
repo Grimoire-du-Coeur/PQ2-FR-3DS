@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Whew... It looks like we've still got quite{SAUT}a ways to go. Are you holding up all right,{SAUT}Hikari-chan?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm okay, thanks.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "The more we walk on this film floor,{SAUT}the more I feel like it's draining my{SAUT}energy.{PAGE}Hmh... So this is what Enlil calls{SAUT}\"salvation.\"",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "If reality's too painful for someone,{SAUT}she offers them the option to escape it.{SAUT}I suppose that's a kind of salvation...{PAGE}But I wouldn't have anything to do with{SAUT}it, myself. If I only ran from my problems,{SAUT}none of them would ever be solved.",
     "fr": ""
   },
@@ -32,18 +36,21 @@
   {
     "id": "MSG_005",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "But man, to think Nagi-san turned out{SAUT}to be the baddie causing all of this...{PAGE}She seemed so nice, and caring, and{SAUT}gorgeous... Totally the ideal older-sister{SAUT}type!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ugh... That kind of talk totally grosses{SAUT}me out.",
     "fr": ""
   },
@@ -56,6 +63,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "...Huh? Sorry, I wasn't listening.",
     "fr": ""
   },
@@ -74,6 +82,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I am able to recall Junpei-san teaching{SAUT}me about this ordinance previously...{PAGE}It is a command forbidding anyone{SAUT}from treating Junpei-san lower than{SAUT}a grasshopper.",
     "fr": ""
   },
@@ -92,24 +101,28 @@
   {
     "id": "MSG_015",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Uh, but doesn't that mean you get{SAUT}treated lower than a grasshopper{SAUT}in any reality?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I think I've finally deduced the true{SAUT}hierarchy of SEES...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Moving on from grasshopper talk―the{SAUT}woman we knew as Nagi showed us{SAUT}great kindness while in the theater...{PAGE}Was that all to deceive us as well?{SAUT}It seems awfully counterintuitive,{SAUT}considering the amount of support.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Even after ruining her plans for{SAUT}Hikari-chan, she didn't exactly bear{SAUT}any ill will towards us...{PAGE}To be honest, she sort of just brushed{SAUT}us off and let us go on our way.",
     "fr": ""
   },
@@ -128,6 +141,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Well, whatever her deal is, it doesn't{SAUT}change what we've gotta do...{PAGE}We've gotta bust up this bullshit{SAUT}\"salvation\" she's runnin' here―{SAUT}for good.",
     "fr": ""
   },
@@ -152,6 +166,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "The Investigation Team is on the case!",
     "fr": ""
   },
@@ -218,6 +233,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Don't be so down, Grass―{PAGE}―Junpei-kun... Ah, why don't we hurry{SAUT}along so we don't get left behind?",
     "fr": ""
   },

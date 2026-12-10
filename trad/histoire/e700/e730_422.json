@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, we can't go that way. It looks like{SAUT}we're gonna have to find some other{SAUT}path.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "It's a pain in the butt, but there's not{SAUT}much we can do about it. Why don't{SAUT}we get going?",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Hey! That's a {f 4 4 3 0 1607}!{PAGE}We'll make it so you can summon{SAUT}{f 0 1 2}Gemori{f 0 1 0} through special fusion!",
     "fr": ""
   },
@@ -152,6 +153,7 @@
   {
     "id": "MSG_090",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Hm...?",
     "fr": ""
   },

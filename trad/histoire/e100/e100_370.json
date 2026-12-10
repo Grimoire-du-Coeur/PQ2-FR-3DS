@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "*gasp* *pant* We should be fine...{SAUT}Now that we're back...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Good job on the escape, guys! Your{SAUT}moves were especially awesome,{SAUT}{f 6 1 27 0 0 0}!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "*pant* *pant* I... I was barely able{SAUT}to keep up.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Heh, that's nothing to be surprised over.{SAUT}Our real power comes from―",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Man, he just froze us in our tracks...{SAUT}That was all thanks to the statue, right?",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "He's finally revealed his true colors...{SAUT}We need to find a way to counter or{SAUT}disable the statue's ability.",
     "fr": ""
   },
@@ -158,6 +164,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Ah, I don't think we need to worry about{SAUT}its weight. Do you remember its peculiar{SAUT}behavior?",
     "fr": ""
   },

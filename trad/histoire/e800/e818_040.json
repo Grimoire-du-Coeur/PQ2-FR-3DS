@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "So this is the second one, huh...? Seems{SAUT}awfully shiny.{PAGE}I know it's part of a Shadow, but if no{SAUT}one told me, I might've ended up using{SAUT}it as some kind of accessory.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "That sounds like the Yukari I know.{SAUT}She's got quite an eye for fashion!",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "That leaves just one more rare material.{SAUT}You guys are going at a great pace!",
     "fr": ""
   },
@@ -86,6 +89,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "At first, it felt kinda weird having{SAUT}someone you've never met know you{SAUT}really well.{PAGE}But if the other me says she's a{SAUT}friend, then it's all good!{PAGE}I mean, it's me. I can trust myself, right?",
     "fr": ""
   },

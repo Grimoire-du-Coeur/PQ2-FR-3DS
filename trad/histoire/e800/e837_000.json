@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Whew, we've covered a lot of ground.{SAUT}I think a break would do us good―",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Here goes! The Satonaka-style secret{SAUT}art... Dragon Kiiick!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Not bad! But too slow!",
     "fr": ""
   },
@@ -158,6 +161,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, Queen! Mitsuru-san says we{SAUT}should head out soon.",
     "fr": ""
   },

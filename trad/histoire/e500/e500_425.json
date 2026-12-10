@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Upset woman",
+    "locuteur_fr": "",
     "en": "Ah... I remember now...{SAUT}What I really wanted...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Languid man",
+    "locuteur_fr": "",
     "en": "That's right... Deep down,{SAUT}I didn't want to give up!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Despondent woman",
+    "locuteur_fr": "",
     "en": "I won't give up yet either. I'm going{SAUT}to stick it out just a bit longer!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Listless man",
+    "locuteur_fr": "",
     "en": "Haha... Guess all we needed{SAUT}was a bit of courage...{PAGE}Thank you...",
     "fr": ""
   }

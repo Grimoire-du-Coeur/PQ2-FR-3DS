@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Did we find Kamoshida Square?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I bet we did―check that out...",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Kamoshida's Palace was effin' gross, but{SAUT}this is pretty far up there, too...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Blugh...!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "What's wrong!?",
     "fr": ""
   },
@@ -50,18 +55,21 @@
   {
     "id": "MSG_008",
     "locuteur": "Heroic voice?",
+    "locuteur_fr": "",
     "en": "YOU are the ones who are{SAUT}reprehensible!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wha―!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "HAHAHA! Well done in making it this{SAUT}far, evildoers of my Kamo City!",
     "fr": ""
   },
@@ -74,6 +82,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Everyone!",
     "fr": ""
   },
@@ -116,18 +125,21 @@
   {
     "id": "MSG_018",
     "locuteur": "Brazen man",
+    "locuteur_fr": "",
     "en": "Those are the criminals, right?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Weary woman",
+    "locuteur_fr": "",
     "en": "If Kamoshidaman says so, then they{SAUT}have to be...",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Agitated man",
+    "locuteur_fr": "",
     "en": "If you say they're criminals, then{SAUT}take 'em down!",
     "fr": ""
   },
@@ -176,6 +188,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Oh dear, I don't think talking this{SAUT}through is getting us anywhere.{SAUT}What should we do now?",
     "fr": ""
   },

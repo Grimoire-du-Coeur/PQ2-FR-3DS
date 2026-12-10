@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The objective of this special{SAUT}screening...{PAGE}Is to clear the specified floor of{SAUT}A.I.G.I.S.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "That's it? We already know that floor{SAUT}pretty well. Won't this be easy?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "When you say the layout's become{SAUT}complex... How exactly did it change?",
     "fr": ""
   },
@@ -44,24 +47,28 @@
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ugh, that's already more than I{SAUT}wanted to know.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Ngh... You mean to say we have to{SAUT}navigate such a nightmare?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Um, guys? Words can hurt too, y'know.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "There's no point discussing it here.{SAUT}Let's go in and see for ourselves.",
     "fr": ""
   },
@@ -74,24 +81,28 @@
   {
     "id": "MSG_012",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Right. We have a splendid map, and{SAUT}helpful navigators besides!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Don't worry. You already got a map,{SAUT}and we'll be navigating for you.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yeah, we'll be here to support you.{SAUT}Make sure to come straight back if{SAUT}it gets too rough out there.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right! Then it's settled.{PAGE}It might be a long trek, and we might{SAUT}get lost. Make sure we're prepared.",
     "fr": ""
   }

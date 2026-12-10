@@ -2,42 +2,49 @@
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I knew that was going to be unsavory,{SAUT}but still...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I dunno how else to put it―that was{SAUT}some messed-up shit. I can't believe{SAUT}people really did that to her.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "All she wanted to do was help her{SAUT}friend, but she ended up getting{SAUT}the boot herself instead...{PAGE}Even if they had made their points with{SAUT}their fists, it wouldn't be fair to gang up{SAUT}on one person. I don't get that song at all.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whoa, whoa! What makes you think a{SAUT}fistfight would solve what we just saw!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I cannot even imagine how much this{SAUT}incident hurt Hikari-san...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Middle school Hikari",
+    "locuteur_fr": "",
     "en": "What are friends? If our opinions are{SAUT}different... we can't be friends anymore?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Why was I friendly with Miyuki-chan{SAUT}in the first place?{PAGE}Everyone was avoiding her, too...",
     "fr": ""
   },
@@ -80,12 +87,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Sulky schoolgirl",
+    "locuteur_fr": "",
     "en": "Hikari really is such a mood killer.{SAUT}Don't you think so too, Miyuki?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Miyuki",
+    "locuteur_fr": "",
     "en": "Y-Yeah...",
     "fr": ""
   },
@@ -98,6 +107,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Loud schoolgirl",
+    "locuteur_fr": "",
     "en": "Ugh, shut up already! When it comes to{SAUT}a pain like you...",
     "fr": ""
   },
@@ -116,6 +126,7 @@
   {
     "id": "MSG_018",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Here it comes―let's go!",
     "fr": ""
   }

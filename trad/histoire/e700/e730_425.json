@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I'm getting a strong reading beyond that{SAUT}door! It may be that Overseer robot!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "We should assume that he will be quite{SAUT}tough. Going back to the theater to{SAUT}regroup is something to consider.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That's a good point. Joker, what's your{SAUT}call?",
     "fr": ""
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "All right. We should be okay for{SAUT}a while.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hahahaha! Those who delay my meal{SAUT}are beyond forgiveness!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "It's amazing what he'll do for food... He{SAUT}almost reminds me of Chie and her love{SAUT}of meat.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "I'm not that bad, am I!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I don't know 'bout that... I feel like it's{SAUT}pretty much the same.",
     "fr": ""
   },

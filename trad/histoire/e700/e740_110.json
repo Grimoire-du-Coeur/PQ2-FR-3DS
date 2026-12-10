@@ -2,48 +2,56 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Ah! What is... this hole?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Dude! That stump... Is that a face!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "And, to round it out... is this a Teddie!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You've got nothin' to do with this!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I don't have a clue what that stump{SAUT}is for, but it could be some kind of{SAUT}mechanism within this movie...{PAGE}Perhaps {f 0 1 2}that nose is a switch of{SAUT}some sort{f 0 1 0}.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Nose?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Nose?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Nose? You mean like...",
     "fr": ""
   },

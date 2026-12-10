@@ -2,30 +2,35 @@
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Have you recovered?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Ribbon... Thank goodness you booted{SAUT}back up.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "How are you? Do you remember who{SAUT}you are?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "I AM... UIY-2249...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Ah...",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ribbon!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hell yeah! We did it!",
     "fr": ""
   },
@@ -62,6 +69,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It was a gamble, but it seems to have{SAUT}been successful.{PAGE}But, to think that you had an Orgia{SAUT}Mode too... Was that your doing,{SAUT}Oracle?",
     "fr": ""
   },
@@ -80,12 +88,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Heh, that's an admirable attitude. Looks{SAUT}like you've changed quite a bit, Ribbon.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "And it's thanks to you that the Mother{SAUT}Computer is gone. You're free now.",
     "fr": ""
   },
@@ -98,6 +108,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Indeed. However, this isn't the real{SAUT}end of everything.{PAGE}What will become of this world{SAUT}and Ribbon-san now?",
     "fr": ""
   },
@@ -116,6 +127,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ooh, that's amazing! We'll be cheering{SAUT}you on! Right, Joker?",
     "fr": ""
   },
@@ -206,12 +218,14 @@
   {
     "id": "MSG_035",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "There she goes...",
     "fr": ""
   },
   {
     "id": "MSG_036",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "So, I guess we've closed this case, huh?{SAUT}We turned the ending into a happy one...",
     "fr": ""
   },
@@ -254,6 +268,7 @@
   {
     "id": "MSG_041",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "If you need to cry, I'll lend you my chest.{SAUT}Come now, let it all out onto Teddie!",
     "fr": ""
   },
@@ -308,6 +323,7 @@
   {
     "id": "MSG_052",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "That's right. And what's more, you can{SAUT}rely on me more than the me you know,{SAUT}y'know?{PAGE}I am the true hero fated to save{SAUT}the world! Leave it to me, THE Junpei{SAUT}Iori! ...Well, A Junpei.",
     "fr": ""
   },
@@ -332,6 +348,7 @@
   {
     "id": "MSG_056",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "*giggle* Well then, I hope we can grow{SAUT}to be even closer companions from{SAUT}here on out.{PAGE}I'll do my best with the backup, so let's{SAUT}do what we can to escape this world!",
     "fr": ""
   }

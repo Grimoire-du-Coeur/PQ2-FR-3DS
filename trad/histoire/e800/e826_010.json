@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "This next special screening promises to{SAUT}be a rather action-packed adventure...{PAGE}It's a treasure hunt. Your task will be to{SAUT}locate the hidden treasure deep within{SAUT}the jungle!",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah. Finding treasure is the Phantom{SAUT}Thieves' specialty.{PAGE}So what kind of treasure is it?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "...What happened to the researcher―",
     "fr": ""
   },
@@ -38,18 +41,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Guess he tempted fate...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "So it was a present to his girlfriend...?{SAUT}I'm kinda curious about what it was.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "He said it was the embodiment of{SAUT}beauty. Maybe it's some kind of jewel?",
     "fr": ""
   },
@@ -62,18 +68,21 @@
   {
     "id": "MSG_010",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "The girls sure are excited about this...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ooh! This is it!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Huh!? What're you goin' on about!?",
     "fr": ""
   },
@@ -98,12 +107,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san says he has no idea{SAUT}what you're talking about.",
     "fr": ""
   },
@@ -164,6 +175,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "What about you, Koro-chan?",
     "fr": ""
   },

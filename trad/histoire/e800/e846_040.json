@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oh no...! The music...!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Aw, that's a shame. Guess we should{SAUT}head back and get the music again...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We've only got 46 steps, Joker!{SAUT}Make sure not to waste any!",
     "fr": ""
   },

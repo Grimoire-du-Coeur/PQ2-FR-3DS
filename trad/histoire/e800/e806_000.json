@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Yusuke-kun, you study art, right?{PAGE}If you don't mind, do you think you{SAUT}could give me some drawing tips?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Are you interested in art as well,{SAUT}Amagi-san?",
     "fr": ""
   },
@@ -194,6 +196,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Heeey! I heard there's a new{SAUT}ticket available.{PAGE}Hm? What're you smirking at,{SAUT}Inari? Anyway, let's go!",
     "fr": ""
   },

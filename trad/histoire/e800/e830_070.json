@@ -2,54 +2,63 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "So you managed to root out the{SAUT}truth of the complex labyrinth, and{SAUT}made it to safety.{PAGE}Just as the word \"GROW\" guided you,{SAUT}the path you followed was indeed one{SAUT}of self-betterment.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Uh huh. I had a feeling you'd bring{SAUT}that up.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Heh... Sounds familiar.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "It's weird, though. The entire labyrinth{SAUT}really did change somehow.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Maybe there's some hidden meaning{SAUT}to it... or maybe I'm overthinking it.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "The heart of a labyrinth is allowed to{SAUT}change! Just like the heart of a fair{SAUT}bear maiden!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Ahaha! Whatever you say.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "You still hangin' out way over here?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hahaha... You're one to talk.{PAGE}Sorry, I don't mean to worry you.{SAUT}You needn't feel obligated to talk{SAUT}to me.",
     "fr": ""
   },
@@ -74,6 +83,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Shinji, give me a hand! I got you a{SAUT}mitt, so help me do some drills!{PAGE}Hey, Shinji! Where'd you go?",
     "fr": ""
   },

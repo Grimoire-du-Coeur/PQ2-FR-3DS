@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Hm?{PAGE}This door seems to be locked. I doubt{SAUT}we can pass through here...{PAGE}If we found a key for it, though...{SAUT}Let's search for an alternate route{SAUT}for now.",
     "fr": ""
   },
@@ -20,12 +21,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Right, let's get that key card out.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Mechanical voice",
+    "locuteur_fr": "",
     "en": "AUTHORIZATION COMPLETE.{SAUT}DOOR UNLOCKED.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Yes, let's give it a try.",
     "fr": ""
   },

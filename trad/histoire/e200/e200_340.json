@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Carnivore",
+    "locuteur_fr": "",
     "en": "GRRRROOOOOOOAR!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "AAAAAAAH! Whatdowedo!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Crap! Retreat!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, NOW what do we do? We can't go{SAUT}any further without passing through{SAUT}there...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I haven't seen any gates in the vicinity.{SAUT}I doubt we can trap it somewhere.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ooh, I know! Why don't we use{SAUT}somebody as bait and sneak past it{SAUT}while it's distracted?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh, are you volunteering, Chie?",
     "fr": ""
   },
@@ -50,6 +57,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Chie-chan!? Why are you looking{SAUT}at me!?{PAGE}Don't tell me... You're not all going to{SAUT}gang up on me, are you?",
     "fr": ""
   },
@@ -74,6 +82,7 @@
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Isn't that a... bit too cruel?",
     "fr": ""
   },
@@ -86,12 +95,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I see... a plan to bait it with{SAUT}an appropriate meal.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Carnivores eat meat, so... Where around{SAUT}here could we get some?",
     "fr": ""
   },
@@ -110,6 +121,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Although, I must say, I'm a bit curious{SAUT}as to what it's like.",
     "fr": ""
   },
@@ -140,6 +152,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Um, please don't take him seriously,{SAUT}okay? I'm sure Joker is just... joking.",
     "fr": ""
   },
@@ -152,6 +165,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, since those electric gates are still{SAUT}functional, perhaps the food storage{SAUT}units are running properly as well?",
     "fr": ""
   },
@@ -182,6 +196,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right, let's go swipe some frozen meat!",
     "fr": ""
   }

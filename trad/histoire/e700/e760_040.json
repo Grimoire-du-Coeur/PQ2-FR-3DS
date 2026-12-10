@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Aww, it's a dead end.{PAGE}These things really know how to kill the{SAUT}momentum...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, I get wanting to hurry, but there's{SAUT}no point getting irritated. Right, Joker?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Agreed, I think it'd be best to make{SAUT}most of this place and enjoy it.",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Real-life dinosaurs are definitely scary...{SAUT}but it's true this is a once in a lifetime{SAUT}experience.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I must agree as well.{PAGE}This world is packed with such inspiring{SAUT}sights... My creative juices are positively{SAUT}overflowing.",
     "fr": ""
   },

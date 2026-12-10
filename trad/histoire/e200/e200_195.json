@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, uh, it looks like Zabby's getting{SAUT}pretty tired of waiting for you guys to{SAUT}come find out what she has to say...{PAGE}She's all huddled up next to the ticket{SAUT}machine... Navigating while she glares{SAUT}at me silently is getting real awkward.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh yeah, she said the machine started{SAUT}shining all of a sudden. Should we head{SAUT}back, Joker?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Mmhm, one oughtn't make a lady wait.{SAUT}You must be a gentleman at heart, Joker.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Hm? What do you mean by that?{PAGE}If she's feeling lonely, isn't it our duty{SAUT}to at least go and spend time with her?",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I don't really get what you're all talking{SAUT}about―but we should at least go hear{SAUT}what she has to say.{PAGE}We're at a good stopping point here,{SAUT}so let's head back. We'll resume{SAUT}the search for Yosuke after that.",
     "fr": ""
   }

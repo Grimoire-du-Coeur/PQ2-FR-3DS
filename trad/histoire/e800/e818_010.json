@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The goal of this next special screening is{SAUT}to collect three types of materials.{PAGE}Now, if our material specialist would{SAUT}please describe the materials in detail...{SAUT}Theo! Theo, where are you!?{PAGE}Theo, get out here, or so help me, I will{SAUT}fill your popcorn machine with soybean{SAUT}powder and―",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "I-I'm here! How can I help you, Sister?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Rare materials...? What a drag...",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah, what's going on?",
     "fr": ""
   },
@@ -104,6 +108,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I don't know how I feel about bulky...",
     "fr": ""
   },

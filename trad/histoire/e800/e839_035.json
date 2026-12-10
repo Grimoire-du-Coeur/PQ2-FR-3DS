@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Relaxed flower",
+    "locuteur_fr": "",
     "en": "Hehehehehe. The \"black thing\" was{SAUT}taken away.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Cheerful Flower",
+    "locuteur_fr": "",
     "en": "And taken down below.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Relaxed Flower",
+    "locuteur_fr": "",
     "en": "They wanted it all to themselves.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I still dunno what the hell they're{SAUT}talking about, but this \"black thing\" has{SAUT}gotta be somewhere down below, right?{PAGE}Let's just look around that spot Hikari{SAUT}marked on the map.",
     "fr": ""
   }

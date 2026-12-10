@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Tch, this is a dead end too...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I know we mustn't fret, but these do{SAUT}test my patience.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "My legs are super sore. I need a break.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Well, we're definitely making progress.{SAUT}You're all so amazing... How can you{SAUT}be so strong?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Heheh, your cheering us on's helping{SAUT}out a lot too, Hikari-chan.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "...Yeah. Here's hopin'.{PAGE}Welp, Hikari's doin' her best, so this{SAUT}ain't the time for us to be sittin' on our{SAUT}asses!",
     "fr": ""
   },

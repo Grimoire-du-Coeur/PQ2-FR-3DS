@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hooray! We did it!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Congratulations, Teddie-san.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "It was a good battle. That finishes{SAUT}the mission, too.",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hahaha... You did great, Teddie.{SAUT}You can come home now!",
     "fr": ""
   }

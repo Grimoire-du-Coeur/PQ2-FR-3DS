@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Wha―We're locked in!? Talk about{SAUT}a cliché turn of events!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Oh shit, is this some kind of trap!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Quiet! I can hear something.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Exam system AI",
+    "locuteur_fr": "",
     "en": "UNITS TK-00, 03, 05, 06, 08.{SAUT}UNITS YS-01, 06.{PAGE}UNIT IW-04. UNIT UIY-2249.{PAGE}INITIATING THE \"KNOWLEDGE\"{SAUT}EVALUATION EXAM. PLEASE ANSWER{SAUT}THE FOLLOWING QUESTIONS.{PAGE}NOTE: COOPERATION IS REQUIRED{SAUT}IN THIS TEST. IF A TASK IS FAILED, ALL{SAUT}WILL FACE THE CONSEQUENCES.{PAGE}EACH UNIT WILL BE CONSIDERED{SAUT}CRITICALLY ERRONEOUS AND{SAUT}DISPOSED OF IMMEDIATELY.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "\"Disposed of\"!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, this is pretty much what I'd{SAUT}expected. We need to solve the{SAUT}problems before we're \"disposed of.\"",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Calm down, will you? We can't leave{SAUT}this place until we answer the questions.",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "This exam... It's the type that becomes{SAUT}more difficult to answer, the further{SAUT}we get through the questions.{PAGE}It'd be best if those who are more{SAUT}confident in their knowledge would{SAUT}answer later in the order.",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "I AM CAPABLE OF ANSWERING{SAUT}GENERAL QUERIES.",
     "fr": ""
   },
@@ -823,36 +832,42 @@
   {
     "id": "MSG_135",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Now that I think about it, wouldn't this{SAUT}be easier if we just put ourselves on{SAUT}the scale?",
     "fr": ""
   },
   {
     "id": "MSG_136",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Now that's our Sensei for you! I've been{SAUT}thinking the same thing this entire time!",
     "fr": ""
   },
   {
     "id": "MSG_137",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Don't gimme that bullshit! You looked{SAUT}like you were wetting your suit until like{SAUT}three seconds ago!",
     "fr": ""
   },
   {
     "id": "MSG_138",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Heh... That's pretty good.",
     "fr": ""
   },
   {
     "id": "MSG_139",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey, quit wastin' time chuckling at{SAUT}frivolous shit and line up for the scale!",
     "fr": ""
   },
   {
     "id": "MSG_140",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ah―Hang on! Can we, uh... not hop on{SAUT}there one at a time? Please!?",
     "fr": ""
   },
@@ -864,36 +879,42 @@
   {
     "id": "MSG_142",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I'll go first, so―everyone, just follow{SAUT}my lead!",
     "fr": ""
   },
   {
     "id": "MSG_143",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Right! I'll do my best!",
     "fr": ""
   },
   {
     "id": "MSG_144",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Yeah, me too!",
     "fr": ""
   },
   {
     "id": "MSG_145",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wow, {f 6 1 27 0 0 0}-chan's really{SAUT}doing a great job.",
     "fr": ""
   },
   {
     "id": "MSG_146",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Yeah, she's a natural leader.",
     "fr": ""
   },
   {
     "id": "MSG_147",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   }
