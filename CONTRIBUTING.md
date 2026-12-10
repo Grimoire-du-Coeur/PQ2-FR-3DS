@@ -38,7 +38,7 @@ liste d'entrées, une par message :
 |---|---|---|
 | `id` | repère du message dans le jeu | **non** |
 | `locuteur` | qui parle, en anglais : c'est le nom du jeu | **non** |
-| `locuteur_fr` | le nom français de celui qui parle, à ajouter juste sous `locuteur` (voir § 6) | **oui** |
+| `locuteur_fr` | le nom français de celui qui parle, sur sa première réplique de la scène ; vide = nom inchangé (voir § 6) | **oui** |
 | `choix` | `true` si le message est un choix proposé au joueur | **non** |
 | `en` | le texte anglais du jeu, ta référence | **non** |
 | `max` | place du texte dans le jeu, en octets (noms d'objets et de lieux, menus du camp) | **non** |
@@ -105,9 +105,10 @@ anglaise du message**, et des `{SAUT}` pour couper.
 
 - **Noms des personnages qui parlent** : les prénoms restent tels quels ;
   seuls les noms communs se traduisent (« Despondent woman's voice » →
-  « Voix d'une femme abattue »). Le plus simple : dans la scène que tu
-  traduis, ajoute `"locuteur_fr"` juste sous le `"locuteur"` anglais, **sur
-  une seule réplique** :
+  « Voix d'une femme abattue »). Dans chaque scène, la **première réplique
+  de chaque personnage** a une case `"locuteur_fr"` juste sous le
+  `"locuteur"` anglais : c'est là qu'on écrit son nom français. Les
+  répliques suivantes du même personnage n'en ont pas, c'est normal :
 
   ```json
   {
@@ -120,7 +121,8 @@ anglaise du message**, et des `{SAUT}` pour couper.
   ```
 
   Le nom vaut alors pour toutes les répliques de ce personnage dans la
-  scène, et pour les autres scènes où personne ne l'a encore traduit. Ne
+  scène, et pour les autres scènes où personne ne l'a encore traduit. Une
+  case vide garde le nom tel quel : pas besoin d'y recopier « Ryuji ». Ne
   modifie pas `"locuteur"` lui-même : c'est par lui que le build retrouve le
   nom dans le jeu. Un nom ne peut avoir qu'une traduction dans une scène.
   Pour fixer un nom pour tout le jeu, c'est dans
