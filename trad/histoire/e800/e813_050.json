@@ -7,12 +7,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Based on what we know of his behavior,{SAUT}Teddie was after one thing...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Right. Theodore's popcorn.",
     "fr": ""
   },
@@ -31,6 +33,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ohh? It's Nao-chan and Goro. What're{SAUT}you doing here?",
     "fr": ""
   },

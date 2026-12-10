@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "Ah, here―this is it! See? There's a thing{SAUT}sticking out of the box here...{PAGE}All you've gotta do is pull that.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Nice! Well, why don't we give it a shot?",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh? Nothin's happening.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, duh. We need to go back to{SAUT}that gate―{PAGE}Hm? A number...{PAGE}Wha―It's a countdown!?",
     "fr": ""
   },
@@ -44,18 +48,21 @@
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "What!? Nobody told me anything about{SAUT}an explosion!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Please, calm down. Take a look at the{SAUT}display...{PAGE}This most likely shows us the amount of{SAUT}time remaining before the electric{SAUT}current in the gate is reactivated.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Basically, we need to get past the gate{SAUT}before the countdown hits zero.",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ah, you wanna poke around a little{SAUT}more, then?",
     "fr": ""
   }

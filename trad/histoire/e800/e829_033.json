@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There we go! That's one down!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Phew... That wasn't too bad.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "We barely stood a chance at first...{SAUT}We've grown a lot stronger.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yeah, I'm even starting my growth{SAUT}spurt! Getting bigger and stronger every{SAUT}day!",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Right. We can't let our guard down. It's{SAUT}the strongest enemy here, after all.",
     "fr": ""
   },

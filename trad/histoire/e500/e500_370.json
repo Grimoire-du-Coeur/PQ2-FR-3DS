@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Dammit... No matter what we throw{SAUT}at her, we're getting nowhere!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "*pant* *pant* We're in real trouble if{SAUT}this keeps up...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "To think you'd be so adamant about{SAUT}defying your defeat... Any further{SAUT}resistance will only lead to your deaths.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Ngh... We're not done yet!",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Th-That's not true at all!",
     "fr": ""
   },
@@ -56,24 +61,28 @@
   {
     "id": "MSG_009",
     "locuteur": "Listless man",
+    "locuteur_fr": "",
     "en": "That... That's just like me...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Languid man",
+    "locuteur_fr": "",
     "en": "Yeah, all I could do was run away...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Despondent woman",
+    "locuteur_fr": "",
     "en": "But... What does that matter?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Upset woman",
+    "locuteur_fr": "",
     "en": "I can't do anything about it anyway...",
     "fr": ""
   },
@@ -164,12 +173,14 @@
   {
     "id": "MSG_027",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heheh, you tell her!",
     "fr": ""
   },
   {
     "id": "MSG_028",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hikari-chan's grown strong―and every{SAUT}last person in the theaters here can do{SAUT}the same thing!",
     "fr": ""
   }

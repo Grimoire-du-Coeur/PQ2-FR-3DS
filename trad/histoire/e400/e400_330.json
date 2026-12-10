@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Girl holding camera",
+    "locuteur_fr": "",
     "en": "Oh, Auntie... When did you get here?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari's aunt",
+    "locuteur_fr": "",
     "en": "Hikari-chan, what were you doing out{SAUT}so late?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "High school Hikari",
+    "locuteur_fr": "",
     "en": "I was just shooting a movie, that's all...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari's uncle",
+    "locuteur_fr": "",
     "en": "A movie? Great, looks like we know{SAUT}who to blame...",
     "fr": ""
   },

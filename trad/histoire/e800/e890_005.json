@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Nothing less than incredible.{SAUT}I accept my loss.",
     "fr": ""
   },
@@ -37,18 +38,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, the film's going all shiny!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It's faint, yes... but how oddly{SAUT}beautiful.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "It's just as I thought.",
     "fr": ""
   },
@@ -67,6 +71,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Um, you said this film is related to{SAUT}{f 6 1 29 0 0 0}-kun's power of the wild{SAUT}card, correct?",
     "fr": ""
   },
@@ -85,6 +90,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hmm... I have to say, I'm not seeing{SAUT}much changed on the outside.",
     "fr": ""
   },
@@ -115,6 +121,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "We found this film after a special{SAUT}screening where we needed{SAUT}{f 6 1 30 0 0 0}-kun to fight, right?{PAGE}I could see there being other{SAUT}screenings like it, maybe also{SAUT}requiring specific people...",
     "fr": ""
   },
@@ -139,6 +146,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoa, for real!? Thanks a lot,{SAUT}lady!",
     "fr": ""
   },
@@ -211,6 +219,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "...A hot dog? Your masterpiece is{SAUT}just a sausage in a bun...?",
     "fr": ""
   },

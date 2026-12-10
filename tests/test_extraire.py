@@ -29,7 +29,8 @@ def test_entrees(tmp_path):
     assert set(fichiers) == {"histoire/e100/e101.json", "systeme/init/aide.json",
                              extraire.LOCUTEURS}
     dlg, sel = fichiers["systeme/init/aide.json"]
-    assert dlg == {"id": "dlg_a", "locuteur": "Yosuke", "en": "Hello there!{PAGE}Bye.", "fr": ""}
+    assert dlg == {"id": "dlg_a", "locuteur": "Yosuke", "locuteur_fr": "",
+                   "en": "Hello there!{PAGE}Bye.", "fr": ""}
     assert sel == {"id": "sel_b", "choix": True, "en": "Yes{OPTION}No{OPTION}Maybe", "fr": ""}
     assert fichiers[extraire.LOCUTEURS] == [{"id": "Yosuke", "en": "Yosuke", "fr": ""}]
     assert orphelins == [] and revoir == []
@@ -75,6 +76,36 @@ def test_fr_conserve(tmp_path):
     assert dlg["fr"] == "Salut !{PAGE}Ciao." and dlg["commentaire"] == "ton familier"
     assert fichiers[extraire.LOCUTEURS][0]["fr"] == "Yosuke"
     assert revoir == []
+
+
+def test_nom_traduit_dans_la_scene_conserve(tmp_path):
+    anciennes = {("systeme/init/aide.json", "dlg_a"):
+                 {"id": "dlg_a", "locuteur": "Yosuke", "en": "Hello there!{PAGE}Bye.",
+                  "fr": "", "locuteur_fr": "Yôsuke"}}
+    fichiers, _, _ = extraire.construire(_scripts(tmp_path), anciennes)
+    dlg = fichiers["systeme/init/aide.json"][0]
+    assert list(dlg) == ["id", "locuteur", "locuteur_fr", "en", "fr"]      # sous le nom anglais
+    assert dlg["locuteur_fr"] == "Yôsuke"
+
+
+def test_une_case_pour_le_nom_sous_la_premiere_replique_de_chaque_personnage():
+    entrees = [{"id": "1", "locuteur": "Serious policeman", "en": "Hm.", "fr": ""},
+               {"id": "2", "locuteur": "Ryuji", "en": "Crap!", "fr": ""},
+               {"id": "3", "locuteur": "Serious policeman", "en": "Go!", "fr": ""},
+               {"id": "4", "choix": True, "en": "Yes{OPTION}No", "fr": ""}]
+    sortie = extraire.preparer_noms(entrees)
+    assert [list(e) for e in sortie] == [["id", "locuteur", "locuteur_fr", "en", "fr"],
+                                         ["id", "locuteur", "locuteur_fr", "en", "fr"],
+                                         ["id", "locuteur", "en", "fr"],
+                                         ["id", "choix", "en", "fr"]]
+    assert extraire.preparer_noms(sortie) == sortie                        # rien de plus au 2e passage
+
+
+def test_une_case_deja_remplie_plus_bas_est_gardee():
+    entrees = [{"id": "1", "locuteur": "Voice", "en": "Hm.", "fr": ""},
+               {"id": "2", "locuteur": "Voice", "locuteur_fr": "Voix", "en": "Go!", "fr": ""}]
+    sortie = extraire.preparer_noms(entrees)
+    assert sortie[0]["locuteur_fr"] == "" and sortie[1]["locuteur_fr"] == "Voix"
 
 
 def test_anglais_change(tmp_path):

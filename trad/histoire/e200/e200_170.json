@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, you're back!{PAGE}Sorry for the rush, but come with me{SAUT}to the box office―the blue chick's{SAUT}calling for us.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Did something happen?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Make our cheeks do WHAT!?{PAGE}How awful! I'll make sure to keep{SAUT}your cheeks in place, Futaba-chan!",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Yosuke-senpai's real considerate,{SAUT}isn't he...?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Say, Teddie: how do you get washed?",
     "fr": ""
   },
@@ -98,12 +103,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "It's a costume. He can take it off.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What... He has...?",
     "fr": ""
   },
@@ -152,6 +159,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Um, I'm sorry... It wasn't worth that{SAUT}much of a reaction.",
     "fr": ""
   },
@@ -164,6 +172,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Uh, not really...",
     "fr": ""
   },
@@ -188,18 +197,21 @@
   {
     "id": "MSG_031",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. My partner isn't a guy that goes{SAUT}down so easily.",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "We'll just have to continue doing what{SAUT}we can at the moment for now.",
     "fr": ""
   },
   {
     "id": "MSG_033",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh! That reminds me, isn't Elizabeth{SAUT}waiting for us? We should get going!",
     "fr": ""
   },
@@ -212,6 +224,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Sheesh... What a rowdy bunch.{SAUT}Okay, {f 6 1 30 0 0 0}, let's go.",
     "fr": ""
   }

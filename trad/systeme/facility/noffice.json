@@ -2,6 +2,7 @@
   {
     "id": "NOFFICE_HELLO_ELIZABETH_",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Which ticket would you like?",
     "fr": ""
   },
@@ -62,18 +63,21 @@
   {
     "id": "BBOARD_BATTLE_BEFORE_THE",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Theodore before battle",
     "fr": ""
   },
   {
     "id": "BBOARD_BATTLE_BEFORE_MAR",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Margaret before battle",
     "fr": ""
   },
   {
     "id": "BBOARD_BATTLE_BEFORE_TWI",
     "locuteur": "Twins",
+    "locuteur_fr": "",
     "en": "Twins before battle",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Thank you all for waiting.{PAGE}I would like to let you know that the{SAUT}special screening you all requested{SAUT}is now ready.",
     "fr": ""
   },
@@ -26,12 +27,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "The FOE in my movie...? You mean{SAUT}the cute teddie bear?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oh, over here! You were looking for{SAUT}a beary adorable Teddie bear?",
     "fr": ""
   },
@@ -50,18 +53,21 @@
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Just grin and bear it, Teddie.{SAUT}That bear bear-ly has the bearlike{SAUT}bearing you bear.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Approaching speeds of fifteen{SAUT}bears per minute.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Look, jokes aside... Are we seriously{SAUT}fighting this bear? Who even put in{SAUT}that request...?",
     "fr": ""
   },

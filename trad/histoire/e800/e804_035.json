@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whew... Looks like we made it through.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Man, this really does tire you out...",
     "fr": ""
   },
@@ -38,12 +40,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Even if you did join the Phantom{SAUT}Thieves, we'll always be there for you,{SAUT}Chie.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "The Investigation Team AND the{SAUT}Phantom Thieves, hm?{PAGE}With someone as passionate as you,{SAUT}Chie-chan, I bet you'd do great in both!",
     "fr": ""
   },
@@ -86,6 +90,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Uh, no thanks. We're good.",
     "fr": ""
   },
@@ -146,12 +151,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wha―? You guys've actually been to{SAUT}a nightclub?",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, Senpai sorta dragged us along...",
     "fr": ""
   },
@@ -164,6 +171,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That isn't to say it's good because it's{SAUT}expensive, but it certainly is delicious...",
     "fr": ""
   },
@@ -176,6 +184,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "But you guys have a national idol in{SAUT}your group...",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Distant scream",
+    "locuteur_fr": "",
     "en": "Aaaaaaaaaaaaah!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Wh-What was that...!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Come on, let's go check it out!",
     "fr": ""
   }

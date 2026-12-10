@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The special screening this time is{SAUT}an exploration of A.I.G.I.S.{PAGE}This time, the designated floor is{SAUT}absolutely chock-full of treasure!{PAGE}And so, your glorious mission this{SAUT}time is to gather all the filthy lucre{SAUT}you can find.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hehehe... Treasure, huh? You got{SAUT}my attention!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Don't get too excited, you friggin' cat.{SAUT}We just gotta raid Treasure Spots, right?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ugh... Warp zones are gonna throw{SAUT}us everywhere? That's gonna mess{SAUT}up my Ace Perspective...",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* I must say, I agree.{SAUT}These screenings have their own{SAUT}charm, too.{PAGE}Certainly, flashy action movies are{SAUT}exciting, but not when they're all{SAUT}an audience can watch.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hah. A fair point.{PAGE}Any movie can be a magnificent one...{SAUT}All first-class actors know this to be{SAUT}true.",
     "fr": ""
   },
@@ -104,6 +110,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Geez. It's like they got brainwashed.{SAUT}Still, I kind of admire that...{PAGE}Heh. Well if you're gonna be a leader,{SAUT}maybe you can learn a thing or two.",
     "fr": ""
   },

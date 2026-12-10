@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Third time's the charm! We got this!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Yeah! Let's do it!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm!? Could this be...!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh! You find one!?",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Seaweed? That would mean...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Fox! Look at this...!",
     "fr": ""
   },
@@ -98,6 +104,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Mission accomplished! Come on back,{SAUT}everyone!",
     "fr": ""
   },
@@ -116,6 +123,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "...Well, there you have it. Let's go, Joker.",
     "fr": ""
   }

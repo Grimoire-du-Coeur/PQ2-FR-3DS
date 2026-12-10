@@ -7,12 +7,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Say, {f 6 1 26 0 0 0}―about your world...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "She headed to the restroom.",
     "fr": ""
   },
@@ -25,18 +27,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "You're lookin' down in the dumps.{SAUT}I mean, I can understand why...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "If {f 6 1 27 0 0 0}'s telling the truth,{SAUT}then this is all even more like a sci-fi{SAUT}story.{PAGE}Doesn't it mean there's another me{SAUT}somewhere I don't know anything{SAUT}about?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "I've wondered about that kind of thing{SAUT}before, but... is it really possible?",
     "fr": ""
   },
@@ -55,6 +60,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Um, there's something I forgot to{SAUT}mention earlier...{PAGE}When the Phantom Thieves and the{SAUT}Investigation Team came to our rescue{SAUT}in the movie...{PAGE}For just a moment, Lucia misrecognized{SAUT}{f 6 1 27 0 0 0}-chan as our leader.",
     "fr": ""
   },
@@ -79,6 +85,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
@@ -91,6 +98,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Well, we're not figurin' anything out by{SAUT}standin' around like this. Just treat her{SAUT}like everyone else and it'll be fine.",
     "fr": ""
   },
@@ -108,24 +116,28 @@
   {
     "id": "MSG_018",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "-san...",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Aah! Oh, you surprised me...{PAGE}Sorry, I spaced out... Eheheh. So,{SAUT}what's up?",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Why don'tcha go join 'em―unless it's{SAUT}too awkward, or something...",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I mean, I can totally get why they're so{SAUT}confused...{PAGE}But when I think about how this is{SAUT}making {f 6 1 27 0 0 0}-chan feel,{SAUT}it's just heartbreaking.",
     "fr": ""
   },

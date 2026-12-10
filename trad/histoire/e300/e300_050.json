@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Well-dressed girl",
+    "locuteur_fr": "",
     "en": "Iori, it's heading your way―keep your{SAUT}guard up!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Boy with baseball cap",
+    "locuteur_fr": "",
     "en": "Heheheh, ain't no way I'm gettin' taken{SAUT}down by something like this!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Boy with beanie",
+    "locuteur_fr": "",
     "en": "Hey, now ain't the time for foolin'{SAUT}around. These bastards refuse to{SAUT}let up on us!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Spirited girl",
+    "locuteur_fr": "",
     "en": "Geez, can't they just give up already!?{SAUT}When will this be over with?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Quiet girl",
+    "locuteur_fr": "",
     "en": "...It's no use! Another wave of{SAUT}reinforcements incoming!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Mass-produced robot",
+    "locuteur_fr": "",
     "en": "ELIMINATE UNKNOWN ENTITIES.{SAUT}ELIMINATE IRREGULARITIES!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Aggressive boy",
+    "locuteur_fr": "",
     "en": "Tch... We're not gettin' anywhere{SAUT}like this!",
     "fr": ""
   },
@@ -50,6 +57,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Somber child",
+    "locuteur_fr": "",
     "en": "*pant* *pant* I... I can't lose here!",
     "fr": ""
   },
@@ -68,12 +76,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Dog",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You guys!",
     "fr": ""
   },
@@ -86,6 +96,7 @@
   {
     "id": "MSG_014",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Let's save the reunion for later―they{SAUT}need our help, right away!",
     "fr": ""
   }

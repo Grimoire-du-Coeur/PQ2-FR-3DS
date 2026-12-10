@@ -7,6 +7,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ah, {f 6 1 30 0 0 0}.",
     "fr": ""
   },
@@ -25,12 +26,14 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Nagi-san! Did you have any luck?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Yes―just as you predicted, there were{SAUT}unused ones in the supply room.{PAGE}I've also found the set of tools you{SAUT}requested. Still... they're rather old,{SAUT}so I'm unsure if they'll be of any use.",
     "fr": ""
   },

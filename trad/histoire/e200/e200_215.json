@@ -7,24 +7,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "...The hell? Why's this card shinin'?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It reminds me of the Persona filmstrips,{SAUT}but it's a little different from that.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, you're right―it does look like those.{SAUT}Could it be useful to us?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Perhaps those Velvet Room inhabitants{SAUT}know something about it.{PAGE}Why don't we try asking them when{SAUT}we return?",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "So that one's the fake? I wonder if he'll{SAUT}admit it.",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Hold on, we should double check.{PAGE}I'll go make sure. Please let me handle{SAUT}this.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Serious Policeman",
+    "locuteur_fr": "",
     "en": "What? You again? We're on duty, stop{SAUT}pestering us.",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa! There's a drastic turn of events!",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Whoa geez! It transformed!",
     "fr": ""
   },

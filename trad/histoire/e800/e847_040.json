@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": ", that was truly a showing{SAUT}worthy of a hearty \"bravo.\"",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heheh! We're talkin' about our leader{SAUT}here. What did you expect?",
     "fr": ""
   },
@@ -66,6 +68,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Is it something important?",
     "fr": ""
   },
@@ -84,6 +87,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Could it be... what?",
     "fr": ""
   },
@@ -96,12 +100,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No way! That sounds amazing!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "But... he seems just like he always does.",
     "fr": ""
   },
@@ -138,6 +144,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well, that sure was a twist.{SAUT}It's all up to you, Zabby!",
     "fr": ""
   },

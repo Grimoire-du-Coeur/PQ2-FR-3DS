@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "Okay, so our quarry are singing{SAUT}flowers?{PAGE}I recall there are a lot of flowers{SAUT}here...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "I already put a mark on your map for{SAUT}the location of a flower I liked.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, now THERE'S an endangered{SAUT}species of a cliché!",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hey, stop teasing Marie-chan!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "So let's make our way to those marks.",
     "fr": ""
   },

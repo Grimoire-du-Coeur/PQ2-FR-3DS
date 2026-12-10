@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "*sigh* That was exhausting! How much{SAUT}surveillance do they really need!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "You have a point―they should be{SAUT}conserving electricity. Such utility costs{SAUT}should never be taken lightly.{PAGE}In fact, the fear I felt when I saw last{SAUT}month's electric bill... Ngh!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Uh, that has nothing to do with this...",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well, good job, folks.{PAGE}By the way, I took a look around and{SAUT}it seems there aren't any more{SAUT}searchlights!{PAGE}...In this area, at least.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ack... That means there's more in{SAUT}the next area...",
     "fr": ""
   },

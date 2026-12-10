@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "It's a dead end. Looks like a good time{SAUT}for a break!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Awright...{PAGE}Y'know, I've been thinkin' about this{SAUT}for a while now, but isn't it insane that{SAUT}we're gettin' comms from Risette?",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Don't you think yer goin' a little{SAUT}overboard here? It's nothin' out of the{SAUT}ordinary.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I can understand how you feel, Skull,{SAUT}but your fanboying's starting to get{SAUT}creepy.",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, Skull! We already have the{SAUT}supermodel Panther on our team! You{SAUT}haven't forgotten about her, have you?",
     "fr": ""
   },
@@ -74,12 +79,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Ohh, I get you. It's important to keep it{SAUT}fresh!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "...Hey, Skull. I think you and I need to{SAUT}have a little talk.",
     "fr": ""
   },

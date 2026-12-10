@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Mass-produced robot",
+    "locuteur_fr": "",
     "en": "ERRORS MUST BE ELIMINATED.{SAUT}ERRORS MUST BE ELIMINATED.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whoa! Too bad, buddy, but you're not{SAUT}getting even one step closer to them!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   }

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "...Like I was saying, if there's anything{SAUT}here you guys don't know about, feel{SAUT}free to ask―",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? Who's there!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Wait, wait! It's me!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Oh, it's just you... You surprised us.{PAGE}What were you doing off in the brush?",
     "fr": ""
   },
@@ -56,6 +60,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Teddie didn't mean any harm by it.{SAUT}He's really sorry―do you think you{SAUT}could forgive him?",
     "fr": ""
   },
@@ -68,6 +73,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―So he's already decided that{SAUT}you're partners?",
     "fr": ""
   },

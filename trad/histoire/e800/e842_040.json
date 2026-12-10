@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "There! Right by that hole!{PAGE}Huh? Wait up!",
     "fr": ""
   },
@@ -13,6 +14,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Grrr! That butterfly doesn't know{SAUT}when to give up!",
     "fr": ""
   },
@@ -25,6 +27,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I want to chase it down, but we{SAUT}can't get down from here.",
     "fr": ""
   },
@@ -43,6 +46,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right! Then let's look for a{SAUT}switch and follow it!",
     "fr": ""
   }

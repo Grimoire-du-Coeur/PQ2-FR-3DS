@@ -2,30 +2,35 @@
   {
     "id": "MSG_0000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoa! What the hell!?",
     "fr": ""
   },
   {
     "id": "MSG_0001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "N-No way!",
     "fr": ""
   },
   {
     "id": "MSG_0002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "How'd his ears grow like that!?",
     "fr": ""
   },
   {
     "id": "MSG_0003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Holy crap! He just transformed!",
     "fr": ""
   },
   {
     "id": "MSG_0004",
     "locuteur": "Kamoshidaman?",
+    "locuteur_fr": "",
     "en": "HAHAHA! I'll show you my true power!",
     "fr": ""
   },
@@ -38,12 +43,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It is rather unsightly... but, why a rabbit?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "We'll worry about that later!{SAUT}Here he comes!",
     "fr": ""
   },

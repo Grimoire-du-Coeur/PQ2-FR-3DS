@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hey, are you two alright!? I mean...{SAUT}You guys just did something totally{SAUT}insane!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There was, like, a kinda clashing{SAUT}of powers, and some fusion thing...{SAUT}It was so intense!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Senpai and Joker were both amazin'{SAUT}out there!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hold on! As impressive as it was, we{SAUT}need to get this turned on!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "He's right; the carnivore is barely{SAUT}being held back right now.{PAGE}If we don't hurry, their efforts will have{SAUT}been for nothing.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...Hm? There's a panel with a button{SAUT}on the opposite side of the panel.",
     "fr": ""
   },
@@ -44,36 +50,42 @@
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "There's no time for discussion―let's{SAUT}press it.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yes! The power's on!",
     "fr": ""
   },
   {
     "id": "MSG_008_05",
     "locuteur": "Gaudy carnivore",
+    "locuteur_fr": "",
     "en": "GYAAAAAAAH!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Roar all you want―the ball's in our{SAUT}court now!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Joker, flip the switch! It better work{SAUT}this time...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I-It worked...?",
     "fr": ""
   },
@@ -92,6 +104,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "*sigh* We did it, everyone. I was really{SAUT}concerned for a moment that it{SAUT}wouldn't work.",
     "fr": ""
   },
@@ -110,6 +123,7 @@
   {
     "id": "MSG_017",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Teddie's right―let's go!",
     "fr": ""
   }

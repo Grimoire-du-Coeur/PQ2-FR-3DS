@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Seriously? What's THAT doing here!?",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Yes, I agree as well.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "But we fixed the movie. Even if this were{SAUT}a rerun, it still doesn't make sense.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Oh, come on! After all that trouble{SAUT}we went through!?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Since we changed Hikari-san's{SAUT}consciousness, this film should{SAUT}be corrected...",
     "fr": ""
   },
@@ -56,18 +61,21 @@
   {
     "id": "MSG_009",
     "locuteur": "Mother Computer",
+    "locuteur_fr": "",
     "en": "I do not understand. This film represents{SAUT}the paradigm of all human society―and{SAUT}I am the paradigm of a world ruler.{PAGE}Your denial of this popular film makes{SAUT}each one of you an error in this world.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "It's not like they're enjoying the movie.{SAUT}I bet it's only because they don't have{SAUT}a choice to watch something better!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "This bullshit's no different from{SAUT}brainwashin'.",
     "fr": ""
   },
@@ -92,6 +100,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "What you're demanding is nothing more{SAUT}than abandoning our ability to think{SAUT}for ourselves!  ",
     "fr": ""
   },
@@ -116,6 +125,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
@@ -128,6 +138,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Everyone! Here it comes!",
     "fr": ""
   }

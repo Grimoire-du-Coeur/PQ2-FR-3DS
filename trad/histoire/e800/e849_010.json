@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well, I imagine you're all used to this:{SAUT}I have another special screening!{PAGE}You've made good use of the{SAUT}resources here. As the proprietor,{SAUT}I must say I'm proud.",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, one of those specific-cast ones?{SAUT}So we're fighting a big one again, huh?",
     "fr": ""
   },
@@ -44,12 +46,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, it's true this is just an opener{SAUT}for the real battle. But we can't{SAUT}let our guard down.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. Doesn't matter who we're up{SAUT}against. We'll fight with all we've got.",
     "fr": ""
   },

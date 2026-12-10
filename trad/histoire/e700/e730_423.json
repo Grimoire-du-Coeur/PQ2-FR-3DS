@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "This is that door from earlier...{PAGE}It seems that we can unlock it from{SAUT}this side.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Can I go ahead and do that, then? It{SAUT}would make our exploration a lot easier.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Sweet! We're good to go now. C'mon,{SAUT}let's keep pushin' forward!",
     "fr": ""
   }

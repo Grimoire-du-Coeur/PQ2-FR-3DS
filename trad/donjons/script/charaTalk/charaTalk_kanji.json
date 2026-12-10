@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Hey, we can grab some stuff here.{SAUT}Wanna stop a sec?",
     "fr": ""
   },

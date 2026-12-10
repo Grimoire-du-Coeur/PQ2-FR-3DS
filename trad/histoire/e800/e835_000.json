@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "*sigh*",
     "fr": ""
   },
@@ -26,12 +27,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What!? As if my existence is defined by{SAUT}an incessant, hunger-driven rapping at{SAUT}death's door!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It seems he's not aware of it himself...",
     "fr": ""
   },
@@ -44,6 +47,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* I seriously couldn't care less{SAUT}if I tried...",
     "fr": ""
   },
@@ -56,12 +60,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oho? Are you a gamer, Junpei? Yeah,{SAUT}games have a way of piling up when{SAUT}you're not looking.{PAGE}I've got a pretty hefty backlog myself.{SAUT}I'll get through it one day, though.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Video games, huh...? It's been awhile{SAUT}since I played anything. Maybe I'll get{SAUT}back into it.",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Was that last bit her casting some kind{SAUT}of spell...?",
     "fr": ""
   },
@@ -110,6 +117,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "That's an unlikely trio. I guess a lot of us{SAUT}are secretly gamers.",
     "fr": ""
   },

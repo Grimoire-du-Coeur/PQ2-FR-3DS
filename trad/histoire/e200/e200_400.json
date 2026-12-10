@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "Ngh... Nnnh...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "No way... He lost to the humans?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Loud herbivore",
+    "locuteur_fr": "",
     "en": "But he's so much bigger than them...{SAUT}Unbelievable...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This proves that some things cannot{SAUT}be presumed from simple appearances,{SAUT}or even common sense.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "More importantly, are you okay? Have{SAUT}you been injured anywhere?",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We prefer to call it \"pulling our{SAUT}punches.\" It wouldn't do anybody{SAUT}any good to wipe the floor with you.",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oh, too cool! He's blown me away with{SAUT}his devil-may-care attitude!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "The way you were forcing yourselves{SAUT}into believing in the majority rule... You{SAUT}all seemed to be suffering, not surviving.",
     "fr": ""
   },
@@ -92,12 +100,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You've all been working together for this{SAUT}whole time, trying for the same goal,{SAUT}right?{PAGE}Of course you're gonna butt heads{SAUT}sometimes...{PAGE}But, totally disregarding some people,{SAUT}all because they're in the minority?{SAUT}Isn't that sad?",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I don't really get this kinda stuff...{PAGE}Like, what's the point in carin' whether{SAUT}you're all the same or not all the time?{PAGE}Of course different people've got{SAUT}different opinions.",
     "fr": ""
   },
@@ -122,6 +132,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, just keep followin' that train{SAUT}of thought.{PAGE}And make sure you follow it with friends{SAUT}who rely on you, and who you can{SAUT}rely on, too.",
     "fr": ""
   },
@@ -140,6 +151,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "Um... We...",
     "fr": ""
   },
@@ -152,6 +164,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Timid herbivore",
+    "locuteur_fr": "",
     "en": "I realized, all I ever thought about was{SAUT}myself―because I was scared of being{SAUT}abandoned too...{PAGE}I couldn't speak up, and I've always{SAUT}hated myself for being so weak.{PAGE}I'm sorry for abandoning you... Even{SAUT}though you rescued me...",
     "fr": ""
   },
@@ -194,12 +207,14 @@
   {
     "id": "MSG_034",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Heheh, and that's a wrap!",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I suppose this case is closed now?",
     "fr": ""
   },
@@ -212,6 +227,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yeah... It sounds like something{SAUT}approaching from a distance.",
     "fr": ""
   },
@@ -224,12 +240,14 @@
   {
     "id": "MSG_039",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Seems like it's finally tracked us down.{SAUT}Should we stand our ground?",
     "fr": ""
   },
   {
     "id": "MSG_040",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "The real problem's the herbivores...{PAGE}Even if we tried to get them outta there,{SAUT}you're cornered in a dead end!",
     "fr": ""
   },
@@ -266,6 +284,7 @@
   {
     "id": "MSG_046",
     "locuteur": "Gaudy carnivore",
+    "locuteur_fr": "",
     "en": "GREEEEEEEEE!",
     "fr": ""
   },

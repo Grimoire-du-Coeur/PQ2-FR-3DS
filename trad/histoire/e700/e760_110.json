@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Aww, a dead end. Oh well, I guess we{SAUT}turn back...",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Skull... Now that I've taken a better look{SAUT}at you, I'd say you're in pretty good{SAUT}shape. Your muscles are quite impressive.",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hrgh, muscles, huh...? I want to train{SAUT}mine too, but I don't want to end up{SAUT}all bulgy...",
     "fr": ""
   },
@@ -68,36 +71,42 @@
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "They've really bonded over the muscle{SAUT}thing.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. I'm sure Akihiko-senpai's training{SAUT}routines will be helpful.{PAGE}The only downside is: once he starts{SAUT}talking about them, he doesn't stop...",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, at least Chie and Ryuji look like{SAUT}they're both having fun.{PAGE}I'm glad they got to meet some people{SAUT}they get along with... Same goes for all{SAUT}of us, really.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Really. We were a little puzzled at first,{SAUT}but it seems like we've all become pretty{SAUT}well-acquainted with one another.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mhm! Let's keep it up, and continue to{SAUT}do our very best!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right then, we should get going.{SAUT}Make sure everyone stays on guard.",
     "fr": ""
   }

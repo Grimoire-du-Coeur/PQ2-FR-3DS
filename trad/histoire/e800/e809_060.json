@@ -7,24 +7,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoa! Hey, check it out! Isn't this one{SAUT}different from the others?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah, the others say \"COOL,\" but this{SAUT}one says \"FOOL.\"",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "\"FOOL\"...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "\"COOL\" and \"FOOL.\" It's only a one{SAUT}letter difference, yet they carry almost{SAUT}opposite meanings.{PAGE}So a graffiti drawing that once praised{SAUT}Kamoshidaman has now been changed{SAUT}to deny him.",
     "fr": ""
   },
@@ -61,6 +65,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Starting to think differently?",
     "fr": ""
   },
@@ -73,6 +78,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Even if they don't speak out, they have{SAUT}other ways to express their feelings.",
     "fr": ""
   },
@@ -97,6 +103,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Wow... If Fox hadn't explained all that{SAUT}about the graffiti, I never would've{SAUT}realized what it really meant.{PAGE}So, in a way, Fox, I guess I'm thankful{SAUT}that you're a weirdo just this once.",
     "fr": ""
   },
@@ -115,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Mhm, I think so. Let's head back to the{SAUT}theater.",
     "fr": ""
   }

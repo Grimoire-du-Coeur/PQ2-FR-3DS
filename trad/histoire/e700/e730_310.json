@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ooh, I spy the stairs! I bet we can make it{SAUT}to the next floor real soon.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "But, isn't that lattice in front of it{SAUT}pretty much a wall?{PAGE}It seems that we can't go straight there.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wait a sec―I'm getting an enemy reading{SAUT}beyond that door. Be careful!",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hmm, this level of disappointment...{SAUT}It reminds me of somebody else...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You rang?",
     "fr": ""
   },

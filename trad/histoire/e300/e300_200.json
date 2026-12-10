@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark! Bark!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Did you find something, Koromaru?",
     "fr": ""
   },
@@ -20,30 +22,35 @@
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Um, what is Koromaru-san saying?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hmm... He said, \"Arf arf!\"",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* Are you stupid? We all heard that.{PAGE}Man, I wish Aigis was here... She'd know{SAUT}what he's saying.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "\"I SMELL OUR COMPANIONS HERE.{SAUT}THEY SHOULD BE UP AHEAD,\" IS WHAT{SAUT}HE SAID.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ribbon-chan, you can understand what{SAUT}Koromaru says?",
     "fr": ""
   },
@@ -74,18 +81,21 @@
   {
     "id": "MSG_011",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Dismantling... You mean they tear them{SAUT}apart?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's even worse than dying... It's like{SAUT}they're being executed.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "How do we get inside? It seems to be{SAUT}locked.",
     "fr": ""
   },
@@ -98,6 +108,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What's goin' on here?",
     "fr": ""
   },
@@ -110,6 +121,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What are those words printed on them?{PAGE}\"Power,\" \"Knowledge,\" and{SAUT}\"Adaptation\"... What's all{SAUT}that about?",
     "fr": ""
   },
@@ -122,6 +134,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, I get \"Power\" and \"Knowledge,\"{SAUT}but what's the \"Adaptation\" one?",
     "fr": ""
   },
@@ -134,6 +147,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Basically, they're similar to vocational{SAUT}ability tests and qualifying exams.{SAUT}It seems this won't be easy...",
     "fr": ""
   },
@@ -152,6 +166,7 @@
   {
     "id": "MSG_024",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "But, getting past this is our only way...{SAUT}Is it even safe for humans to go in there?",
     "fr": ""
   },
@@ -164,6 +179,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I suppose that makes sense―there aren't{SAUT}any humans in this world. So, what{SAUT}should we do?",
     "fr": ""
   },
@@ -182,6 +198,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ah, a claim befitting a phantom thief!{PAGE}We've gotten through countless scrapes{SAUT}like these with the exact same attitude!",
     "fr": ""
   },
@@ -200,12 +217,14 @@
   {
     "id": "MSG_032",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Ha... Talk about one helluva tomboy{SAUT}we've got here.{PAGE}Well, mullin' over shit ain't my thing,{SAUT}either. Let's get in there.",
     "fr": ""
   },
   {
     "id": "MSG_033",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "I hear you―standing around here{SAUT}chatting all day isn't going to do us{SAUT}any good. Let's go.",
     "fr": ""
   },
@@ -224,6 +243,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That would be too inefficient...{SAUT}Wouldn't it just waste more of{SAUT}our time?",
     "fr": ""
   },
@@ -272,18 +292,21 @@
   {
     "id": "MSG_044",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ooh, I know! I'll accompany Chie-chan{SAUT}to the \"Power\" exam!",
     "fr": ""
   },
   {
     "id": "MSG_045",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "You're volunteering me!? But, there{SAUT}aren't any other girls on the team!",
     "fr": ""
   },
   {
     "id": "MSG_046",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, \"Knowledge\" and \"Adaptation\"{SAUT}aren't exactly your strong suits...",
     "fr": ""
   },
@@ -302,6 +325,7 @@
   {
     "id": "MSG_049",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I suppose Oracle and I should take on{SAUT}the \"Knowledge\" exam? I'm confident{SAUT}with any simple intelligence problems...",
     "fr": ""
   },
@@ -686,6 +710,7 @@
   {
     "id": "MSG_113",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "It looks like we navigators aren't gonna{SAUT}be able to reach you during the exams{SAUT}due to the extra-tight security.{PAGE}Please be careful, everybody!",
     "fr": ""
   }

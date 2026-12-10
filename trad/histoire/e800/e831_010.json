@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "I would like to notify you that a new{SAUT}special screening has been added.{PAGE}Though this one may be a little{SAUT}too suggestive for some...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "...Hm!? My nose tells me we're in for{SAUT}something... mature~!",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Rustling and tussling...?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "A secret hot spot?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Whoa, whoa... That sounds kinda{SAUT}dangerous.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "A nighttime hot spot... She probably{SAUT}means...",
     "fr": ""
   },
@@ -80,12 +86,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "But they're not exactly adult hot spots,{SAUT}are they?{PAGE}Elizabeth is most likely referring to a{SAUT}nightclub.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "You mean where macho guys go to get{SAUT}all steamy...?",
     "fr": ""
   },
@@ -110,18 +118,21 @@
   {
     "id": "MSG_018",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "A nightclub, huh...?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I don't like the sound of that.",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Oh, no?",
     "fr": ""
   },
@@ -146,6 +157,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ain't you been goin' to that club in{SAUT}Shinjuku...?",
     "fr": ""
   },
@@ -164,6 +176,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Well, it looks like we've got a couple{SAUT}of veterans here. This looks like a job{SAUT}for us guys.",
     "fr": ""
   },
@@ -182,6 +195,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "...What are you up to, Junpei?",
     "fr": ""
   },
@@ -206,6 +220,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Junpei-kun?",
     "fr": ""
   },
@@ -224,6 +239,7 @@
   {
     "id": "MSG_038",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hm... Well, if they insist, then I suppose{SAUT}we'll leave it to them.",
     "fr": ""
   },

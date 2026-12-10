@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Joker! I'm sensing enemies down those{SAUT}stairs.{PAGE}If you're gonna head down, it's probably{SAUT}best if you do it when you're as prepared{SAUT}as possible.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "So what's your call, Joker? Are we doing{SAUT}this?",
     "fr": ""
   },

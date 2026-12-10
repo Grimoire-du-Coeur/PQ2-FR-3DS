@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Okay... so we need to look for clues at{SAUT}the crime scenes, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Right. Elizabeth marked down the{SAUT}locations for us.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Heh, this'll be easy!",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Well, I'm glad he's motivated...",
     "fr": ""
   },

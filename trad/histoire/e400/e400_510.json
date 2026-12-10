@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Dad... Dad, Dad!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari's father",
+    "locuteur_fr": "",
     "en": "Hikari...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Huh!? Doe is Hikari-san's dad!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "This is really crazy―let's just watch{SAUT}for now.",
     "fr": ""
   },
@@ -62,36 +66,42 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "He disappeared...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wha―Hey, he just vanished!{SAUT}Is something wrong!?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "I'm not totally sure, but it seems alright.{PAGE}I think that was more like an illusion{SAUT}that Hikari-chan's consciousness had{SAUT}created.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "An illusion?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I bet it's the same as what happened{SAUT}in my Palace―he was a false image{SAUT}born from her distorted cognition.{PAGE}Because Hikari's cognition was warped,{SAUT}Doe took on a form that differed from{SAUT}her dad's true self...{PAGE}This place seems a little different from{SAUT}the Palaces, but it's definitely related{SAUT}to Hikari's cognition somehow.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "So, because her cognition was{SAUT}corrected, Doe returned to his original{SAUT}appearance resembling her father...{PAGE}Still, why did Doe look the way he{SAUT}did in the first place?",
     "fr": ""
   },
@@ -104,6 +114,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That's right. We've repeatedly seen it{SAUT}in the flesh.",
     "fr": ""
   },
@@ -116,12 +127,14 @@
   {
     "id": "MSG_019",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Need us to lend an ear or two?",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "If you've gotta spill the beans, then go{SAUT}for it. Wouldn't it make you feel better?",
     "fr": ""
   },
@@ -152,6 +165,7 @@
   {
     "id": "MSG_027",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "It's okay―take your time. Just go at{SAUT}your own pace.",
     "fr": ""
   },
@@ -164,6 +178,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "What a wonderful father.",
     "fr": ""
   },
@@ -188,6 +203,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "But, your daddy seemed so worried{SAUT}about you, Hikarin!",
     "fr": ""
   },
@@ -200,18 +216,21 @@
   {
     "id": "MSG_035",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "But... your dad never said that to you{SAUT}straight up, right?{PAGE}In that case, you shoulda just had{SAUT}a heart-to-heart talk with him{SAUT}about it...",
     "fr": ""
   },
   {
     "id": "MSG_036",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "...It's not always that easy.{PAGE}You can't worry your father with your{SAUT}problems when he has so many other{SAUT}important responsibilities.",
     "fr": ""
   },
   {
     "id": "MSG_037",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oh, Noir...",
     "fr": ""
   },
@@ -272,6 +291,7 @@
   {
     "id": "MSG_047",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Now, this is merely personal{SAUT}conjecture...{PAGE}But perhaps Doe wasn't solely{SAUT}a product of Hikari-san's warped{SAUT}cognition?",
     "fr": ""
   },
@@ -296,18 +316,21 @@
   {
     "id": "MSG_051",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "If Doe was indeed created by{SAUT}Hikari-san's consciousness, then{SAUT}that feeling would logically follow.",
     "fr": ""
   },
   {
     "id": "MSG_052",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "In other words... Hikari's desire to leave{SAUT}this place appeared in the form of{SAUT}her dad.",
     "fr": ""
   },
   {
     "id": "MSG_053",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Indeed. I think, somewhere deep inside{SAUT}Hikari-chan's heart, was a desire she{SAUT}couldn't completely discard...{PAGE}Her desire to believe her father, and{SAUT}to be true to herself in the world...{PAGE}Those feelings may have been the key{SAUT}to her eventual defiance of these films.",
     "fr": ""
   },
@@ -326,6 +349,7 @@
   {
     "id": "MSG_056",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I see... So, in your own way, you've been{SAUT}fighting this whole time too.",
     "fr": ""
   },
@@ -338,6 +362,7 @@
   {
     "id": "MSG_058",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "That means the invitation was also{SAUT}a form of your desire to defy{SAUT}the warped movies.{PAGE}When your memory returned and{SAUT}you decided to leave this place, the{SAUT}invitation turned into the final key...",
     "fr": ""
   },
@@ -422,6 +447,7 @@
   {
     "id": "MSG_072",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "*sigh* You idiot... Go film one on your{SAUT}own time.",
     "fr": ""
   },
@@ -506,6 +532,7 @@
   {
     "id": "MSG_086",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hey! Hikari-chan's laughing!",
     "fr": ""
   },
@@ -542,6 +569,7 @@
   {
     "id": "MSG_092",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },

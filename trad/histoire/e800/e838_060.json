@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Guh... hah... T-Take that...{SAUT}you piece'a crap...!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whoof... urgh... I'm pooped...{SAUT}Can't move.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "They survived such rigorous athletics,{SAUT}and still won the ensuing battle...?{SAUT}Bravo indeed.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Nice work, you two!{PAGE}This was a perfect simulation of{SAUT}being forced to fight even after you{SAUT}hit your limits.",
     "fr": ""
   },
@@ -56,6 +60,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Lemme stop you there, dumbass.{SAUT}You're gonna kill these two.",
     "fr": ""
   },

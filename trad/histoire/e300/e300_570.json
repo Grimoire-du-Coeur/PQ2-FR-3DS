@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "You must be the thing in charge of{SAUT}this screwed-up place.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "How could you do such terrible things{SAUT}to Ribbon-chan? Is it really so wrong{SAUT}to be different!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mother Computer",
+    "locuteur_fr": "",
     "en": "All I have done is take the appropriate{SAUT}measures based on standard operating{SAUT}procedure.{PAGE}Your continued defiance of our{SAUT}procedures proves the foolishness{SAUT}and impropriety of your stance.",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Technically, it's an \"Ikutsuki Robot.\"{SAUT}We've been led to believe it has nothing{SAUT}to do with the real person.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uh, but why is it here at all!?",
     "fr": ""
   },
@@ -44,12 +49,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh? What the hell are you goin' on{SAUT}about!? You're talkin' nonsense!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Anyone here with individuality disrupts{SAUT}society's harmony, so they are deemed{SAUT}unnecessary in this world...{PAGE}Because of that, you're the one{SAUT}making all of these robots purge{SAUT}themselves for being so-called \"errors\"?",
     "fr": ""
   },
@@ -62,12 +69,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You're the one who needs correcting!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Don't push your own values onto us.",
     "fr": ""
   },
@@ -80,12 +89,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "MY INDIVIDUALITY IS... A DEFECT...",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ribbon! Don't let that stupid glowy{SAUT}thing get to you!",
     "fr": ""
   },
@@ -98,6 +109,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Just who the hell do you think you are!?",
     "fr": ""
   },
@@ -116,12 +128,14 @@
   {
     "id": "MSG_019",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "You're the one who's going to{SAUT}disappear!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Right! We refuse to accept your laws!",
     "fr": ""
   },
@@ -134,6 +148,7 @@
   {
     "id": "MSG_022",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Guys―here it comes!",
     "fr": ""
   }

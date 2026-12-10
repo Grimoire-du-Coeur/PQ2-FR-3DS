@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark! Bark, bark!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Whoa! What're you doin', Koro!?{SAUT}Don't bark at me like that!",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san appears to be saying:{SAUT}\"Don't stand behind me.\"",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "He sounds just like that sniper from that{SAUT}one manga series...",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Here, Koro-chan. It's okay.",
     "fr": ""
   },
@@ -68,6 +73,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "What about me!? I make a pretty good{SAUT}mascot myself!{PAGE}So feel free to pet me too, Ann-chan.",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, you two fuzzballs! What do you{SAUT}think you're doing!?{PAGE}Lady Ann, how could you pet those{SAUT}two when you've got me...?",
     "fr": ""
   },
@@ -134,6 +141,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yeah, I know how you feel.{PAGE}Idols can either go for the cute style or{SAUT}the cool style. It's really hard to choose{SAUT}at first.",
     "fr": ""
   },
@@ -200,6 +208,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hey, what's going on over here?{PAGE}Don't slack off just because nobody's{SAUT}around.",
     "fr": ""
   },

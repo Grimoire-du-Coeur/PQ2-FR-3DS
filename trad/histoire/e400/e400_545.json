@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "*chuckle*",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ta-dah da-daah! Movie editing,{SAUT}complete!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Good heavens... Calm down a little,{SAUT}all right? At least try to keep a bit of{SAUT}composure now that we're at the end.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "There there, Mit-chan...{PAGE}I know that you're getting sad cuz you'll{SAUT}have to say farewell to me, but you{SAUT}should bear it without getting so testy!",
     "fr": ""
   },
@@ -38,18 +42,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Welcome back, everyone! That movie{SAUT}was so great!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I couldn't help but tear up. I'm so glad{SAUT}for you, Hikari-chan...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Everyone... I'm sorry I worried you all.{PAGE}Let's all leave this theater together.",
     "fr": ""
   },
@@ -62,6 +69,7 @@
   {
     "id": "MSG_010",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, we should take care of that{SAUT}last lock now.",
     "fr": ""
   },

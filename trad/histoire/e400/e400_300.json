@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "...Hey, Hikari-chan. You like movies,{SAUT}right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Yeah, I love them. Why?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hrmmm... If Doe is the one who's{SAUT}imprisoned Hikarin, then maybe{SAUT}he's suited her cage to her liking?",
     "fr": ""
   },
@@ -32,24 +35,28 @@
   {
     "id": "MSG_005",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Uh, if he's so nice, why'd he even{SAUT}trap her here!?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah. No matter how much she loves{SAUT}movies, trapping her and forcing her to{SAUT}watch these awful ones makes no sense.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, right. Since Doe's a projectionist,{SAUT}it's not hard to imagine he'd choose{SAUT}a place that suits his own interests too.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I see. If he's having her stay for a long{SAUT}time, he may as well make it{SAUT}comfortable for her.",
     "fr": ""
   },
@@ -92,6 +99,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I know what you mean.{PAGE}There have been times where I didn't{SAUT}want to think about anything and just{SAUT}run away from it all.",
     "fr": ""
   },
@@ -104,12 +112,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Not having to think as long as you were{SAUT}watching the movie... It's almost as if{SAUT}you were locking yourself away instead.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Huh? What do you mean?",
     "fr": ""
   },
@@ -122,6 +132,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It's as if his actions were linked to{SAUT}Hikari-san's changes of heart and{SAUT}her desire to leave this place.",
     "fr": ""
   },
@@ -146,24 +157,28 @@
   {
     "id": "MSG_024",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yep, makes sense to me.",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "That's a good point―Doe has been{SAUT}serving as the projectionist this{SAUT}whole time...{PAGE}Still, something seems off to me.",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―Are you serious!?",
     "fr": ""
   },
   {
     "id": "MSG_027",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Uhh... Didn't Nagi-san wake up here in{SAUT}the theater with Hikari, though?{PAGE}Doesn't that mean she just got dragged{SAUT}into this whole mess like we did?",
     "fr": ""
   },
@@ -182,6 +197,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Hmm... Those people in all the blue{SAUT}could very well know something, but...",
     "fr": ""
   },
@@ -206,12 +222,14 @@
   {
     "id": "MSG_034",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "I guess all we can do is find him and{SAUT}press him for answers―who knows{SAUT}if that'll actually do us any good...{PAGE}Hikari and Doe both went into this{SAUT}movie, right? There has to be a reason{SAUT}why he's finally made a move.",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Aki's got a point. So, where in the hell{SAUT}is he?",
     "fr": ""
   },
@@ -224,6 +242,7 @@
   {
     "id": "MSG_037",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "You can tell where he is?",
     "fr": ""
   },
@@ -242,6 +261,7 @@
   {
     "id": "MSG_040",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Right. We'll follow you down the path{SAUT}that you believe in.{PAGE}C'mon, let's keep going.",
     "fr": ""
   }

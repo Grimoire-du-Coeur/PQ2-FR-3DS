@@ -2,60 +2,70 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That guy just now―don't tell me, was{SAUT}that Hikari's...?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. She had said that Doe was a being{SAUT}created by the feelings she couldn't{SAUT}get rid of.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "As for the movie we just saw, that{SAUT}first segment was exactly the same{SAUT}as what we'd seen earlier...{PAGE}However, the feelings expressed toward{SAUT}Hikari-san were completely different{SAUT}this time.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hey, hey! Forget all that for{SAUT}now―how's Hikari-chan!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "No issues with her pulse or blood{SAUT}pressure. I believe she has only{SAUT}lost consciousness temporarily.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Thank goodness... She's okay then.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Doe",
+    "locuteur_fr": "",
     "en": "Ngh... Nngh...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well then, what should we do with{SAUT}him? There's still a danger of him{SAUT}going berserk again.{PAGE}I suppose we could at least tie him up,{SAUT}to be safe...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Mm...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oh! It looks like Hikari-chan's coming{SAUT}around!",
     "fr": ""
   },
@@ -68,6 +78,7 @@
   {
     "id": "MSG_012",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "...Ah. Do you remember now?",
     "fr": ""
   },
@@ -86,12 +97,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Movie...? Do you mean that black-and-{SAUT}white footage we keep seeing?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, now that you mention it, it did{SAUT}seem a lot like a home video...",
     "fr": ""
   },

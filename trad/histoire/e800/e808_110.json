@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Welcome back! You did great,{SAUT}Naoto-kun, Futaba-chan!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yes, I was very impressed with both{SAUT}Futaba's memory and Shirogane-san's{SAUT}analysis skills.{PAGE}Thanks to you two, we were able to{SAUT}solve the crime.",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ohh! You sound like a police chief!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Thank you. It makes me happy to hear{SAUT}you say that.{PAGE}Of course, we mustn't forget we had{SAUT}your help as well, {f 6 1 30 0 0 0}-san.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "C'mon... Let them have their moment.",
     "fr": ""
   },
@@ -56,12 +61,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "But detectives are so cool! I was{SAUT}absolutely amazed!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Me too! I wanna see more!",
     "fr": ""
   },
@@ -74,12 +81,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Wow! That would be great! I bet they'd{SAUT}solve the crime in no time!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Haha. Hopefully, I can be of some{SAUT}help.{PAGE}By the way, what I saw today was{SAUT}great. It truly helped broaden my{SAUT}horizons.{PAGE}Should we ever get the chance,{SAUT}allow me to assist you, Detective Prince.",
     "fr": ""
   },

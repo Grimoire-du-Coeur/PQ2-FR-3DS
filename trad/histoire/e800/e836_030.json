@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Good job, everyone! That's the first{SAUT}one!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "All right! We just need two more,{SAUT}right?{PAGE}But this is gonna power up our{SAUT}navigators, huh? Wonder what{SAUT}powers they'll get?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Hm... Maybe something like{SAUT}Auto-Protein? It can automatically{SAUT}give us a boost of protein!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Well... I'd like something cooler.{SAUT}Maybe they'll be able to generate{SAUT}beam sabers for us!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Sorry to break it to you, guys, but{SAUT}beam sabers aren't in the cards.{SAUT}Or protein, either.",
     "fr": ""
   },
@@ -50,12 +55,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You say that like it's easy, but the{SAUT}fact that you can just invent new{SAUT}tech like that is amazing...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "I know, right? It's crazy what{SAUT}Oracle and Fuuka-chan can do with{SAUT}all this engineering stuff!{PAGE}They're our navigator dream team!{SAUT}They can do anything!",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Each navigator is different and unique.{PAGE}But there's one thing they all have,{SAUT}and that's incredible skill. That's why{SAUT}we can explore without worrying.",
     "fr": ""
   },

@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "...A cage? What's somethin' like that{SAUT}doin' in this old jungle?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Remember the movie trailer? This seems{SAUT}to be a theme park where one can{SAUT}observe dinosaurs.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Then, it follows that these cages are for{SAUT}keeping the dinosaurs under control.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Would it be possible to move this?{SAUT}The base looks like it's built to be{SAUT}rotated. But, more importantly...{PAGE}The story mentioned how humans have{SAUT}long abandoned this place, and it looks{SAUT}like it hasn't been used recently...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Th-Then―are you saying... up ahead,{SAUT}there'll be...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There could be tons of dinosaurs{SAUT}runnin' around―both herbivores and{SAUT}carnivores.",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Please do so, Oracle. We'll be counting{SAUT}on you.",
     "fr": ""
   },

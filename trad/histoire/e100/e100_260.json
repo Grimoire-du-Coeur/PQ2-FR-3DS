@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Is this... a concession stand?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Welcome, everyone.{PAGE}I've been awaiting your arrival so{SAUT}fervently that my eyes began to bulge{SAUT}from my skull, like those of our master.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "They don't seem to be protruding{SAUT}any more than usual, though...",
     "fr": ""
   },
@@ -122,6 +125,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ooh! Don't mind if I do―",
     "fr": ""
   },
@@ -169,6 +173,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, looks like they're back.",
     "fr": ""
   },
@@ -229,6 +234,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "An airhead and her put-upon brother...{SAUT}This comedy sketch sorely needs{SAUT}a straight man.",
     "fr": ""
   },
@@ -241,6 +247,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "New stock? How will you receive{SAUT}shipments in our current situation?",
     "fr": ""
   },
@@ -277,6 +284,7 @@
   {
     "id": "MSG_045",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "That's probably the last thing that{SAUT}should emerge from a popcorn{SAUT}maker...",
     "fr": ""
   },
@@ -295,6 +303,7 @@
   {
     "id": "MSG_048",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Very well, let's just leave it at that...",
     "fr": ""
   },
@@ -307,6 +316,7 @@
   {
     "id": "MSG_050",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "So if we want to learn what's still{SAUT}missing in a recipe, we need to possess{SAUT}at least one of an item's components...",
     "fr": ""
   },
@@ -337,6 +347,7 @@
   {
     "id": "MSG_055",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Once we get prepped in the theater,{SAUT}let's head back into the movie...{PAGE}I'm worried about Makoto and Haru.",
     "fr": ""
   }

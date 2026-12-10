@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "There's a Treasure Spot here. Should{SAUT}we attempt to gather some items? ",
     "fr": ""
   },

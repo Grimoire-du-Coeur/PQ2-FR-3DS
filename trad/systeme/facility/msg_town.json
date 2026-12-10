@@ -8,6 +8,7 @@
   {
     "id": "town_warning_quest",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "You haven't taken on any special{SAUT}screenings. Are you sure?",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "town_goukon_event_p3",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Leader, let's hold off on going back{SAUT}to that labyrinth. We should go check{SAUT}the next one for now.",
     "fr": ""
   },

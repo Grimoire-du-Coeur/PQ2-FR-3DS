@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Yo, it's a dead end.{PAGE}Man this place is nuts. First it's up,{SAUT}then it's down. What's next?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, it's a puzzle for sure... Let's take a{SAUT}break.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Navigators, feel free to take a break too.{SAUT}I'm sure you're tired as well.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hey, thanks! Then, if you don't mind...{PAGE}I'm gonna have a little snack. I'm starving.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Me too.",
     "fr": ""
   },
@@ -80,6 +85,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Ohh, are you talking about{SAUT}Feather Owl?{PAGE}The yellow ranger always likes curry.{SAUT}It's kinda become a character trait{SAUT}over the years.",
     "fr": ""
   },

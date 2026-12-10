@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This place seems to have been left intact.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Indeed. However, I suspect it's only{SAUT}a matter of time.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Congratulations, everyone.{PAGE}My word, that was truly a breathtaking{SAUT}finale. Bravo!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "M-Miss Elizabeth!? Your clothes are{SAUT}back to normal?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "The roles we have filled here will be{SAUT}reaching their conclusions quite soon.{PAGE}More importantly, I must share how{SAUT}impressed I am with you all. You've seen{SAUT}this film festival through to the end.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Tell me about it... Finally, we can return{SAUT}to our usual duties.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "That's right. We must make up for the{SAUT}lost time...{PAGE}But for now, I will make a one-time{SAUT}exception and praise you, Inmate:{SAUT}well done.",
     "fr": ""
   },
@@ -68,12 +75,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "\"E-Even a pig can fly\"? Is that supposed{SAUT}to be some kinda threat?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Pork is a source of protein that's chock-{SAUT}full of Vitamin B1. Doesn't that mean{SAUT}she's actually praising him?",
     "fr": ""
   },
@@ -92,12 +101,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "So, can we really, really go home this{SAUT}time?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "How are we doin' that, anyway? There{SAUT}ain't any other exits here.",
     "fr": ""
   },

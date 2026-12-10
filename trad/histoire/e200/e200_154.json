@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "I've been waiting for you.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "What's going on?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "You can strengthen our Personas?",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Is that different from Persona fusion?",
     "fr": ""
   },
@@ -62,12 +66,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "One becomes stronger, while the others{SAUT}are lost... That would definitely be{SAUT}considered a sacrifice.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Can that be done with both Main and{SAUT}Sub-Personas?",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "But wait―isn't there more? Like, at a{SAUT}really high cost?",
     "fr": ""
   },
@@ -92,6 +99,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "So, essentially, all Personas can be{SAUT}sacrificed for free the first time?",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ooh... This is an awesome way for us{SAUT}to grow stronger!",
     "fr": ""
   },
@@ -134,6 +143,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Ugh... Do I really have to?",
     "fr": ""
   },

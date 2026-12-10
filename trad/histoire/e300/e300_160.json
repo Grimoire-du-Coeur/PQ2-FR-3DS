@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Yes! We took them all down!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Awoooo!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hey, what about that robot? Is she{SAUT}alright!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, are you okay? I'm glad we made it{SAUT}here in time...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Robot with a ribbon",
+    "locuteur_fr": "",
     "en": "WHO ARE YOU?{PAGE}I DID NOT REQUEST ASSISTANCE.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Huh?",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Defective? All you did was realize{SAUT}that you like flowers, right?",
     "fr": ""
   },
@@ -104,6 +111,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "If you only followed the commands of{SAUT}others for your whole life, there'd be{SAUT}no personal meaning to exist, right?",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Excuse me, do you know a robot named{SAUT}Aigis? She looks quite similar to you.",
     "fr": ""
   },
@@ -158,6 +167,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "That's gotta be Ai-chan!",
     "fr": ""
   },
@@ -176,12 +186,14 @@
   {
     "id": "MSG_031",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "What!?",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Tch... We're all in deep shit if we don't{SAUT}hurry to this lab.",
     "fr": ""
   },
@@ -212,12 +224,14 @@
   {
     "id": "MSG_037",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "An excellent idea! If any trouble is to{SAUT}befall this precious bot, I shall protect{SAUT}her!",
     "fr": ""
   },
   {
     "id": "MSG_038",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "That sounds like a good idea. If she stays{SAUT}here, more robots are likely to show up{SAUT}and capture her.{PAGE}But, I can't find any places nearby that{SAUT}are safe enough for her...",
     "fr": ""
   },
@@ -272,6 +286,7 @@
   {
     "id": "MSG_048",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Well, there's the fact that you look like{SAUT}Aigis―she's our companion...{PAGE}But I guess it's more like... we want you{SAUT}to value your ability to cherish things?",
     "fr": ""
   },
@@ -314,6 +329,7 @@
   {
     "id": "MSG_055",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "You'll do what!?",
     "fr": ""
   },
@@ -326,12 +342,14 @@
   {
     "id": "MSG_057",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, we found the robot that seems{SAUT}to be the key to this movie. That's one{SAUT}of our goals checked off the list.",
     "fr": ""
   },
   {
     "id": "MSG_058",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Our next step is to find the remaining{SAUT}members of SEES.{PAGE}Let's go!",
     "fr": ""
   }

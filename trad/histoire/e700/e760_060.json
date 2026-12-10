@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Oh? You noticed it too, Joker? They look{SAUT}edible enough... What do you think?{PAGE}I'd say it's worth trying... I think I'll take{SAUT}a bite.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa, Fox, what are you doing? That{SAUT}looks like it'll give you a stomach ache!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "There's no need to worry! I've already{SAUT}tasted it!{PAGE}It's crispy and bursting with juices...{SAUT}Even a gourmet like myself thinks it's{SAUT}delicious!",
     "fr": ""
   },
@@ -49,6 +52,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You're gonna let them eat it!?",
     "fr": ""
   },
@@ -139,6 +143,7 @@
   {
     "id": "MSG_018",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Hang in there, you two! We'll head back{SAUT}and have Margaret make an antidote...!",
     "fr": ""
   },
@@ -172,6 +177,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I see. That fruit seems to have some sort{SAUT}of awakening effect.{PAGE}Still, it's too dangerous to eat. There's{SAUT}clearly some side effects as well.",
     "fr": ""
   },

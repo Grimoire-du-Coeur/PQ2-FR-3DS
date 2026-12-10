@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh! Look!",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It seems this went as planned.{SAUT}C'est magnifique.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Great, we can keep moving now!",
     "fr": ""
   }

@@ -7,48 +7,56 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hmm, if we're going to cook this meat,{SAUT}why not do it around here?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It's an open area, there's a water source{SAUT}nearby... I'd say it's as safe a place{SAUT}to cook as we could hope for.{PAGE}We may have only found a pot to{SAUT}cook in, but we should be fine, so long{SAUT}as we have a heat source for it...{PAGE}The only thing is that we have no{SAUT}recipe to work from. Will that be a{SAUT}problem?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Naoto-kun, new discoveries are always{SAUT}waiting to be made in cooking. We just{SAUT}need to believe in ourselves!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Mmhm! Improvising a tasty dish with{SAUT}a minimal number of ingredients is a{SAUT}useful cooking skill, too.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "I'm getting fired up! Time for us gals{SAUT}to bust out our culinary skills!{PAGE}Let's get to it!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "W-Wait... Since there's only so much{SAUT}meat, shouldn't we get a more reliable―{SAUT}I mean, less experimental cook?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Y-Yeah, what he said! We'll handle{SAUT}the cooking part of the bait, and you{SAUT}can, uh...{PAGE}I know! You can go out and look for{SAUT}other ingredients for us to use! Please!?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You're kinda freakin' out there,{SAUT}Yosuke-senpai―I get it, though...",
     "fr": ""
   },
@@ -91,12 +99,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Looking for ingredients does sound fun...{SAUT}I feel like we can find lots of new and{SAUT}interesting ones here.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ooh, I wanna do that too! What say we{SAUT}leave the cooking to them and us gals{SAUT}go on a little hunt?",
     "fr": ""
   },
@@ -109,6 +119,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "In that case, how about we prepare{SAUT}the food while you ladies search for{SAUT}additional ingredients?",
     "fr": ""
   },
@@ -133,18 +144,21 @@
   {
     "id": "MSG_022",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Don't tell me we're walking all the way{SAUT}to the ocean to forage... At any rate,{SAUT}we should get going.",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah! Let's go, ladies!",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Whew, it worked... Excellent job,{SAUT}Yosuke!",
     "fr": ""
   },
@@ -157,6 +171,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Dude... Are the girls on your team{SAUT}really that bad at cooking?",
     "fr": ""
   },
@@ -175,6 +190,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oh? I'd bet Joker's skills stack up with{SAUT}{f 6 1 13 0 0 0}'s...{PAGE}After all, he's lodging at a café. When it{SAUT}comes to cooking curry, he can't be beat!",
     "fr": ""
   },
@@ -252,6 +268,7 @@
   {
     "id": "MSG_042",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey, dudes―looks like the Gatherin'{SAUT}Girls are back.",
     "fr": ""
   },

@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It doesn't look like there are any{SAUT}nightclubs around here... I wonder if{SAUT}we can get some kind of hint.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Elizabeth said only VIPs can get in, so{SAUT}maybe the entrance is hidden.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "VIPs, huh...? Think we'll see any monks?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "As if, man...{PAGE}The late night brings out sexy women{SAUT}and...",
     "fr": ""
   },
@@ -32,30 +36,35 @@
   {
     "id": "MSG_005",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Huh... That where you get your intel?{SAUT}Not bad...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oh, like Lala Escargot? She's quite a{SAUT}character...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Escargot? Is she French?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I can only imagine...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, man. There's all kinds of weirdos{SAUT}runnin' around at night.",
     "fr": ""
   },
@@ -68,6 +77,7 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "It can be... You just have to be careful...",
     "fr": ""
   },
@@ -116,6 +126,7 @@
   {
     "id": "MSG_019",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "They might seem scary in the beginning,{SAUT}but you learn pretty quickly that there's{SAUT}more to people than meets the eye.",
     "fr": ""
   },
@@ -140,6 +151,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof, woof!",
     "fr": ""
   },

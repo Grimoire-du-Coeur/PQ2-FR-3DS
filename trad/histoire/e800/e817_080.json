@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Well, that's that. Man, I really showed{SAUT}those Shadows this time...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Iori!",
     "fr": ""
   },
@@ -32,18 +34,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Oh, uh, thanks...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Thanks, Kirijo-san!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Are you okay, Mitsuru-san?",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "*chuckle* I think you did pretty well,{SAUT}don't you?",
     "fr": ""
   },

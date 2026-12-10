@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "All right, we're halfway there!{SAUT}We should be finished soon if we keep{SAUT}this pace.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yeah, I'm definitely warmed up now.{SAUT}Let's get this done quick.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, do Queen and Noir look a bit more{SAUT}geared up than usual?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yeah, I was thinking the same thing!{PAGE}They seem really motivated, like they're{SAUT}bursting with energy or something.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hmm... It is a little strange.{PAGE}I doubt they'd go on a rampage like{SAUT}Skull would, but they do seem more{SAUT}driven than before.",
     "fr": ""
   },
@@ -68,6 +73,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yeah, it was nothing.{PAGE}He was just worried that you two were{SAUT}so motivated, you might go on a{SAUT}rampage!",
     "fr": ""
   },
@@ -92,6 +98,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You two are really goin' for it! I'm with{SAUT}you!",
     "fr": ""
   },

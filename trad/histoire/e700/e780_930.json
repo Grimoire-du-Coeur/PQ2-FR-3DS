@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "There you are, Inmate!",
     "fr": ""
   },
@@ -13,6 +14,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Are you looking for Marie? Come to{SAUT}think of it, I've not seen her in a while.",
     "fr": ""
   },
@@ -24,6 +26,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "\"Bloody Bride\"",
     "fr": ""
   },

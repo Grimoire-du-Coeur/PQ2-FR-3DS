@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "N-No... That's not right,{SAUT}that's not right!{PAGE}He... He didn't say that to me.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Man with glasses",
+    "locuteur_fr": "",
     "en": "What are you talking about? Aren't I{SAUT}the me that you know?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hikari-chan, look out!",
     "fr": ""
   },
@@ -44,12 +47,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Here it comes! Everyone, protect{SAUT}Hikari!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You don't gotta tell us twice!{SAUT}Let's do this!",
     "fr": ""
   }

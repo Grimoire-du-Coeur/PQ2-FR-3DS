@@ -2,18 +2,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Well, well. Elizabeth, speechless?{SAUT}Wonders never cease.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Considering the sheer power we all{SAUT}witnessed, I suppose I cannot{SAUT}blame her.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "We govern power...{PAGE}To overcome all of us―together,{SAUT}no less―is no simple feat...",
     "fr": ""
   },
@@ -68,12 +71,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Inmate. Seeing you acquire and{SAUT}control such superb power is...{SAUT}vindicating, as your wardens.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Hmph... That was pretty satisfying.{SAUT}Nothing else here could ever be{SAUT}a threat to you now.",
     "fr": ""
   },
@@ -116,6 +121,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Now that I think about it... you give{SAUT}us hot dogs all the time, Elizabeth.",
     "fr": ""
   },
@@ -128,6 +134,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Oh yeah, you're right... She's the one{SAUT}who keeps giving us hot dogs.{PAGE}I've seen her taking some out from{SAUT}behind the Kamoshidaman sign.",
     "fr": ""
   },
@@ -158,6 +165,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Well, I guess so... but that means{SAUT}he was falsely accused for stealing―",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Is this a dead end!?",
     "fr": "C'est un cul-de-sac !?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Isn't there any way out!?",
     "fr": "Il n'y a pas d'autre issue !?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Look! What's that?",
     "fr": "Regardez ! De quoi{SAUT}s'agit-il ?"
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey―that's it! Looks like we can escape{SAUT}through there! And it seems to be{SAUT}enemy-free!",
     "fr": "Hé, c'est ça ! On dirait qu'on peut{SAUT}filer par ici ! Et il n'y a aucun{SAUT}ennemi en vue !"
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "What should we do, Joker? There's no{SAUT}other way out―should we go for it?",
     "fr": "Qu'est-ce qu'on fait, Joker ? Il n'y a{SAUT}pas d'autre sortie, on tente{SAUT}le coup ?"
   },

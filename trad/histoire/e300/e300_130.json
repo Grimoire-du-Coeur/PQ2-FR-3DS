@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "There's no sign of Aigis or our leader...{SAUT}Where could they have gone?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Same goes for the robot that looks like{SAUT}Aigis―and she's supposed to be the key{SAUT}to changing this movie...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You guys had been searchin' all over{SAUT}here when we ran into you, yeah?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "That's correct. However, our findings{SAUT}were extremely limited...{PAGE}There were mechanisms and obstacles{SAUT}everywhere―we had reached our wits'{SAUT}end by the time we met you.",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "If they were at their wits end, then we{SAUT}ought to think things through here,{SAUT}rather than blindly charge ahead.",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "If only we could get some useful{SAUT}information from somebody...",
     "fr": ""
   },
@@ -56,30 +62,35 @@
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Lemme just make this crystal-clear:{SAUT}no seeking intel from the large,{SAUT}dog-shaped robots. Got it?{PAGE}It'd be best to find an unarmed intel{SAUT}source, so they won't attack us.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Hmm... Where could we find a robot{SAUT}to speak with?",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf! Arf arf!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hm? What're you barkin' at?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Oh, look over there! It's a weak-looking{SAUT}robot, all by itself!",
     "fr": ""
   },
@@ -104,6 +115,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Well then, please be careful. We'll be{SAUT}watching from here.",
     "fr": ""
   },
@@ -116,6 +128,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Patrol Robot",
+    "locuteur_fr": "",
     "en": "BREAK IS AT 1500.",
     "fr": ""
   },
@@ -158,12 +171,14 @@
   {
     "id": "MSG_028",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "This isn't anything like how it went{SAUT}with Aigis...",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, guys! What do you think that is{SAUT}on the LCD screen?",
     "fr": ""
   },
@@ -176,12 +191,14 @@
   {
     "id": "MSG_031",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Who could that be on there? It says,{SAUT}\"Great Overseer\"...",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "W-Wait a sec! I feel like I've seen that{SAUT}long hair and pair of glasses before...",
     "fr": ""
   },
@@ -194,12 +211,14 @@
   {
     "id": "MSG_034",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Is that someone you know?",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mmhm. He's the chairman of the board{SAUT}at Gekkoukan High and the club advisor{SAUT}of SEES...{PAGE}But, why's our chairman the overseer{SAUT}of a robot world in this movie?",
     "fr": ""
   },
@@ -272,12 +291,14 @@
   {
     "id": "MSG_047",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Most likely. In the movie we had{SAUT}appeared within, Yosuke had been cast{SAUT}as a dinosaur, but with his own head.",
     "fr": ""
   },
   {
     "id": "MSG_048",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "It looked less like casting and more like{SAUT}a bizarre collage to me―I really lost it{SAUT}the first time I saw him...",
     "fr": ""
   },
@@ -308,12 +329,14 @@
   {
     "id": "MSG_053",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "He'd have to be pretty messed up in the{SAUT}head to do somethin' like that. So, what{SAUT}are we gonna do about it?",
     "fr": ""
   },
   {
     "id": "MSG_054",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "If he's supervising the robots, there has{SAUT}to be some kind of facility like a security{SAUT}complex or a control center.{PAGE}Why don't we try looking for a place{SAUT}like that?",
     "fr": ""
   },
@@ -344,12 +367,14 @@
   {
     "id": "MSG_059",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Alrighty then! It's time to bear-rel ahead{SAUT}to our next destination!",
     "fr": ""
   },
   {
     "id": "MSG_060",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ah―Hey! Teddie! Don't go running off{SAUT}like that!",
     "fr": ""
   },

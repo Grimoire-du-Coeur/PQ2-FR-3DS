@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Phantom thieves, huh...?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hm? What's up?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Buncha shitty adults... We'd all seen{SAUT}firsthand how messed up they can be.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We were planning on it being a{SAUT}one-time thing...{PAGE}But then we realized we weren't the{SAUT}only ones adults were taking advantage{SAUT}of.{PAGE}So we kept going, hoping we could{SAUT}make a difference.",
     "fr": ""
   },

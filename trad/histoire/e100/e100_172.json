@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Huh? A couple of kids!? Are they lost{SAUT}or something?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I'm not so sure about that―something{SAUT}seems off about simply calling them{SAUT}lost kids. ",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "What the―?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Where is our master?",
     "fr": ""
   },
@@ -92,12 +96,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooooh, what little cutiiiies! And{SAUT}they're TWINS!?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": ", you know these rugrats?",
     "fr": ""
   },
@@ -116,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, that's right! Quit being so rude{SAUT}and show them some respect!",
     "fr": ""
   },
@@ -248,6 +255,7 @@
   {
     "id": "MSG_042",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "If they're acquaintances of {f 6 1 30 0 0 0},{SAUT}I believe we can trust them.",
     "fr": ""
   },

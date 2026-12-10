@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Now then, for this special screening,{SAUT}you will seek a lost, but most cherished{SAUT}possession of Hikari's...{PAGE}The only wrinkle is... nobody knows{SAUT}what she lost!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I know it was really, really special.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You really think we should go in with{SAUT}no idea what we're looking for?{PAGE}I guess we can handle the fighting{SAUT}and exploring, but... Will you know{SAUT}what we're looking for, Hikari-chan?",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "No need to feel guilty! Relax, relax!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "So the movie we're entering is \"Hikari,\"{SAUT}right?{PAGE}Can you at least remember where in{SAUT}the movie it might be?",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "The flowers? You mean those things{SAUT}with faces? That look like singing toys?",
     "fr": ""
   },

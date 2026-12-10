@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "So that's the fake, huh? Let's get 'im!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "No, stay calm. We don't want to cause{SAUT}a scene.{PAGE}I'll go check with him one last time.{SAUT}Please wait here.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm... This might be kinda hard. The{SAUT}path to becoming an amazing detective{SAUT}sure is tough.{PAGE}What's the plan, Joker? You wanna go{SAUT}over the info again?",
     "fr": ""
   },

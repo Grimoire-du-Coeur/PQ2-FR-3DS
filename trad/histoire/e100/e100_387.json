@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hell yeah! We got his uniform!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right, now let's hop in the{SAUT}manhole!",
     "fr": ""
   }

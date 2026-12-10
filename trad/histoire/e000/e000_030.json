@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "...That makes it unanimous! We're{SAUT}infiltrating Mementos today!{PAGE}Sound good, Futaba?",
     "fr": "... C'est décidé ! On s'inflitre{SAUT}dans le Mementos aujourd'hui !{PAGE}N'est-ce pas, Futaba ?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yessir! Navigator at the ready!",
     "fr": "Reçu 5 sur 5 ! Navigatrice prête{SAUT}à l'action !"
   },
@@ -19,6 +21,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Compared to the rest of you, I'm still{SAUT}rather inexperienced... But I'm not{SAUT}going to let you down!",
     "fr": "Comparé au reste d'entre vous,{SAUT}je manque encore d'expérience...{SAUT}Mais je ne vais pas vous décevoir !"
   },
@@ -30,6 +33,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You're doing totally fine, Haru. You've{SAUT}been improving so fast!",
     "fr": "Tu te debrouilles très bien, Haru.{SAUT}Tu as progressé super vite !"
   },
@@ -47,6 +51,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "No issues there. It'd be best for us to{SAUT}hone our skills in Mementos so we can{SAUT}be prepared for the Palace.",
     "fr": "Aucun souci de ce côté-là. Il faudrait{SAUT}qu'on affûte nos compétences dans le{SAUT}Mementos afin d'être prêts pour le palais."
   },
@@ -58,6 +63,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I enjoy exploring Mementos...{SAUT}There's so much inspiration{SAUT}to take away from there.",
     "fr": "Je me plais à explorer le Mementos...{SAUT}Ce lieu regorge d'une inspiration{SAUT}infinie..."
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, Palace or Mementos, we're just{SAUT}gonna do what we always do!",
     "fr": "Palais ou Mementos,{SAUT}on fera comme d'habitude !"
   },
@@ -97,6 +104,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Sorry for the wait.",
     "fr": "Désolé pour l'attente."
   },

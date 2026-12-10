@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "So many movie theaters...{PAGE}She's the one who made all these,{SAUT}right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "She said it was something given{SAUT}physical form? And mentioned the{SAUT}collective unconscious, too...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "What's an unconscious? Is it kind of{SAUT}like dreaming?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Unconscious desires lie buried within{SAUT}human hearts, totally separate from{SAUT}their conscious mind.{PAGE}A dream only shows you a flicker of{SAUT}that unconscious will. It's like a{SAUT}message from your own mind.{PAGE}Well, that may be a little too deep{SAUT}for amateurs...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "You're remarkably well-informed.{SAUT}Where did you learn all this?",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "*sigh...* Sometimes I just don't{SAUT}know about you, man.",
     "fr": ""
   },

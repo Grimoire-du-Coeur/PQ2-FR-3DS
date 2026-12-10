@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huh!? The door closed on us!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hm, it seems that this door {f 0 1 2}works{SAUT}in conjunction with the others{SAUT}like it{f 0 1 0}.{PAGE}They always {f 0 1 2}open and close with the{SAUT}similar doors elsewhere{f 0 1 0}... Progressing{SAUT}through here is not going to be easy.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, Joker, now's the time to make{SAUT}good use of our map!{PAGE}Be sure to note which doors are linked,{SAUT}all right?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh! In that case, wouldn't it be better{SAUT}if we had something for that?{PAGE}Like, a new mark for the map!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That's true. Fox?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I know just the thing... How about this?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Eh!? Wow, he's insanely good! This{SAUT}would be really useful for the map.",
     "fr": ""
   },

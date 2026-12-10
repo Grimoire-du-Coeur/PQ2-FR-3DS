@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ooh!? Hey, isn't that the ladder we saw{SAUT}earlier?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I see, so this is where it leads...{PAGE}We'll be able to make use of that ladder{SAUT}if we lower it...{PAGE}Why don't we go check it out?",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I don't know―how does it look on{SAUT}the map?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm, looks like it connects on the{SAUT}other side... to the path we saw earlier.",
     "fr": ""
   },

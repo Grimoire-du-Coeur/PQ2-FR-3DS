@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ohh. There's the terminal.{PAGE}Gimme just a sec. Let's see if I can get{SAUT}what we need.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Very well. I suppose we can take a break,{SAUT}then.",
     "fr": ""
   },

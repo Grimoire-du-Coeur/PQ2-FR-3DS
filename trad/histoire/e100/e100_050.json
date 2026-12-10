@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What is it, Morgana!? You find some{SAUT}kinda clue?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Take a look at this door.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What about it?",
     "fr": ""
   },
@@ -43,6 +46,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Such redundant security...",
     "fr": ""
   },
@@ -55,6 +59,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Abduction and confinement confirmed!",
     "fr": ""
   },
@@ -139,6 +144,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Since the exit's chained up, it's{SAUT}doubtful they made it outside.{SAUT}What to do...?",
     "fr": ""
   },

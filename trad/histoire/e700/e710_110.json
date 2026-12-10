@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? Is that...?",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Looks like they advance to the next{SAUT}floor.{PAGE}We haven't spotted Queen and Noir yet,{SAUT}so it's best to keep on going.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "So, we're supposed to head over there?{SAUT}...I-I feel like we're going to lose sight{SAUT}of it.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Then, what if I do this... and put a mark{SAUT}on the map?",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ugh! C'mon, let's hurry up and get to{SAUT}those stairs so that we can keep going!",
     "fr": ""
   },

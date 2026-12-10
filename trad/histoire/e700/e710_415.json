@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Joker―I can understand your{SAUT}impatience, but we ought to return{SAUT}for just a bit.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We need to come up with a solid plan―{SAUT}back at the movie theater!",
     "fr": ""
   }

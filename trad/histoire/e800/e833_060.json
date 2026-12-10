@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Foraging onward on a treasure hunt{SAUT}for the ages, the team finds a cache{SAUT}of untold riches!{PAGE}How did you enjoy this fantastical{SAUT}treasure hunt? Were you swimming{SAUT}in coins, like a rich tycoon?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Well... It didn't happen like that, but...{SAUT}we definitely found a bunch of treasure.",
     "fr": ""
   },
@@ -20,36 +22,42 @@
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "What? What're you talking about?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh... Does that happen in movies?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Haha! Sounds like a rookie mistake.{SAUT}That's definitely not us.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Heh... Someone put out those fires{SAUT}before they got outta control.{PAGE}Guess that's thanks to those two.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "I've heard you're fond of gardening?{SAUT}Not just horticultural theory―you{SAUT}even care for the flowerbeds.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, you make it sound so impressive!{SAUT}It's little more than a hobby, really...",
     "fr": ""
   },
@@ -80,6 +88,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm... It's difficult to describe with{SAUT}words. They have some natural{SAUT}ability to command others...{PAGE}So that must be what charisma is.{SAUT}I suppose it's a skill, in its own way.",
     "fr": ""
   },
@@ -134,12 +143,14 @@
   {
     "id": "MSG_022",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "H-Hey, do they live in a totally{SAUT}different world from us...?{PAGE}Don't lose, Yosuke! Fight for the{SAUT}pride of Junes!",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Uh, screw that! We're there for{SAUT}the commoners!",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Ah, welcome.{PAGE}I'd like to introduce a new item{SAUT}I'll be stocking here. May I have{SAUT}your attention?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hey, sure. Let's see it!",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What!? You mean if we use this,{SAUT}we can just... poof back to{SAUT}the theater!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "We might as well buy some extras.{SAUT}A good escape plan is vital to{SAUT}any operation.",
     "fr": ""
   },

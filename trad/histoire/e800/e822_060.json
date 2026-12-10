@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Mission accomplished. Come on back,{SAUT}everyone.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All right! Let's roll, Ken.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Um, would it be all right if I asked one{SAUT}more thing?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hm? What is it?",
     "fr": ""
   },

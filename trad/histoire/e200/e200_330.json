@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, so... Even if we find those{SAUT}herbivores again, is it gonna do us{SAUT}any good?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You mean, are they actually going to{SAUT}listen to what we have to say?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "They believe that majority rule has kept{SAUT}them alive in this world...",
     "fr": ""
   },
@@ -32,36 +35,42 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "But, if we're gonna change this movie...{PAGE}Won't it be impossible unless we change{SAUT}that kinda thinking?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "*sigh* How are we gonna do that,{SAUT}though? Should we grill up some nice{SAUT}steaks to try to win them over?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "That'd only work on you, Chie. Those{SAUT}guys are herbivores, anyhow!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "They didn't seem all that receptive to{SAUT}persuasion, either. We need a way{SAUT}to change their minds...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Those dinosaurs are quite the mystery...{SAUT}Why are they so adamant on denying{SAUT}alternative possibilities?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "...I think it's due to the fact that they're{SAUT}all scared.",
     "fr": ""
   },
@@ -98,12 +107,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Ohhh, I getcha...",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Going along with the crowd is much{SAUT}easier, and you don't have to take{SAUT}responsibility for any outcomes.{PAGE}That was the same approach to{SAUT}problem-solving as the last movie.",
     "fr": ""
   },
@@ -122,6 +133,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mmhm. Different opinions should be{SAUT}welcomed, regardless of numbers.",
     "fr": ""
   },
@@ -152,6 +164,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yosukesaurus looked so troubled when{SAUT}the herd was voting...{PAGE}I think, deep down, he didn't really{SAUT}want to kick us out.",
     "fr": ""
   },
@@ -164,6 +177,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "So, he didn't have the courage to take{SAUT}that one small step...",
     "fr": ""
   },
@@ -182,6 +196,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It sounded like something large falling{SAUT}down nearby. We should investigate,{SAUT}Joker.",
     "fr": ""
   }

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Uhm, so we just have to defeat the{SAUT}targets at the locations Elizabeth{SAUT}specified, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "That's all we need to do? That'll{SAUT}be easy.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Just remember, these Shadows aren't{SAUT}weak. Don't hesitate to run if things get{SAUT}out of hand.{PAGE}Especially you, Akihiko. You get heated{SAUT}far too easily. Set a good example for{SAUT}the underclassmen.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hah, do you now...?",
     "fr": ""
   },

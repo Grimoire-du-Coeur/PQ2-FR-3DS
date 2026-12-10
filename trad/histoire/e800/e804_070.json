@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well, we made it to the manhole. Is{SAUT}that really all we needed to do?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Yes, that will suffice.{PAGE}Our intentions should now be clear.{SAUT}I doubt the syndicate will make a move{SAUT}anytime soon...",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "M-Me!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yeah, you were really awesome at the{SAUT}end there!{PAGE}It was like watching an action movie.{SAUT}I couldn't look away.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, don't be so hard on yourself.{SAUT}Ann's grades are terrible outside of{SAUT}English.",
     "fr": ""
   },
@@ -80,6 +85,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Me!?",
     "fr": ""
   },
@@ -116,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I'll say...",
     "fr": ""
   },
@@ -176,6 +183,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "A phrase relating to teamwork...{SAUT}\"Two heads are better than one,\"{SAUT}perhaps?",
     "fr": ""
   },
@@ -236,6 +244,7 @@
   {
     "id": "MSG_039",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "...Yeah.",
     "fr": ""
   },

@@ -7,24 +7,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "What's this...?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Theodore's new popcorn has been{SAUT}scattered all over the floor...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "We were all eating some of{SAUT}Theodore's popcorn when Teddie{SAUT}suddenly showed up...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "He rammed into the table and sent{SAUT}popcorn flying everywhere...",
     "fr": ""
   },
@@ -37,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I think he stumbled over to the{SAUT}test screening room...",
     "fr": ""
   },
@@ -91,6 +96,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Whoa, those two really know their{SAUT}stuff... We'd better just let them handle{SAUT}this.",
     "fr": ""
   },

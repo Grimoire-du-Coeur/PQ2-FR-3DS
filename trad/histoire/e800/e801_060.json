@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Phew... I think that makes eight.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yeah, that should be all of them. Let's{SAUT}hurry back and report in.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa! They finished it just like that...?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "*huff* *puff* They're so fast... I could{SAUT}bear-ly keep up...{PAGE}Are you two always like this?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Something on your minds? Is there{SAUT}anything wrong?",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, that's cool. All right then, let's{SAUT}get goin'.",
     "fr": ""
   }

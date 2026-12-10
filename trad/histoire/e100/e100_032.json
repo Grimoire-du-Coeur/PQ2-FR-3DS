@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This looks delicious...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No eating without permission, got it!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Maybe Haru and Makoto are here?{SAUT}...Nope, course not. Let's keep lookin'.",
     "fr": ""
   }

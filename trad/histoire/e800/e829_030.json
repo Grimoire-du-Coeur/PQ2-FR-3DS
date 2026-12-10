@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "H-Here we go. Everyone ready?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Your voice sure is cracking a lot.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Now that I get a better look at it, that{SAUT}thing's huge...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yeah! How am I gonna impress the{SAUT}ladies if that big beastie takes a bite{SAUT}outta this beautiful bod of mine...?",
     "fr": ""
   },
@@ -32,12 +36,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Right. We only lose if we give up.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Heh, not bad, Ken. You're right.",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's from Featherman! \"Heroes never{SAUT}retreat, beg, or give up!\"{PAGE}Lead the way, Joker! It's time for a{SAUT}Tyranniqueen tussle!",
     "fr": ""
   }

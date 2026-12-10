@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Mother Computer",
+    "locuteur_fr": "",
     "en": "Your actions are useless. You are{SAUT}incapable of defeating me.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "No! Its processing speed is too fast...{SAUT}It keeps immediately rewriting its coding!{PAGE}We're so close, too!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "ERROR. ERROR.{PAGE}MEMORY REWRITE DETECTED...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Hey, something's up. What's happening{SAUT}to her!?",
     "fr": ""
   },
@@ -74,12 +78,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hang in there, Ribbon!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Noooo! You need to stay strong!",
     "fr": ""
   },
@@ -104,12 +110,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ribbon, don't listen to it! Your feelings{SAUT}aren't an error!",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "He's right! That's just how you feel...{SAUT}It's your own heart!{PAGE}The Ribbon that loved flowers and{SAUT}petting Koromaru―that's who you{SAUT}really are!",
     "fr": ""
   },
@@ -128,6 +136,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oracle!?",
     "fr": ""
   },
@@ -236,12 +245,14 @@
   {
     "id": "MSG_039",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Is this Orgia Mode!?",
     "fr": ""
   },
   {
     "id": "MSG_040",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "B-But why!? She can really do that?",
     "fr": ""
   },
@@ -272,6 +283,7 @@
   {
     "id": "MSG_045",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Ribbon-chan!?",
     "fr": ""
   },
@@ -314,6 +326,7 @@
   {
     "id": "MSG_052",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "We'll definitely help create the world{SAUT}that Ribbon wants!",
     "fr": ""
   },
@@ -332,12 +345,14 @@
   {
     "id": "MSG_055",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Ribbon-chan stopped the Mother{SAUT}Computer's auto-recovery function!{SAUT}Now's your chance!",
     "fr": ""
   },
   {
     "id": "MSG_056",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Everyone, get ready!",
     "fr": ""
   },

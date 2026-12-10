@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Oh? You've all come at the perfect time.{PAGE}It just so happens that there was a{SAUT}request to view a certain special{SAUT}screening.{PAGE}The ticket has already been registered at{SAUT}the box office. Please take a look.",
     "fr": ""
   },
@@ -20,12 +21,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Cocky voice",
+    "locuteur_fr": "",
     "en": "*snicker* It wasn't that much trouble,{SAUT}was it?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Calm voice",
+    "locuteur_fr": "",
     "en": "Yes, I believe that was safely within our{SAUT}rights.",
     "fr": ""
   },
@@ -50,18 +53,21 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa! Where'd the look-alikes come{SAUT}from!?{PAGE}What's up? Were you two lonely all by{SAUT}yourselves?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Hardly... We've merely come to pass our{SAUT}orders on to you.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Yeah. If we let things keep going as they{SAUT}have, all of your movies are gonna turn{SAUT}out soft.{PAGE}We figured we would arrange some{SAUT}trials to help with your rehabilitation.",
     "fr": ""
   },
@@ -74,18 +80,21 @@
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That FOE, huh? This'll be tough.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "It should be a good fight, though,{SAUT}considering how strong we are now!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "We've gotten pretty comfortable with{SAUT}this place too. Shouldn't be that hard,{SAUT}what with our bigger team and all.",
     "fr": ""
   },
@@ -146,12 +155,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "They've got a point. Fighting strong{SAUT}opponents might serve as good{SAUT}experience.",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hmm... They have helped us a lot.{SAUT}Maybe we should hear them out?",
     "fr": ""
   },

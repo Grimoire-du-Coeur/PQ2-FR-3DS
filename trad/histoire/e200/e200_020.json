@@ -2,66 +2,77 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Great, another movie that leaves{SAUT}a bad taste in your mouth.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Right? It was just the same as it was{SAUT}with Kamoshidaman―like it's making{SAUT}me feel kinda empty inside...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "It appears to be based on the principle{SAUT}of majority rule.{PAGE}The movie makes it pretty clear that{SAUT}whatever most people agree with is{SAUT}correct, and no other opinions are valid.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whatever most people agree with, huh?{SAUT}That's not really our kinda thing.{PAGE}I mean, we USED to choose our targets{SAUT}based on their rep in society...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Ryuji...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "But now, we know better.{PAGE}We exact our justice without being{SAUT}influenced by society's whims―that's{SAUT}how the Phantom Thieves do things.",
     "fr": ""
   },
   {
     "id": "MSG_005_05",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Our methods aside―Hikari, is this{SAUT}movie the one that you need to see?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...I don't know.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "How about you, Nagi-san? Do you{SAUT}have any knowledge of this film?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "No, none whatsoever.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hm... Hmmm...",
     "fr": ""
   },

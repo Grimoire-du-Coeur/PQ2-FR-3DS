@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It seems that we can use our Personas{SAUT}here without any issues after all.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, but somethin' still feels off...{SAUT}It's like I'm not as strong or as fast{SAUT}as I used to be.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, we are in a different world now―{SAUT}perhaps we have to start over here.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "By the way, what should we do with{SAUT}this stuff? They're some shards of{SAUT}those Shadows we defeated...",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Uh, Nagi says she'll buy them at the{SAUT}concession stand when you guys get{SAUT}back here.",
     "fr": ""
   },

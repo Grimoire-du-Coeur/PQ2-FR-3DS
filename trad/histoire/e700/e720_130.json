@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Joker―wait a sec! I'm getting an enemy{SAUT}reading just beyond your location.{PAGE}Can you handle it?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Very well then, let's keep going.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "He raises a good point. We have nothing{SAUT}to lose by preparing for the worst.{SAUT}We should regroup before entering.",
     "fr": ""
   }

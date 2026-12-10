@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What in the hell? There's somethin'{SAUT}weird lyin' here...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ahhhh, how magnificent! The hue,{SAUT}the luster, the form... It's overflowing{SAUT}with aesthetic sensibility!",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Maybe, but it could also potentially{SAUT}be of use to us.{PAGE}Why don't we have Theodore take{SAUT}a look at it when we get back to{SAUT}the movie theater?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Noir's right. It'd be a waste to pitch it{SAUT}before having it appraised...{PAGE}True art is often overlooked by the{SAUT}untrained eye.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Considering Mona's reaction... there{SAUT}seems to be there's no mistake that{SAUT}this is a Treasure.",
     "fr": ""
   },

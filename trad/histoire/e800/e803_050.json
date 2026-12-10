@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "That's all of them! Mission complete!{SAUT}Good work, everyone!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "That was easy. Come on! Who's next!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Heh! Barely breakin' a sweat! Keep 'em{SAUT}comin'!",
     "fr": ""
   },
@@ -44,6 +47,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You guys are still at it? Just accept that you{SAUT}have things in common and work together!",
     "fr": ""
   },
@@ -68,12 +72,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh! I've seen this in some of the manga{SAUT}I've read! Two guys, speaking through{SAUT}their fists!{PAGE}Kinda cliché, isn't it? Super old school too.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "O-Oh, yeah...?",
     "fr": ""
   },

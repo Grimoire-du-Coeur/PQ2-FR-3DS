@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "...So that enzyme drink is really popular{SAUT}in the industry. They say it makes your{SAUT}skin silky smooth!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Wow. I actually worry about my skin{SAUT}all the time.",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "F-Fasting!? Just thinking about it{SAUT}stresses me out... I could never do that...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "If it's smooth skin you want, you can{SAUT}always use the hot springs at my{SAUT}family's inn. That works really well.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I have a question: Do robots benefit{SAUT}from the effects of hot springs too?",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hey there, ladies! What are we talking{SAUT}about~?",
     "fr": ""
   },

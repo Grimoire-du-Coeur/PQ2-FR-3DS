@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": ". I'm a second-year{SAUT}at Yasogami High. I hope we get along.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "A second-year... I didn't think you were{SAUT}younger than me. You're quite mature{SAUT}for your age.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "He squared off with {f 6 1 30 0 0 0}―{SAUT}I doubt he's anyone ordinary.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Likewise. It's reassuring to have new{SAUT}companions.",
     "fr": ""
   },
@@ -44,24 +48,28 @@
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I am in your care...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Intelligent-looking boy",
+    "locuteur_fr": "",
     "en": "Umm... Are you all using some sort{SAUT}of code?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Oh, are y'all already on the same{SAUT}wavelength?{PAGE}Cuz, man, there's somethin' real similar{SAUT}between you three... I guess it's just the{SAUT}sort of vibe you got?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That reminds me, you already knew{SAUT}some of the blue folks, too.{PAGE}Like, {f 6 1 27 0 0 0}-chan knew{SAUT}Theodore too...",
     "fr": ""
   },
@@ -86,18 +94,21 @@
   {
     "id": "MSG_013",
     "locuteur": "Energetic girl",
+    "locuteur_fr": "",
     "en": "Uh, so, I guess I'll go next?",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "I'm Chie Satonaka, second-year at{SAUT}Yasogami High. I love kung fu{SAUT}and meat!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Wait, kung fu and... meat?",
     "fr": ""
   },
@@ -110,18 +121,21 @@
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ohhh man... That was even more{SAUT}awkward than Lady Ann's acting...",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Menacing-looking boy",
+    "locuteur_fr": "",
     "en": "Senpai, they already figured you out...",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "It seems I'm next... I'm Yukiko Amagi.{SAUT}It's nice to meet you all.",
     "fr": ""
   },
@@ -152,12 +166,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I sense great tragedy in that comment...",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "'Kay, I'll go next. I'm Kanji Tatsumi,{SAUT}first-year at Yasogami High.",
     "fr": ""
   },
@@ -188,6 +204,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Person in bear costume",
+    "locuteur_fr": "",
     "en": "Geez, how could you be such a cheat,{SAUT}Kanji? Don't tell me my fur isn't cuddly{SAUT}enough for you anym―",
     "fr": ""
   },
@@ -200,6 +217,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Oh, yes. I'm Naoto Shirogane, and{SAUT}the same first-year as Kanji-kun.",
     "fr": ""
   },
@@ -260,6 +278,7 @@
   {
     "id": "MSG_044",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Nice to meet you! I'm the one and only{SAUT}Teddie―obviously!",
     "fr": ""
   },

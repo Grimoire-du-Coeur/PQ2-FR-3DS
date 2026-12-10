@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "I-It's much darker in here than I thought.{SAUT}I can't see anything in front of me at all...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "To think we'd sneak through a tiny duct{SAUT}like this... This is a pretty rare{SAUT}experience.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "It may be a bit presumptuous of me,{SAUT}but this really makes me feel like we're{SAUT}phantom thieves!",
     "fr": ""
   },
@@ -31,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "C'mon, you're always doing this kinda{SAUT}stuff, Joker.",
     "fr": ""
   },
@@ -49,12 +53,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It truly is pitch black in this duct,{SAUT}though... It'd be a big help if we{SAUT}had some kind of light source.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hmm, some kind of light source...{SAUT}Got any bright ideas, Joker?",
     "fr": ""
   },
@@ -73,12 +79,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Ooh, do your eyes shine like headlights?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I apologize―I lack any form of headlight{SAUT}function.",
     "fr": ""
   },
@@ -103,6 +111,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hrgh, it's so dark and scary... Are we{SAUT}near the exit yet? Can we just get this{SAUT}over with?",
     "fr": ""
   },
@@ -115,6 +124,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
@@ -127,12 +137,14 @@
   {
     "id": "MSG_021",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh? But, I thought Koromaru was{SAUT}in front of me―there's somethin' fluffy{SAUT}touchin' my face...",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That's me. Fox.",
     "fr": ""
   },
@@ -145,12 +157,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Hey, what's going on up th―{PAGE}―Mmph!?",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Mew!?",
     "fr": ""
   },
@@ -181,6 +195,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Mona, please stop digging your claws{SAUT}into my legs―O-Ow... Oww!",
     "fr": ""
   },
@@ -199,6 +214,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "KOROMARU-SAN, WHAT IS THE{SAUT}MATTER? WHY ARE YOU NUDGING{SAUT}MY BACK?",
     "fr": ""
   },
@@ -241,12 +257,14 @@
   {
     "id": "MSG_040",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "C'mon, what's with the holdup?{SAUT}Yosuke, can't you go a bit faster?",
     "fr": ""
   },
   {
     "id": "MSG_041",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Don't complain to me. The stoppage{SAUT}is all thanks to Teddie up here!",
     "fr": ""
   },
@@ -259,6 +277,7 @@
   {
     "id": "MSG_043",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "It's okay. I can keep going if you push{SAUT}me from behind, Yosuke.",
     "fr": ""
   },
@@ -271,18 +290,21 @@
   {
     "id": "MSG_045",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Whew... This is going rather slowly,{SAUT}but I suppose we're still making{SAUT}progress?",
     "fr": ""
   },
   {
     "id": "MSG_046",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "I'm sure we'll reach the exit eventually{SAUT}But seriously... this thing is too cramped.",
     "fr": ""
   },
   {
     "id": "MSG_047",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Crawling is a good form of training.{SAUT}Tightens up your abs and latissimus{SAUT}dorsi muscles so you can―",
     "fr": ""
   },
@@ -301,12 +323,14 @@
   {
     "id": "MSG_050",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Will you two quiet down!? Keep it up{SAUT}and I'll freeze you both soli―{PAGE}Whaa―!?",
     "fr": ""
   },
   {
     "id": "MSG_051",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh―pardon me, Mitsuru-san. My hand{SAUT}got caught on your skirt.",
     "fr": ""
   },
@@ -337,12 +361,14 @@
   {
     "id": "MSG_056",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Um, could you guys please hurry it up?{SAUT}We've been waiting back here for{SAUT}a while now.",
     "fr": ""
   },
   {
     "id": "MSG_057",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "*giggle*",
     "fr": ""
   },

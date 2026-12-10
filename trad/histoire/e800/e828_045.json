@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "This way should be safe, right?{PAGE}Let's follow Joker's lead and keep going.",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Oh? Couldn't leave that treasure alone{SAUT}after all, huh?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "We will leave it to you to decide which{SAUT}path we take.",
     "fr": ""
   },
@@ -134,6 +138,7 @@
   {
     "id": "MSG_022",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Better safe than sorry, right? Let's go!",
     "fr": ""
   },

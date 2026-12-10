@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Guys! I'm sensing the herd of herbivores{SAUT}just on the other side of this door!{PAGE}But, something seems odd about them...{SAUT}I wonder, could something be wrong?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Ah, geez... Looks like we'd better be{SAUT}careful.{PAGE}Joker, are we really ready to go?",
     "fr": ""
   },

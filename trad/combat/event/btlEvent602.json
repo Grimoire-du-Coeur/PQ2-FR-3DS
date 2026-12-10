@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "We've never seen that Shadow before,{SAUT}but let's hurry up and kick its butt―",
     "fr": "On n'a jamais vu cette Ombre avant,{SAUT}mais vite, réglons-lui son compte..."
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh... I can't gather up my strength{SAUT}like usual either...",
     "fr": "Oh... Moi non plus, je n'arrive pas{SAUT}à rassembler mes forces comme{SAUT}d'habitude..."
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You too!? So it's not just me...",
     "fr": "Vous aussi !? Donc il n'y a pas{SAUT}que moi..."
   },
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We'll have to figure it out later! Here it{SAUT}comes!",
     "fr": "On comprendra ça plus tard ! Attention,{SAUT}elle arrive !"
   }

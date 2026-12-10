@@ -2,48 +2,56 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "This path is a bit of a detour, but it'll{SAUT}definitely take us to the treasure.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Koro-chan!? What is it?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "He seems to be saying, \"I smell treasure.{SAUT}Follow me.\"",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Treasure? Hmm... It definitely doesn't{SAUT}smell like meat...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Why are you so sure the treasure is{SAUT}meat? Where's the beauty and/or allure{SAUT}in that?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Mmm, rich ruby flesh complimented by{SAUT}snow-white lines of fat... I would argue{SAUT}that meat has a beauty all its own!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hmph, that won't please the ladies!{PAGE}You think you've got it all figured out,{SAUT}huh? Well, you're no match for this{SAUT}bear's nose...{PAGE}*sniff sniff* *sniff sniff* Hrmmm!?",
     "fr": ""
   },
@@ -62,12 +70,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hey, looks like those two are about to{SAUT}show you up. You gonna be all right?{PAGE}...Mona? Hey...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Mrrroooow... Treasuuure...",
     "fr": ""
   },
@@ -92,6 +102,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "This path is longer, but it looks like{SAUT}there's treasure along the way.{PAGE}Whaddya thinkin', Joker?",
     "fr": ""
   },

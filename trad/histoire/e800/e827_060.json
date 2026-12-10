@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "Now we have two.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Good job, everyone! That should be{SAUT}enough to get the fryer fixed.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Time for the duel!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "You're having fun with this, huh.",
     "fr": ""
   },
@@ -32,18 +36,21 @@
   {
     "id": "MSG_005",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "We will be cheering with equal{SAUT}support.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Awoooo!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "I'll do my best.",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "-senpai! I'll be your head{SAUT}cheerleader!{PAGE}If it's too much for you, I'll rub your{SAUT}back! If you faint, I'm gonna be the{SAUT}guy carryin' you!",
     "fr": ""
   },
@@ -116,12 +124,14 @@
   {
     "id": "MSG_019",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, pick it up, you two. Or else{SAUT}Akihiko-senpai's gonna...",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "I've got it! What if we made flags for{SAUT}each team?{PAGE}Two powerful rivals pitted against{SAUT}each other! I'm rooting for both of{SAUT}them.",
     "fr": ""
   },
@@ -134,6 +144,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I'll get some condiments ready to{SAUT}help you eat all you can.{PAGE}Maybe some mustard would help them{SAUT}go down? Oh, or some nice, salty{SAUT}soy sauce!",
     "fr": ""
   },

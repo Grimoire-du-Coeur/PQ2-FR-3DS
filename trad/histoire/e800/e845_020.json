@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Finally, it's time for an ultimate bear-off!{SAUT}Bring it on, Teddie-wannabe!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "The target is a bear-shaped FOE.{SAUT}Please proceed and locate the target.",
     "fr": ""
   }

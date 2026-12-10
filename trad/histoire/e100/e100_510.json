@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "Nngh... Wh-Why?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Doubtful man",
+    "locuteur_fr": "",
     "en": "Kamoshidaman told us he was absolute{SAUT}justice...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Doubtful woman",
+    "locuteur_fr": "",
     "en": "Maybe... maybe he isn't actually{SAUT}justice incarnate?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Disillusioned man",
+    "locuteur_fr": "",
     "en": "Either way... that was pretty satisfying{SAUT}to watch.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Disillusioned woman",
+    "locuteur_fr": "",
     "en": "Are we not getting punished for saying{SAUT}what we think anymore?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "None of them care about{SAUT}Kamoshidaman at all.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Pitiful...",
     "fr": ""
   },
@@ -50,12 +57,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "He was hellbent on defending his{SAUT}righteousness to the end.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I wonder... Is it possible that he really{SAUT}did think he was doing what was best{SAUT}for the city?",
     "fr": ""
   },
@@ -68,6 +77,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah. Forcing people to obey you with{SAUT}your power ain't gonna help anyone...{PAGE}And executing innocent people just{SAUT}to set an example is super messed up.",
     "fr": ""
   },
@@ -86,6 +96,7 @@
   {
     "id": "MSG_014",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "No wonder you're the leader of{SAUT}the Phantom Thieves!",
     "fr": ""
   },
@@ -122,18 +133,21 @@
   {
     "id": "MSG_020",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "But, wow, you guys―your plan to steal{SAUT}the Kamoshidaman statue was{SAUT}incredible!",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "How did you do that?",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Ah yes―about that...",
     "fr": ""
   },

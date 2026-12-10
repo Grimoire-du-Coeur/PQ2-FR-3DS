@@ -2,54 +2,63 @@
   {
     "id": "MSG_000",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "What's this?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Look! Are they all really leaving{SAUT}their theaters!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I-It worked! Wow!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "W-We did it? Did I get through{SAUT}to everybody?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That's right. Your film has moved{SAUT}the people's hearts.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah! Hikari-chan's message is{SAUT}reaching them!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Whoa!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Grrrrr...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Look out! I'm sensing incredible power{SAUT}from Enlil!",
     "fr": ""
   },
@@ -68,12 +77,14 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, that's right.{PAGE}No matter how many times we may fail,{SAUT}we can get back up and try again just as{SAUT}often.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well said!",
     "fr": ""
   },

@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Kamoshidaman!? What's HE doing{SAUT}here!?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That's most likely the case. He's different{SAUT}from the one in the film we edited.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "No, I'm certain we corrected that movie.",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "WHAT!? That ain't funny at all!",
     "fr": ""
   },
@@ -44,12 +48,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "The first film changed along with{SAUT}Hikari's consciousness...{PAGE}But the people that are watching now{SAUT}are still trapped in that distorted way{SAUT}of thinking.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "As it is now, everyone will be stuck{SAUT}watching that horrible movie...",
     "fr": ""
   },
@@ -62,12 +68,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "I am the hero of justice, Kamoshidaman!{PAGE}I shall punish you undesirable criminals!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Undesirable, huh? That may be accurate{SAUT}at the moment...{PAGE}But we know we're doing the right thing.",
     "fr": ""
   },
@@ -140,6 +148,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Here he comes! Get ready...",
     "fr": ""
   }

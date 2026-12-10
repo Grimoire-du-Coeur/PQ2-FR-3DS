@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Welcome to the Velvet Room...{PAGE}Intriguing. You've obtained a vessel{SAUT}for even greater power.",
     "fr": ""
   },
@@ -20,6 +21,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You kinda lost me already.{SAUT}Is it really that big a deal?",
     "fr": ""
   },

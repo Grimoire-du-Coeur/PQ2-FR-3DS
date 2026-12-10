@@ -7,36 +7,42 @@
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Let's see, where are those revised films...{PAGE}Ooh, here―is this one?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "We found one too!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "One, two, three, four―no doubt about{SAUT}it, that's all of them.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "All we've gotta do now is load the films{SAUT}into those four projectors, right?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Mmhm!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Then you can leave the rest to us, dear!{PAGE}Just relax here and wait for us to return{SAUT}bearing the good news!",
     "fr": ""
   },
@@ -49,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Huh? But, it'll be dangerous...",
     "fr": ""
   },
@@ -61,12 +68,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, when you're the one saying it,{SAUT}nobody's going to be reassured...{PAGE}But, kidding aside, won't it be safer{SAUT}for you here in the theater?",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Th-That's right! We're heading straight{SAUT}into the enemy's main base.{PAGE}If we run into that lady again, even you{SAUT}could end up getting hurt...",
     "fr": ""
   },
@@ -79,6 +88,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "You mean... you WANT to find Enlil?",
     "fr": ""
   },
@@ -121,18 +131,21 @@
   {
     "id": "MSG_018",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like there's no need to worry. We{SAUT}ought to bring her with us if Futaba says{SAUT}so.{PAGE}No matter what happens on this mission,{SAUT}we'll be able to protect her.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Alright, we've got this! Even if some{SAUT}baddies do show up, we'll just knock{SAUT}'em out of the park with our Personas!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "There you go, getting all worked up{SAUT}again. You better not be the one{SAUT}getting knocked out here...",
     "fr": ""
   },
@@ -145,6 +158,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Well then, let's return to the lobby.{SAUT}We should prepare for our mission.",
     "fr": ""
   }

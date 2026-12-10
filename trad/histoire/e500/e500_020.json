@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "H-Her hair color changed... on its own?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "N-Nagi-san!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Nagi?",
+    "locuteur_fr": "",
     "en": "*chuckle* No need to be so surprised.",
     "fr": ""
   },
@@ -38,18 +41,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Everything about being a curator and{SAUT}wanting to save Hikari-chan―those{SAUT}were all lies too, right?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "Nothing of the sort, dear. I prepared{SAUT}each of these movie theaters, including{SAUT}Hikari-san's.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "THAT'S what those are!? They're all{SAUT}over the place!",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "What the... How is this happening!?",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "What...?",
     "fr": ""
   },
@@ -86,6 +94,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Tch... So this was all YOUR doing, then.",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That sounds like nothing more than{SAUT}brainwashing!",
     "fr": ""
   },
@@ -116,12 +126,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Salvation, my ass―you can take your{SAUT}shitty theaters and screw off outta here!",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Yeah, do you think we'd just give into{SAUT}your nonsense after that speech? Sorry,{SAUT}but we're outta here―like it or not.",
     "fr": ""
   },
@@ -134,6 +146,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Oh yeah!? Well, we're just gonna hafta{SAUT}kick your ass if you won't let us―{PAGE}...Wait, huh? You mean we can go!?",
     "fr": ""
   },
@@ -158,12 +171,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You moron, stop right there! This is all{SAUT}way too shady!",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Mmhm, no matter how you look at it,{SAUT}her offer's too suspicious... Just what{SAUT}are you up to?",
     "fr": ""
   },
@@ -176,6 +191,7 @@
   {
     "id": "MSG_028",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "There are more people here?",
     "fr": ""
   },
@@ -188,6 +204,7 @@
   {
     "id": "MSG_030",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Salvation is nothing but self-serving{SAUT}justification. People don't want to just{SAUT}abandon their individualities like that!",
     "fr": ""
   },

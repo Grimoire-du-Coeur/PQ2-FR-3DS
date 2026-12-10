@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Holy crap! She wasn't kidding about{SAUT}those Treasure Spots!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Mee-YOW! Look at all the treasure!{PAGE}Let's get going, Joker! I can hear it{SAUT}calling my name!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* Calm down, Mona-chan.{PAGE}We can't just charge in. Let's take a{SAUT}look at the map, and move carefully.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "She did mention that the Treasure{SAUT}Spots lay beyond the new warps...{SAUT}if I recall.{PAGE}Then I suppose we'll have to find{SAUT}new ways around the warp points{SAUT}and subsequent doors.",
     "fr": ""
   },

@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Where do you think that fish is at?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "What about that spot where we cooked{SAUT}up that meat?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "All right! Then, let's head over that{SAUT}way!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "...Hold on. Before we head out, aren't{SAUT}we forgetting something important?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh! I know! Bait for the fish!",
     "fr": ""
   },
@@ -62,18 +67,21 @@
   {
     "id": "MSG_010",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, I've heard that worms tend to hide{SAUT}beneath piles of damp leaves...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Eeek!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Y-You just had to go there...",
     "fr": ""
   },

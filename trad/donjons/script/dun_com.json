@@ -335,6 +335,7 @@
   {
     "id": "MSG_foe_exist_move_short",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "H-Hey! There's an FOE on the{SAUT}other side of that shortcut!{PAGE}Don't go through there!",
     "fr": ""
   },
@@ -347,12 +348,14 @@
   {
     "id": "MSG_foe_exist_move_short#3",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wait! There's an FOE on the{SAUT}other side!{PAGE}I wouldn't go through there{SAUT}just now!",
     "fr": ""
   },
   {
     "id": "MSG_foe_exist_move_short#4",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Hold on, please! There's an{SAUT}FOE through there!{PAGE}Let's wait until it leaves before{SAUT}going further.",
     "fr": ""
   },

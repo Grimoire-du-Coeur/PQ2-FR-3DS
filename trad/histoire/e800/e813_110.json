@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oho, this must be one of those take-out{SAUT}steaks I've heard so much about!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Um... Are you perhaps referring to a{SAUT}stakeout?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Shh... Someone's coming.",
     "fr": ""
   },
@@ -49,12 +52,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi ＆ Naoto",
+    "locuteur_fr": "",
     "en": "Caroline and Justine!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Rrrgh...! How did you know it was us!?",
     "fr": ""
   },
@@ -97,6 +102,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "I don't believe we'll be able to talk our{SAUT}way out of this, Caroline.",
     "fr": ""
   },

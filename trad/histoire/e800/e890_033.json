@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Welcome to the Velvet Room.{PAGE}Hmhm... I must say, donning the{SAUT}uniform has done wonders to{SAUT}prepare my mind.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Elizabeth... You're getting serious.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "What an immense presence...{SAUT}I've never seen her like this...!",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. We're going to win this.",
     "fr": ""
   },

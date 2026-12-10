@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Here's the searchlight terminal.{SAUT}Oracle, would you please?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Let's see...",
     "fr": ""
   },

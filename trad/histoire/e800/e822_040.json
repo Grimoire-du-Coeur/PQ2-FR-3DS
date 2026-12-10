@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Another Shadow down! Just one more{SAUT}to go!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heh, this is nothin' compared to{SAUT}stealin' Treasure!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Oh, so what happens to a person once{SAUT}you steal their Treasure?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It's because their warped desires{SAUT}disappear along with their Palace.{PAGE}Their conscience gives way to their{SAUT}guilt, so they end up confessing{SAUT}everything.",
     "fr": ""
   },

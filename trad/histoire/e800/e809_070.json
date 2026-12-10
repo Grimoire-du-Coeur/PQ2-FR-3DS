@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Excellent work out there, everyone.{PAGE}I saw everything from the big screen.{SAUT}You found the graffiti in question{SAUT}without any trouble whatsoever.{PAGE}Amidst that work of art was a small{SAUT}glimpse of change... How terribly{SAUT}fascinating.{PAGE}It would seem words are not the only{SAUT}form of expressing oneself. I'm rather{SAUT}impressed by this revelation.{PAGE}Thank you for allowing me to indulge in{SAUT}such a wonderful screening. Allow me{SAUT}to prepare your reward.{PAGE}I'll give it to you in due time. Please{SAUT}make good use of it.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "What's up, Inari? Your hand getting{SAUT}out of control again?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "No. It's just that this latest special{SAUT}screening has given much to think{SAUT}about.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Really? I kinda thought you had it all{SAUT}figured out, Yusuke-kun!",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Actually, I was thinking the{SAUT}same thing.{PAGE}Once it was all over, I didn't{SAUT}think there'd be any more to it.",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "A living entity, huh...? That's certainly a{SAUT}different take on it.{PAGE}I never imagined some simple graffiti{SAUT}would broaden my views so greatly.",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "You got that right. It'll be pretty{SAUT}interesting to see how this movie{SAUT}changes from here on out.",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "All right, enough of that joke, or we're{SAUT}all gonna start acting like Yusuke.{PAGE}Let's just hope that all of the other{SAUT}movies change for the better like this{SAUT}one did!",
     "fr": ""
   }

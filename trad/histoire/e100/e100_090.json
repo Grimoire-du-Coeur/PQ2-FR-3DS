@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "So, that was totally Kamoshida,{SAUT}right!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "There's no way he's a hero of justice!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Who is this Kamoshida that you{SAUT}speak of? Do you all know him?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That trailer made him out to be the{SAUT}protagonist―is he in any other films{SAUT}here?",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "What do you mean?",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's the projectionist!? It's not some{SAUT}doll―it's alive!?",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "He scares me... I-I don't want to get{SAUT}near him...",
     "fr": ""
   },
@@ -146,6 +153,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hm? Did you say something, Futaba?",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? I've spotted a bear.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Ahoy! You called?",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Helloooo, Teddie? Look over there,{SAUT}why don'tcha?",
     "fr": ""
   },
@@ -50,12 +53,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "It's got the body of a heavyweight, but{SAUT}the agility of a featherweight... What{SAUT}an impressive opponent!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "No matter how quick it is, {f 0 1 2}it must have{SAUT}some kind of pattern like the other FOEs{f 0 1 0}{SAUT}we've encountered thus far.{PAGE}If we carefully track its movement, it{SAUT}shouldn't pose a threat to us... Good{SAUT}luck, Joker.",
     "fr": ""
   }

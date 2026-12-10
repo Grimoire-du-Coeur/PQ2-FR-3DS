@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hmm...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "What's wrong?",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "And the other path leads due north and{SAUT}makes a smaller loop.{PAGE}Based on our position, that would be{SAUT}the shorter of the two paths.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Shorter it is! Everyone follow me!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wait. The shortest path isn't always the{SAUT}best option.{PAGE}If experience has taught me anything,{SAUT}it's that the easy path tends to be a{SAUT}trap...",
     "fr": ""
   },
@@ -80,42 +85,49 @@
   {
     "id": "MSG_013",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark, bark!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Hm? What is it, Koromaru?",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "He seems to be saying he can smell{SAUT}something down each path.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Really? I don't smell anything.{PAGE}And I'm pretty sure I could pick up the{SAUT}smell of meat from anywhere within a{SAUT}mile and a half of this place.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "There goes the meat freak... Like that's{SAUT}anything to be proud of.",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Koromaru has a much better sense of{SAUT}smell than us, so he might actually be{SAUT}onto something.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "There's no real way to tell from here.{SAUT}We'll have to get closer.{PAGE}You'll wanna get as much info as you{SAUT}can before you make a decision.",
     "fr": ""
   },

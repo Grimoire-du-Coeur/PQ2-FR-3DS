@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oooh! There really is a path here!{SAUT}Now we can keep going!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Whew... We finally made it through.{SAUT}Great job, everyone.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "KOROMARU-SAN... THANK YOU FOR{SAUT}PUSHING ME ALONG.",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Come now, don’t get too playful.{SAUT}Ribbon's unsure how to react.",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Are you not feeling well?",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I don’t think that’s exactly right. It’s{SAUT}probably more of a dreamy feeling.{PAGE}Oh, maybe something like, “D'awww,”{SAUT}would cover it.",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_014",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It’s like a feeling you get when you see{SAUT}something so cute, it makes you happy,{SAUT}or want to care for it... I guess?",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "If even Aki can spot the problem with{SAUT}your logic, it's all over.",
     "fr": ""
   },
@@ -116,6 +125,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mmhm, it’s this feeling you get when{SAUT}something is so adorable, you just want{SAUT}to squeeze it tight!",
     "fr": ""
   },
@@ -128,6 +138,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huh? Were we wrong?",
     "fr": ""
   },
@@ -140,6 +151,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Compatibility ain't got a thing to do{SAUT}with it...{PAGE}Seein' something cute and having{SAUT}feelings over it is totally normal―it{SAUT}just makes you wanna pet it, is all!",
     "fr": ""
   },
@@ -170,6 +182,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "He’s totally warnin' you...",
     "fr": ""
   },
@@ -182,6 +195,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed... Others shouldn’t be the ones{SAUT}to dictate how you ought to feel.{PAGE}Also, you mentioned that your feelings{SAUT}are unbefitting a robot, but look just{SAUT}how carefree Aigis is.",
     "fr": ""
   },
@@ -194,6 +208,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Yes―I am a robot, but I am best friends{SAUT}with Koromaru-san as well.",
     "fr": ""
   },
@@ -224,6 +239,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Koromaru loves it if you scratch under{SAUT}his jaw, close to his neck... Right around{SAUT}here!",
     "fr": ""
   },
@@ -266,6 +282,7 @@
   {
     "id": "MSG_044",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "So, what d'ya think? How’d it feel{SAUT}to pet Koromaru?",
     "fr": ""
   },
@@ -278,6 +295,7 @@
   {
     "id": "MSG_046",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "If that’s the case, aren't I fluffy too,{SAUT}Ribbon-chan?{PAGE}So pet me as well, as much as you want!{SAUT}Anywhere would be fine!",
     "fr": ""
   },
@@ -302,6 +320,7 @@
   {
     "id": "MSG_050",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Okay, time to wrap up Fluffy Pet Cuddle{SAUT}Time. We should get going.",
     "fr": ""
   },

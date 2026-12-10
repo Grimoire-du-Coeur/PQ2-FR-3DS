@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ch-Chie-chan!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Whoa! Y-You scared me...{PAGE}What's up?",
     "fr": ""
   },
@@ -122,6 +124,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Heyyy! Elizabeth says she's got a new{SAUT}special screening.",
     "fr": ""
   },

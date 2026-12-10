@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Security system",
+    "locuteur_fr": "",
     "en": "INITIATING SECURITY VERIFICATION...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Whoa, what the―!?",
     "fr": ""
   },
@@ -32,30 +34,35 @@
   {
     "id": "MSG_005",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "No... We'd all most likely end up with{SAUT}the same results.{PAGE}This is not good... If we were to force our{SAUT}way past this checkpoint, I assume a ton{SAUT}of security robots will be waiting for us.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "This means we can't keep going unless{SAUT}we have the clearance, right?{PAGE}It said something about a unit type and{SAUT}a model number...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "THE UNIT TYPE IS THE SEQUENCE OF{SAUT}LETTERS AT THE BEGINNING OF YOUR{SAUT}IDENTIFICATION.{PAGE}THIS IS DETERMINED BY THE FACTORY{SAUT}IN WHICH YOU WERE CONSTRUCTED,{SAUT}AND DEPENDS ON YOUR MODEL TYPE.{PAGE}THEN, YOU ARE GIVEN A MODEL{SAUT}NUMBER.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I believe I was labeled as \"TK-04.\"{PAGE}So, for me, \"TK\" is the unit type and{SAUT}\"04\" is the model number.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mine was \"YS-03.\"",
     "fr": ""
   },
@@ -68,30 +75,35 @@
   {
     "id": "MSG_011",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I mean, we might be human, but we're{SAUT}not all the exact same person...{PAGE}Where we were born, where we grew{SAUT}up, our names, and our personalities―{SAUT}they're all different. We're individuals.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Heheheh, this bear got assigned his own{SAUT}individual number and everything!{PAGE}I got \"YS-07\"!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Hmm, it seems that the unit type is{SAUT}designated based on our usual{SAUT}associations.{PAGE}We thieves are \"TK,\" the Investigation{SAUT}Team is \"YS,\" and SEES is... Um...",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I am \"IW-06.\" This indicates that our{SAUT}unit type is \"IW.\"",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "I think I'm \"IW-00.\"",
     "fr": ""
   },
@@ -104,12 +116,14 @@
   {
     "id": "MSG_017",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Y-Yeah... I think I'm \"IW-00\" too?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait, how does that make sense? Is it{SAUT}possible for multiple people to have{SAUT}the exact same identification?",
     "fr": ""
   },
@@ -134,12 +148,14 @@
   {
     "id": "MSG_022",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Treated as errors, huh?{SAUT}...Wait―an error!{PAGE}Ahhh, it just hit me! I got it! I think we{SAUT}might be able to get past here!",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Ooh, what? What is it?",
     "fr": ""
   },
@@ -152,6 +168,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, Ribbon said their numbers ain't{SAUT}possible, right? Sooo... wouldn't it break{SAUT}the system?",
     "fr": ""
   },
@@ -164,6 +181,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I see! While the system is locked up,{SAUT}someone could slip by.",
     "fr": ""
   },
@@ -188,12 +206,14 @@
   {
     "id": "MSG_033",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Uhhh... If all I had to do was run over{SAUT}there, then sure, but...",
     "fr": ""
   },
   {
     "id": "MSG_034",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "But we need someone who's capable{SAUT}of bypassing the security system, too.",
     "fr": ""
   },

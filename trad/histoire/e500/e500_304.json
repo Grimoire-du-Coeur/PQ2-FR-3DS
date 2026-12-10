@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "No... This again!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I thought he had disappeared...",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "He's most likely from a different film{SAUT}than the one we edited.",
     "fr": ""
   },
@@ -32,42 +35,49 @@
   {
     "id": "MSG_005",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "I think you're right. Doe was born from{SAUT}Hikari-san's distorted cognition...{PAGE}But her consciousness has changed{SAUT}already.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Grrrrr...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "So what we're seein' here's the distorted{SAUT}version of the film, huh?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That would mean the consciousness{SAUT}of the people in the theaters is still{SAUT}distorted...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "If we leave this as it is, everyone will be{SAUT}forced to keep watching that distorted{SAUT}movie, right?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Then we need to change it. We'll change{SAUT}it as many times as we have to!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Doe",
+    "locuteur_fr": "",
     "en": "As long as you live, you will face suffering{SAUT}and strife. Oppose others and you will{SAUT}be hurt.{PAGE}If you don't want to be hurt, discard{SAUT}everything and surrender yourself{SAUT}to this movie.",
     "fr": ""
   },
@@ -104,6 +114,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Get ready! Here he comes!",
     "fr": ""
   }

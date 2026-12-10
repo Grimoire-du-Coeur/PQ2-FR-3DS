@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Mother Computer",
+    "locuteur_fr": "",
     "en": "Why are you incapable of functioning{SAUT}like those around you?{PAGE}Why do you insist on maintaining{SAUT}individuality?",
     "fr": ""
   },
@@ -14,30 +15,35 @@
   {
     "id": "MSG_001",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "It healed itself!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "It seems to automatically heal itself{SAUT}when its health decreases enough!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "What!? Does that mean we can't{SAUT}finish this?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "ORACLE―I HAVE A SUGGESTION.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Huh? What's up, Ribbon?",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Oracle, what're you planning!?",
     "fr": ""
   },
@@ -68,12 +75,14 @@
   {
     "id": "MSG_010",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Gotcha―leave it to us!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I see... You got this, Oracle!",
     "fr": ""
   },

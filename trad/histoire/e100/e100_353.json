@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, did that statue just wobble?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, I saw it too. That's odd, though...{SAUT}How could such a gentle breeze move{SAUT}a statue of that size?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "What are you muttering about? I hope{SAUT}you're prepared for your penance,{SAUT}criminals!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Here he comes, Joker!",
     "fr": ""
   }

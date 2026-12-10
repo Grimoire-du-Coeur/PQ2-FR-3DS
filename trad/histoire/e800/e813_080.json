@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "So this zappy gate will let us recreate{SAUT}that flavor?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Well, the gate's open at the moment.{SAUT}Let's come back after it's closed.",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It's done.",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Huh? You sound like an actual bear!{SAUT}Are you okay, Teddie!?",
     "fr": ""
   },
@@ -50,12 +54,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Alriiight! Let's get this over to{SAUT}Theodore.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Okay, let's go.",
     "fr": ""
   },

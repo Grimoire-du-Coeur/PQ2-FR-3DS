@@ -2,54 +2,63 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wait a sec, guys! We're getting a reading{SAUT}from the floor below!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "This reading... I think that it's most likely{SAUT}Aigis and our leader!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Alright―looks like we finally caught up{SAUT}to 'em.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Indeed. We need to rescue them{SAUT}at once―",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark! Bark bark!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Ah! Koromaru...!?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "THAT DIRECTION... IT SEEMS THAT{SAUT}KOROMARU-SAN HAS FOUND{SAUT}\"THE DOOR.\"",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, wait up! Guys, even Ribbon-chan's{SAUT}taken off―let's get going!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Something about a door, huh? Hmm...{SAUT}C'mon, Joker! Let's go check this out.",
     "fr": ""
   }

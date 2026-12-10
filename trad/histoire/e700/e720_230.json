@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hey, shouldn't we use a different symbol{SAUT}for the electric gates instead of just{SAUT}reusing the one for the rotating cages?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm, in that case... How about something{SAUT}like this?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "That's fantastic! It ought to make our{SAUT}map even easier to read!",
     "fr": ""
   },

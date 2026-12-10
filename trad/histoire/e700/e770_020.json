@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Hey, what's this?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "They appear to be... map coordinates?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Looks that way, but...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "A treasure map, eh? Leave it to me!",
     "fr": ""
   },

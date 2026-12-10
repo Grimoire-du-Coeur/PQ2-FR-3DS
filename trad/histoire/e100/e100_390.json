@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I hope the power controls for the lights{SAUT}are somewhere in this sewer...{PAGE}*chuckle* I want to study every detail{SAUT}here... An opportunity like this may{SAUT}not come again in my lifetime. ",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Urp―there's no way I wanna be{SAUT}down here for that long...{PAGE}This place reeks―it's so bitter and sour{SAUT}that it's nearly overwhelming... *gag*",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I bet you've got a strong sense of smell{SAUT}too, Mona... It's pretty awful even for me{SAUT}right now.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "This is my first time ever in a manhole...{SAUT}No wonder you're all phantom thieves!",
     "fr": ""
   },
@@ -74,12 +78,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Stop right there―that's not happening!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well, it seems to grow much darker up{SAUT}ahead. We should proceed with caution.",
     "fr": ""
   },

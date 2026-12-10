@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, we're here, but doesn't look like{SAUT}there's anything to eat.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Maybe we should've kept the dish we{SAUT}made for that carnivore?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh, I kept a little bit of that sauce!{SAUT}You want some?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "N-No thanks, I'm good! We're here, so{SAUT}we'd better get out there and find what{SAUT}we're lookin' for, yeah?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "...Yo, are they for real? That slime{SAUT}they made last time's gonna haunt me{SAUT}for years.",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Well... it looks like there's only grass{SAUT}here. Should we keep moving?",
     "fr": ""
   },
@@ -68,6 +74,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Just a moment, Joker.{PAGE}Look here! We've hit the jackpot!",
     "fr": ""
   },
@@ -98,12 +105,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hmm, wild edible plants, huh?{SAUT}Those'll work.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "I know just the place to look too! I'm{SAUT}pretty sure it's south of here.{PAGE}Remember those trees the herbivores{SAUT}knocked down? There was a ton of{SAUT}plants just on the other side of it!",
     "fr": ""
   },

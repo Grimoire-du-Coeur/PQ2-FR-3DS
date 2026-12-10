@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Man's voice",
+    "locuteur_fr": "",
     "en": "Umm...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Listen here: you all better make certain{SAUT}to keep a close eye on our prisoner{SAUT}for us!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, yeah...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "She's so tough... A little girl AND{SAUT}militaristic? I feel like I'm discovering{SAUT}a new obsession!",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yusuke, did you say something?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "No, not I.",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Man in blue",
+    "locuteur_fr": "",
     "en": "Ah, finally, someone noticed―",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Woman in blue",
+    "locuteur_fr": "",
     "en": "I can hear them call for me...",
     "fr": ""
   },
@@ -116,6 +124,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Are those two...",
     "fr": ""
   },
@@ -140,18 +149,21 @@
   {
     "id": "MSG_023",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Pleased to meet you―my name is{SAUT}Theodore.",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "How long have you two been standing{SAUT}there?",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "*chuckle* We are always by your side,{SAUT}any time, anywhere.",
     "fr": ""
   },
@@ -164,6 +176,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I don't get what's going on here...{SAUT}All of this is so weird.",
     "fr": ""
   },
@@ -236,6 +249,7 @@
   {
     "id": "MSG_049",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "I haven't a clue either...",
     "fr": ""
   },
@@ -248,6 +262,7 @@
   {
     "id": "MSG_050",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "No, I don't...",
     "fr": ""
   },

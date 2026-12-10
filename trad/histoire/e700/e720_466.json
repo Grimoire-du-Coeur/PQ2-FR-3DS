@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Protag",
+    "locuteur_fr": "",
     "en": "Hey, is it me, or is Teddie missing?",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Haha, are you trying to pull our leg{SAUT}or something? There's no way―{PAGE}Wait, you're right. Where is he!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I noticed that it had grown rather quiet{SAUT}earlier... Teddie being missing would{SAUT}explain that.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Sheesh, that idiot! Where'd he―",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hrm? Why are you yelling, Yosuke?{SAUT}Is something wrong?",
     "fr": ""
   },
@@ -56,12 +61,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Is that some sort of freezer storage unit{SAUT}that Teddie is... sprawled upon?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I never would've imagined we'd find{SAUT}something like this out here.",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "If you're so hot, how about I incinerate{SAUT}you, Teddie?{PAGE}You know how the old saying goes...{SAUT}Clear your mind of all mundane{SAUT}thoughts and you'll find even fire cool.",
     "fr": ""
   },

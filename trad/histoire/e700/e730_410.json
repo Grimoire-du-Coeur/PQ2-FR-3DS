@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Looks like we've reached a new area...{SAUT}And a seriously massive one at that!{PAGE}There are robots everywhere, too.{SAUT}I wonder how they maintain this...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Well, they're machines that follow{SAUT}orders, so wouldn't it be easy to{SAUT}keep all of this clean?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Are you asking who decided what the{SAUT}\"normal\" is supposed to be in this world,{SAUT}Takeba-san?",
     "fr": ""
   },
@@ -32,36 +35,42 @@
   {
     "id": "MSG_005",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Hmm, maybe the humans that made{SAUT}the robots?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "In sci-fi movies, some kind of mother{SAUT}computer is the typical controller of{SAUT}a robotic society...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ooh, I think I've heard of those! They{SAUT}usually appear as the final obstacle{SAUT}for the hero to overcome.{PAGE}If I remember right, they're connected{SAUT}to all the robots and their functions...{SAUT}Or, something wild like that.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "So you're saying they're some kind of{SAUT}electronic leader... Doesn't that{SAUT}describe the Overseer, then?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "In that case, wouldn't we fix the movie{SAUT}if we beat him up?{PAGE}A leader that forces the entire world to{SAUT}be the same is definitely wrong!{SAUT}I'm totally gonna pummel him!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Sounds like a plan to me. Now that{SAUT}that's decided, let's go look for{SAUT}the Overseer.",
     "fr": ""
   },

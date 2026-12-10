@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof! Woof!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, more bones. Another job well{SAUT}done, Koromaru-kun.",
     "fr": ""
   },
@@ -38,36 +40,42 @@
   {
     "id": "MSG_007",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wow, Crow and Koro-chan go great{SAUT}together.{PAGE}A handsome guy and his dog. It's a{SAUT}perfect pair.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "He seems to really like you. Maybe he's{SAUT}happy to be teamed up with someone{SAUT}so talented.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ahaha. It's not like Koro-chan dislikes{SAUT}people who aren't talented or anything.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hmm? Why're you looking at me,{SAUT}Yuka-tan?",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, he's certainly different from{SAUT}another animal I know that only thinks{SAUT}about chasing skirts.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hey! What're you looking at me for!?",
     "fr": ""
   },
@@ -86,6 +94,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "......{PAGE}What's the verdict, Crow?",
     "fr": ""
   },

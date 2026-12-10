@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "...INITIALIZATION COMPLETE. GOOD{SAUT}MORNING, EVERYONE.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh! Looks like you held up just fine,{SAUT}Ribbon! What a relief...",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hm, she should be able to use this{SAUT}feature whenever we need to return{SAUT}to the movie theater.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Yes. Ribbon-chan will be safe and{SAUT}we'll be able to prep for the next{SAUT}venture without any worry.{PAGE}Now that we've put that concern to rest,{SAUT}shall we proceed onward, Joker?",
     "fr": ""
   },
   {
     "id": "MSG_0000",
     "locuteur": "Robot with a ribbon",
+    "locuteur_fr": "",
     "en": "...INITIALIZATION COMPLETE. GOOD{SAUT}MORNING, EVERYONE.",
     "fr": ""
   },

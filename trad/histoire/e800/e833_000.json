@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "How long have we been going back{SAUT}and forth like this? I can't take it{SAUT}any more...{PAGE}C'mon, Joker, please! Can't we take{SAUT}a break!?",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Is that all you've got, Junpei? You{SAUT}might need to work on your stamina.{PAGE}Training when you're already tired{SAUT}can teach you about your limits.{SAUT}Stand up! I'll train with you!",
     "fr": ""
   },
@@ -38,6 +40,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hold on, Akihiko. Iori's fatigue is{SAUT}perfectly understandable.{PAGE}Not only is this a complicated maze,{SAUT}we're facing more and more vicious{SAUT}enemies. Anyone would get tired.",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I don't know about that...",
     "fr": ""
   },
@@ -62,24 +66,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "But it feels like we've been goin'{SAUT}nowhere this whole time! It's getting{SAUT}annoying.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Either way, if we stay calm and keep{SAUT}moving, I'm sure we'll get there.{PAGE}Even if it's a dead end, we can still{SAUT}enter that in the map. And that'll{SAUT}bring us one step closer anyway!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Hah... That's optimistic, at least.{SAUT}I suppose you have a point.{PAGE}Let's take a break.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hmm... Mitsuru and Noir are always{SAUT}so calm. And when they speak,{SAUT}everyone listens.{PAGE}They're both so regal, too. Is this{SAUT}what it means to be \"nobility\"?",
     "fr": ""
   },
@@ -92,12 +100,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Haha... I don't know if you can just{SAUT}pick it up. You've gotta be born with{SAUT}it, I think.{PAGE}But they're both so beautiful, too...{SAUT}I'd probably do anything they asked...",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "If all you wanted was a powerful girl{SAUT}to step on you, I could make that{SAUT}happen.",
     "fr": ""
   },
@@ -128,12 +138,14 @@
   {
     "id": "MSG_021",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Well, I guess it's true that people{SAUT}with authority tend to carry themselves{SAUT}a certain way.{PAGE}They're just used to controlling{SAUT}people. That's how Mitsuru is.",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm... Noir has a similar bearing.{SAUT}It's a bit more subtle than Kirijo-san's,{SAUT}though...",
     "fr": ""
   },

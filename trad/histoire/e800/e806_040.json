@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "This is the spot.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Good. Let the search begin.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "It doesn't look like there's anything{SAUT}here...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Man, let's take a break. My hip's{SAUT}startin' to hurt.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "You sound like an old man, Skull.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well, we can't just keep blindly poking{SAUT}around.{PAGE}My paws are getting cold.",
     "fr": ""
   },
@@ -56,30 +62,35 @@
   {
     "id": "MSG_009",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I don't believe trying harder is going to{SAUT}help...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Then let's all just take a break!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "That's your idea of relaxing!?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Calm down.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I think it'd be best if we just take a break.",
     "fr": ""
   },
@@ -110,12 +121,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Is it all right if I continue looking{SAUT}too?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Wh-Wha!? You really are excited about{SAUT}this, Yuki-chan!",
     "fr": ""
   },
@@ -218,6 +231,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I brought some cookies, so why don't{SAUT}you finally take a break? You too,{SAUT}Yukiko-chan.",
     "fr": ""
   },

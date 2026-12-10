@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "We made it! C'mon, let's go set the bait!",
     "fr": ""
   },
@@ -13,24 +14,28 @@
   {
     "id": "MSG_000_5",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I hope the dinosaur can smell it...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hraaaaah! Let the scent of meat reach{SAUT}your nostrils, mighty beast!{SAUT}*blow* *blow* *blow*",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Uh, just blowing on the bait with your{SAUT}mouth isn't gonna work from this far―",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Wha―The dinosaur's sniffing the air!",
     "fr": ""
   },
@@ -43,24 +48,28 @@
   {
     "id": "MSG_005",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Look! It's going for it!",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Yes! It's eating the bait! We did it!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Should we use this opportunity to slip{SAUT}past it?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hold up. It's about to finish off the bait.",
     "fr": ""
   },
@@ -79,24 +88,28 @@
   {
     "id": "MSG_011",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It may well have returned to its nest{SAUT}now that it's had a meal.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Well, it seems like it all worked out{SAUT}in the end, right?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You know it! That carnivore's long{SAUT}gone!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Geez, now it feels like it was a waste to{SAUT}let that dinosaur eat our meat.",
     "fr": ""
   },
@@ -115,6 +128,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yeah! It was really fun to gather{SAUT}ingredients and cook with everyone.",
     "fr": ""
   },
@@ -145,6 +159,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I wonder if we could serve this at our{SAUT}inn... I might be able to make something{SAUT}similar with conventional ingredients.",
     "fr": ""
   },
@@ -169,6 +184,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Sorry to interrupt the conversation, but{SAUT}we don't know when that carnivore{SAUT}might return.",
     "fr": ""
   },

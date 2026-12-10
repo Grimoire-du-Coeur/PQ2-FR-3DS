@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Looks like something's here.{SAUT}Want to take a closer look?",
     "fr": ""
   },

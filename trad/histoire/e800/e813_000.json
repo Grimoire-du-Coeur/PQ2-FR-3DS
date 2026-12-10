@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Oh! Welcome back!{PAGE}Listen up, everyone. Theodore's made a{SAUT}new kind of popcorn!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Popcorn... Just hearing the word is{SAUT}making my stomach rumble.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "I've been waiting, everyone.{PAGE}I believe I've outdone myself on this{SAUT}latest creation. By all means, please try{SAUT}some.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Wow, it's so colorful! You don't see{SAUT}food that looks like that everyday.{PAGE}Mmm, and it smells amazing too!",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Wha―What's wrong!? Why'd you freeze{SAUT}up all of a sudden!?",
     "fr": ""
   },
@@ -44,12 +49,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Could it be poisonous!? Spit it out,{SAUT}quickly!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Is it really that dangerous!?",
     "fr": ""
   },
@@ -68,18 +75,21 @@
   {
     "id": "MSG_011",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "...Seriously?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Hmm, this sounds interesting. Let me try{SAUT}some, Theodore!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, me too!",
     "fr": ""
   },
@@ -133,6 +143,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Difficulty?",
     "fr": ""
   },

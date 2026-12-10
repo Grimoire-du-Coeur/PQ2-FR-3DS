@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoa―the hell is that!? It's huge!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It seems to be a type of FOE, different{SAUT}from what we've previously seen...{PAGE}It doesn't seem to be on any sort of{SAUT}patrol, but that doesn't mean it's not{SAUT}dangerous.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It even has more searchlights around it...",
     "fr": ""
   },

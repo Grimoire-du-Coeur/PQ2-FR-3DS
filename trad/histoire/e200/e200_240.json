@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "*gasp* *pant* We got away... from the{SAUT}carnivore... right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ah, we finally caught up to you.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You really lost your composure back{SAUT}there, and at the drop of a hat, too...{SAUT}Wasn't that a little extreme?",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Still, isn't it bad for your health to{SAUT}just panic and flee like that all the{SAUT}time?{PAGE}Have you ever tried a different tactic?{SAUT}You know, like fighting back, or{SAUT}something.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hrgh... Now there's a grim thought...{PAGE}I wonder how strong these carnivores{SAUT}really are. Would it be impossible for us,{SAUT}even with our Personas?",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I suspect that would be too dangerous...{SAUT}As the saying goes, wounded bears are{SAUT}the most dangerous...",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "You seem quite confident. Should we{SAUT}go find one now?",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Then, does that mean I'd become{SAUT}invincible if I got into a pinch?{PAGE}Hraaaaaaaah! I'm pumped up now!{SAUT}Yosukeeeee! Just you wait for me!",
     "fr": ""
   },
@@ -110,6 +118,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Remaining here any longer is also too{SAUT}dangerous―we ought to pass through{SAUT}this area quickly. Let's go.",
     "fr": ""
   }

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Oh my, it seems this next special{SAUT}screening is a crime thriller...{PAGE}There has been a series of suspicious{SAUT}incidents in Kamo City... Your task is to{SAUT}get to the bottom of the mystery.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "It sounds like we should step in.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "What sort of incidents have occurred?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "You can't seriously be that clueless...",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Dude, if you don't even know what{SAUT}happened, then what the heck're we{SAUT}supposed to do...?",
     "fr": ""
   },
@@ -98,6 +103,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Just what I'd expect from the daughter{SAUT}of a cop. Glad we can count on you.",
     "fr": ""
   },
@@ -116,6 +122,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "That's strangely convenient...",
     "fr": ""
   },

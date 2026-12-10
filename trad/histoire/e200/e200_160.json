@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Whew... It seems there's still a ways for{SAUT}us to go. Is everyone's health okay?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mmhm, this is nothing so far.{PAGE}But wow―your clothes really do{SAUT}change! It's so amazing, is there{SAUT}some kind of trick behind it?",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I agree that your attire is intriguing,{SAUT}but your nicknames―Joker and the{SAUT}like...{PAGE}Could they be codenames?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "*chuckle* Has the detective found a{SAUT}working theory?",
     "fr": ""
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Considering how we rile up society{SAUT}to such a degree, we're all but required{SAUT}to perform our work incognito.{PAGE}That's the reason we decided to use{SAUT}codenames for each other during{SAUT}our missions.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oooooh! That sounds so cool!",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―Yukiko!?",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I guess there's no way around it then―{SAUT}leave it to us pros!{PAGE}Joker, come up with a cool phantom{SAUT}thief name for Yukiko.",
     "fr": ""
   },
@@ -104,12 +112,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Then, how about Princess Scarlet? Isn't{SAUT}that cuter?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All you did was flip the words! That's{SAUT}still way too much crammed into one{SAUT}codename.",
     "fr": ""
   },
@@ -212,6 +222,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Why not? Naoto-kun's a girl.",
     "fr": ""
   },
@@ -260,6 +271,7 @@
   {
     "id": "MSG_042",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Me? Ooh, what kind of name do you{SAUT}think would be good for me?",
     "fr": ""
   },
@@ -314,6 +326,7 @@
   {
     "id": "MSG_051",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Wha―!? Why're you treatin' me like{SAUT}some kinda sequel!?",
     "fr": ""
   },
@@ -380,6 +393,7 @@
   {
     "id": "MSG_062",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Kingpin...",
     "fr": ""
   },
@@ -482,6 +496,7 @@
   {
     "id": "MSG_079",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hey! I'm bigger than a schoolgirl,{SAUT}Skull!",
     "fr": ""
   },

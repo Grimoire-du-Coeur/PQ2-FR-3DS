@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Wait―Yosuke-senpai's reading isn't{SAUT}coming from that direction!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "So he's this way, then. Got it!",
     "fr": ""
   }

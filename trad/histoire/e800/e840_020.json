@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "It's a pretty big area, with two floors.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "A place with fruit... Sorry, I just can't{SAUT}think of where that could be.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Don't strain yourself. There's plenty to{SAUT}explore here.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, we can just walk around until{SAUT}we find what we're looking for.{PAGE}But since there are Shadows around,{SAUT}let's keep our guard up.",
     "fr": ""
   }

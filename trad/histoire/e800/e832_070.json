@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Things turned out rather differently than{SAUT}I had envisioned... Nonetheless, I see{SAUT}you've fulfilled your objective.{PAGE}I must say, though... I have a mild{SAUT}interest in this girl talk myself.{PAGE}Someday, I would like to host girl talk{SAUT}between the residents of the Velvet{SAUT}Room.{PAGE}When that time comes, Theo shall be{SAUT}included as Theoko... or perhaps{SAUT}Theobeth.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Ahaha... Will Theodore end up like{SAUT}Teddie, then?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Nuh-uh-uh. You can't mimic such{SAUT}prettiness so easily.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "So, why exactly do you wanna join in on{SAUT}the girl talk so much, Teddie?",
     "fr": ""
   },
@@ -32,12 +36,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Teddie...",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Aww, you should've just said so.",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "I shall follow your example and pierce{SAUT}everyone's hearts, Teddie!",
     "fr": ""
   }

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, here we are. I'm sure we'll find{SAUT}one this time!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Right! I'll find an ammonite no matter{SAUT}what it takes!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Dude, I can't find crap... I mean, what{SAUT}the hell even is an ammonite anyways?",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You mean you've been looking for it{SAUT}without actually knowing what it is!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "*sigh* An ammonite is a type of shelled{SAUT}sea creature.{PAGE}More specifically, it's like a squid or an{SAUT}octopus that lives inside a shell.",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "No foolin'!?",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "You know, Fox, your attachment to{SAUT}food is really amazing.",
     "fr": ""
   },
@@ -122,6 +129,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Heeey! You two find anything?",
     "fr": ""
   },
@@ -134,6 +142,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Then, perhaps we should change{SAUT}location.{PAGE}Rise-san said she sensed more{SAUT}water west of here.",
     "fr": ""
   },
@@ -158,6 +167,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I guess Fox's really made an impression{SAUT}on her...{PAGE}Either way, we've got more water to the{SAUT}west. Let's go check it out!",
     "fr": ""
   }

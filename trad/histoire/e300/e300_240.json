@@ -7,42 +7,49 @@
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "*groan* Oh, my back...{PAGE}Man... I could not be happier to be{SAUT}done with that. Like, seriously.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I never thought they'd make us do a test{SAUT}like that for adaptability... I thought{SAUT}I was gonna die back there.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "It seems that all three of the tests were{SAUT}merciless. We were on thin ice ourselves{SAUT}at times...{PAGE}But, I'm relieved that all of the teams{SAUT}managed to complete them safely.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Now that all three switches have been{SAUT}pressed, we can finally proceed past{SAUT}the security measures.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "What's the matter, Ribbon?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "EVERYONE HAS DIFFERENT ABILITIES,{SAUT}BUT IT SEEMED THAT YOU ALL{SAUT}COMPLEMENTED ONE ANOTHER.{PAGE}SOME WERE SKILLED, SOME LACKED{SAUT}SKILL... THIS IS NOT UNIFORMITY.{SAUT}DOES THAT NOT BOTHER YOU?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, it's just a part of our individuality.{SAUT}That Overseer seems to deny it, though.",
     "fr": ""
   },
@@ -55,24 +62,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Plus, we each had a leader who brought{SAUT}such a scattered bunch together into{SAUT}a working team.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Indeed. We must thank our three{SAUT}leaders for that mission.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Eheheh, it just makes me happy that{SAUT}I was able to be useful. Still, this was{SAUT}the result of everyone working together!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Right―it's thanks to our companions{SAUT}doing their best.",
     "fr": ""
   },
@@ -85,18 +96,21 @@
   {
     "id": "MSG_015",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I'm still curious, though―how did they{SAUT}create such elaborate facilities for{SAUT}these tests?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oh, about that. They seem to have been{SAUT}holographic simulations.{PAGE}Basically, it was like virtual reality.{SAUT}All the rooms were actually empty.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "So, that tester device thing didn't even{SAUT}exist?",
     "fr": ""
   },
@@ -115,6 +129,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "For real!? That's awesome... But kind of{SAUT}a bummer, too...",
     "fr": ""
   },
@@ -145,24 +160,28 @@
   {
     "id": "MSG_025",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Still, I'm never doin' one of those again{SAUT}if I can avoid it...",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Everyone, we've confirmed that the{SAUT}research facility's security has been{SAUT}lifted―the entrance is open!",
     "fr": ""
   },
   {
     "id": "MSG_027",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Not only that, it seems like you can{SAUT}come and go through that door{SAUT}freely now.{PAGE}Then again, it looks like you still have{SAUT}a long way to go, so be careful as you{SAUT}proceed!",
     "fr": ""
   },
   {
     "id": "MSG_028",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I see―roger that. Well everyone, let's go!",
     "fr": ""
   }

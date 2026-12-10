@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "This is it...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I don't really see anything here,{SAUT}though...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah. It doesn't help that we don't even{SAUT}know what the treasure looks like.{PAGE}Maybe take a look around over there.{SAUT}There should be something that fits the{SAUT}bill.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I don't think any of this fits any bill...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Word... It's just a buncha plants...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "WOOOAH! There it is! It's here! And I{SAUT}found it first!",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Put that back where you found it right{SAUT}now, Teddie.",
     "fr": ""
   },
@@ -80,12 +87,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Most people, men and women alike,{SAUT}hold a shared disdain for insects.{PAGE}Common sense dictates that they're not{SAUT}the most suitable gifts.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I agree. A creature of both size and color{SAUT}such as this is absolutely remarkable.",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "It's definitely not what we're looking{SAUT}for.",
     "fr": ""
   },
@@ -158,6 +168,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I saw a frog that looked like this in a{SAUT}book once. I believe it was extremely{SAUT}poisonous...",
     "fr": ""
   },
@@ -176,6 +187,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "This color... For some reason, it sends{SAUT}shivers up my spine...",
     "fr": ""
   },
@@ -194,6 +206,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Scan complete. I detect toxic{SAUT}compounds in a concentration far{SAUT}exceeding the lethal threshold.",
     "fr": ""
   },
@@ -212,12 +225,14 @@
   {
     "id": "MSG_036",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark, bark!",
     "fr": ""
   },
   {
     "id": "MSG_037",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hm? Is there something in the{SAUT}bushes?",
     "fr": ""
   },
@@ -236,6 +251,7 @@
   {
     "id": "MSG_040",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, and it smells wonderful...",
     "fr": ""
   },

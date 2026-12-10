@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "-san, may I speak{SAUT}with you for a moment?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "What is it, Aigis?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf arf!",
     "fr": ""
   },
@@ -92,6 +95,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Koromaru is really friendly, even to{SAUT}strangers. Still, this seems different...{PAGE}All I can say for sure is: Koromaru senses{SAUT}something special about you,{SAUT}{f 6 1 27 0 0 0}-san.",
     "fr": ""
   },

@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "So we just gotta go where the map says{SAUT}and beat the enemies there, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heh! Piece of cake! Let's go this way...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "All right! Then, let's go that way...",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Kanjiii, what's wrong? If you're good,{SAUT}I'll give you a bananaaa.",
     "fr": ""
   },
@@ -50,6 +54,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No, no. We're sorry too.{PAGE}Skull gets upset pretty easily. He's like{SAUT}a wild gorilla.",
     "fr": ""
   },
@@ -80,6 +85,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Heheh. It's hard being the boss when{SAUT}you've got two big kids to look after.{PAGE}It doesn't matter which enemy we start{SAUT}with! Take your pick and lead the way,{SAUT}Joker!",
     "fr": ""
   }

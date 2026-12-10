@@ -7,24 +7,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What a curiously blue room... It has a{SAUT}certain coziness to it.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Could this room's appearance also{SAUT}be attributed to the anomaly?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, {f 6 1 30 0 0 0}, introduce us to them.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Likewise―and tell us about this movie{SAUT}theater we're trapped in as well.",
     "fr": ""
   },
@@ -36,12 +40,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "I see... You're not lying to us, are you?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Either way, now we understand the{SAUT}whole Velvet Room thing, with the{SAUT}little warden twins...",
     "fr": ""
   },
@@ -143,6 +149,7 @@
   {
     "id": "MSG_025_5",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Everyone, are you all safe―",
     "fr": ""
   },
@@ -167,6 +174,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...Twins?",
     "fr": ""
   },
@@ -233,6 +241,7 @@
   {
     "id": "MSG_041",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "That's right, there's no need to worry―{SAUT}you can count on all of us, too!",
     "fr": ""
   },
@@ -298,6 +307,7 @@
   {
     "id": "MSG_052",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Really, a second Persona? Does that{SAUT}mean double the firepower!? That's{SAUT}so OP!",
     "fr": ""
   },

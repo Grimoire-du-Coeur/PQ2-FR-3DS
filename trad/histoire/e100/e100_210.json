@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whew... Looks like we're managing{SAUT}to make some progress.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Don't go lookin' down on the Phantom{SAUT}Thieves! I don't wear out THAT easily!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Please, dial back the testosterone...",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Are you all right, Panther? Sheesh, why'd{SAUT}you have to go and upset her like that!?",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Shh! Someone's coming.{PAGE}Let's hide until they pass by.",
     "fr": ""
   },
@@ -49,12 +54,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Brazen man's voice",
+    "locuteur_fr": "",
     "en": "Did you hear? Seems like yet another{SAUT}criminal's slipped into the city, besides{SAUT}those thieves.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Weary woman's voice",
+    "locuteur_fr": "",
     "en": "That's so scary... What kind of criminal?",
     "fr": ""
   },

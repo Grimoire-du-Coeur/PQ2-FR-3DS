@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The time has come!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Uh... for what?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You mean that big creep holding the{SAUT}chicken leg?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hah. This should be easy. We've already{SAUT}beat his kind before!{PAGE}It'll be business as usual, but with a{SAUT}greater reward. That sounds pretty{SAUT}good to me.",
     "fr": ""
   },
@@ -44,18 +48,21 @@
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I would also like to take part in this{SAUT}special screening.{PAGE}I've been interested in that weapon of{SAUT}his for awhile now. Such an intriguing{SAUT}shape... It's almost like a slab of meat.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ohh, I just remembered!{PAGE}I knew I'd seen a huge hunk of meat{SAUT}somewhere! So that's where it was...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huge hunk of meat!?{PAGE}All right, let's take 'im out! That chicken{SAUT}is mine!",
     "fr": ""
   },
@@ -68,18 +75,21 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "...Sounds like he and Chie plan on{SAUT}eating it.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes... It would certainly seem{SAUT}that way.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Wait a minute. It may look like meat at{SAUT}first glance, but there's no guarantee it's{SAUT}edible...",
     "fr": ""
   },
@@ -140,6 +150,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Man, you guys really are set on doing{SAUT}this.{PAGE}Well, if it's FOE meat you want, I guess{SAUT}I oughta lend a hand.",
     "fr": ""
   },

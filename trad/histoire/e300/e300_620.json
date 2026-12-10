@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "The credits? Does that mean...{SAUT}the movie's over?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Well, that was the case with the others...{SAUT}but... this ending was...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Hikari-san... What did you think{SAUT}of the movie?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I... figured out that I'm just like{SAUT}Ribbon-chan.{PAGE}I've had to blend in with everyone{SAUT}around me... I believed it was bad{SAUT}to be different.{PAGE}That's why I thought I had to deny{SAUT}who I really am...",
     "fr": ""
   },

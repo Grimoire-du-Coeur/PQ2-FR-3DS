@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Welcome back, everyone.{PAGE}It was quite a spectacle to watch you{SAUT}overcome that new security system.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I don't think the security was the hard{SAUT}part; it was sitting through those{SAUT}stories...",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Oh? If you're that interested, I'd be{SAUT}happy to show you the ropes.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Me too. I'd like to become a better host{SAUT}for \"Yukiko's Believe It, or Don't.\"{PAGE}My next story will be titled: \"The Giant{SAUT}Sea Cucumber in the Cursed Theater\"...{SAUT}How does that sound?",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Honestly... Don't you think that's{SAUT}enough ghost stories?",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Well! It feels as though we're finally{SAUT}approaching the grand finale to{SAUT}all these special screenings.{PAGE}Thinking back, the countless shows{SAUT}you've been a part of were all truly{SAUT}spectacular in their own ways.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Yeah... I always look forward to them{SAUT}now, since I get to see different{SAUT}sides to everyone.{PAGE}They're all so memorable... like{SAUT}great movies should be.",
     "fr": ""
   },
@@ -32,24 +34,28 @@
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Yeah, we'll take them on. It's a{SAUT}perfect opportunity to train ourselves{SAUT}even harder.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Come now, there's no sense refusing.{SAUT}Serious battles like these are{SAUT}valuable opportunities for us.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah, Senpai's right! We've got a lot{SAUT}more fighting ahead of us, after all.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "So, what's the deets? If this is just{SAUT}like usual, it's gonna have a specific{SAUT}cast, right?",
     "fr": ""
   },
@@ -98,6 +104,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "When you say it like that, you{SAUT}sound like even more of a loser.",
     "fr": ""
   },

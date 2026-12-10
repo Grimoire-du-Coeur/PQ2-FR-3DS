@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That reminds me, Joker. Is the map{SAUT}coming along nicely?",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Really? Can I see?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hikari was kind enough to give us this{SAUT}notebook. Let's make good use of it!",
     "fr": ""
   },
@@ -44,6 +47,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed. I imagine that will help us see{SAUT}both dead ends and paths we haven't{SAUT}yet traveled.",
     "fr": ""
   },

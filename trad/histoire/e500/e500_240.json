@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Hey, what's HE doing here!?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Yes, that must be the case. This one{SAUT}isn't the same as the one in the film{SAUT}we corrected.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh? Why!? I thought we fixed that{SAUT}thing!",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh, right... Dinosaurs lay tons of eggs,{SAUT}so it's only natural that there are tons{SAUT}of them with the same face.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Why are you going on about eggs!?{SAUT}Let's just move past this!",
     "fr": ""
   },
@@ -56,18 +61,21 @@
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Then, does that mean the film in the{SAUT}projector is still the unbearable{SAUT}version?{PAGE}If we don't swap this film out, everyone's{SAUT}gonna keep watching that awful movie...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "If that's the case, then we'll change it{SAUT}as many times as necessary.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "Why do you have to keep disturbing{SAUT}the group? Everyone's saying it's going{SAUT}fine the way it is.",
     "fr": ""
   },
@@ -122,6 +130,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Incoming, Senpai!",
     "fr": ""
   }

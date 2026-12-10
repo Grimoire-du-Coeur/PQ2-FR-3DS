@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh? There's somethin' here on{SAUT}the ground.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Is that... a gun?",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Even if it weren't, why is it in this movie,{SAUT}of all places?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes, I feel as if I've seen something{SAUT}exactly like it as well...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hang on! That's an Evoker!",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait, does that mean your friends really{SAUT}are in this movie!?",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, if this is used for summoning{SAUT}Personas, isn't it bad that they don't{SAUT}have this?",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Don't look so down! Remember how{SAUT}our Yosuke turned out to be okay?{PAGE}We'll definitely find your companions{SAUT}too, {f 6 1 27 0 0 0}-chan!",
     "fr": ""
   },
@@ -86,6 +94,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We're all on your side here, so feel free{SAUT}to rely on us.",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_017",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I'm sure your companions are looking{SAUT}for you as well. Let's get you reunited{SAUT}with them.",
     "fr": ""
   }

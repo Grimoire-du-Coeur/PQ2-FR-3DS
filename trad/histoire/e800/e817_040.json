@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "This is it.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "It's really crowded here.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Now then, let's split up and ask around.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "How'd it go?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "It's the same as last time.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Apparently, it happened so fast, no one{SAUT}knows where they came from nor where{SAUT}they disappeared to.",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It's too bad we can't pick up their trail...",
     "fr": ""
   },
@@ -74,12 +81,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "But I gotta say, the people are behaving{SAUT}a lot differently now.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Seriously. I kinda thought they'd be{SAUT}more \"whatever\" about all this.",
     "fr": ""
   },
@@ -134,6 +143,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "What's wrong?",
     "fr": ""
   },

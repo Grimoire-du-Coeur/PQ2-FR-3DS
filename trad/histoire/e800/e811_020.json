@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right, guys. First, we'll need to come{SAUT}up with a plan!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Ooh, that sounds like something a{SAUT}phantom thief would say. He looks so{SAUT}into it too...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Is this where he really shines?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, Mona usually plans things out,{SAUT}then the team follows his lead.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Didn't you just recently get into a huge{SAUT}fight with him?",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "...Somethin' happen between 'em?",
     "fr": ""
   },
@@ -80,18 +86,21 @@
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "...Well, it turned out all right, yes?{SAUT}There will always be times when{SAUT}you disagree.{PAGE}However, it's through overcoming{SAUT}those conflicts that you learn to truly{SAUT}trust one another.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Yeah, slowly but surely you'll come to{SAUT}understand each other.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "*chuckle* This became a rather serious{SAUT}discussion, didn't it?{PAGE}We'll keep working together as a team,{SAUT}but we have to find our target first...",
     "fr": ""
   },
@@ -128,12 +137,14 @@
   {
     "id": "MSG_021",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "All right, sounds like finding a{SAUT}Seidoptera first is our best bet.{PAGE}Seidopteras are FOEs, so you should be{SAUT}able to see them on your map.",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "There's two of them. So I'm guessing{SAUT}each one has a treasure?",
     "fr": ""
   },
@@ -146,6 +157,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yeah! Let's get a move on!",
     "fr": ""
   }

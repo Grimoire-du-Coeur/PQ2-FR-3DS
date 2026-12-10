@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Dinosaur with headphones",
+    "locuteur_fr": "",
     "en": "I-I've been saved... Thank you so much!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That was a close one. Are you hurt?",
     "fr": ""
   },
@@ -20,12 +22,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "He... He just called {f 6 1 13 0 0 0}-kun{SAUT}partner? Could this guy really be{SAUT}Yosuke?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Well, his silly face and vibe definitely{SAUT}scream \"Yosuke\"...{PAGE}But, on the other paw, something about{SAUT}him just seems off...",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Um... We're human.",
     "fr": ""
   },
@@ -50,12 +55,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That's most likely the scenario within{SAUT}this movie... but I suppose you wouldn't{SAUT}understand that.{PAGE}In any case, we're different from your{SAUT}human creators.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "We're here looking for our friend...{PAGE}Have you seen him anywhere? His face,{SAUT}uh, looks exactly like yours.",
     "fr": ""
   },
@@ -68,6 +75,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Look, we don't really get it either, but{SAUT}you two have the same face. So, have{SAUT}you seen him?",
     "fr": ""
   },
@@ -80,18 +88,21 @@
   {
     "id": "MSG_013",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "Hey, everyone―it's okay to come out{SAUT}now.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Loud herbivore",
+    "locuteur_fr": "",
     "en": "Really? Are they gone?",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "I think so... At least, it seems safe...",
     "fr": ""
   },
@@ -104,6 +115,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "...Hey, aren't you at all upset with{SAUT}them? They ditched you here without{SAUT}a second thought!",
     "fr": ""
   },
@@ -116,6 +128,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh, I see...",
     "fr": ""
   },
@@ -212,6 +225,7 @@
   {
     "id": "MSG_035",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "So, the dinosaur with Yosuke-senpai's{SAUT}face didn't originally look like that...",
     "fr": ""
   },
@@ -224,6 +238,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "Heeeey! I asked everyone else and I got{SAUT}a firsthand account of someone who fit{SAUT}your description!",
     "fr": ""
   },
@@ -290,6 +305,7 @@
   {
     "id": "MSG_048",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "What do you mean by that?",
     "fr": ""
   },

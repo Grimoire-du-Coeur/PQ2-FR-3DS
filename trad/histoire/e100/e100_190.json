@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Be careful in there, guys. I'll start{SAUT}navigating as hard as I can!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "*sigh* This movie though―it's{SAUT}seriously depressing, no matter where{SAUT}I look...{PAGE}Who would even make something like{SAUT}this?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "The plot's all effed up too. That{SAUT}Kamoshida-wannabe gets{SAUT}treated like a hero...  {PAGE}Plus, the enemies here ain’t the Shadows{SAUT}we've seen before... Seriously, the effin’{SAUT}hell is goin’ on here?",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Yes, this is not an occasion for panic.{SAUT}Let's all attempt to remain calm.{PAGE}It’s true that there’s a lot we don’t know{SAUT}about this world. However, what we{SAUT}must do now is quite clear.",
     "fr": ""
   },
@@ -62,6 +66,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Right. First we need to explore this{SAUT}movie and find Kamoshidaman.{PAGE}After all, we don't know if he’s gonna{SAUT}harm Queen or Noir.",
     "fr": ""
   },
@@ -74,6 +79,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Let's go―we need to rescue them{SAUT}as soon as possible.",
     "fr": ""
   }

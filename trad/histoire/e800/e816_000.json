@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Oh, hello, everyone. How are you doing?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "...Villain!{PAGE}That suspicious attire... Hold it right{SAUT}there! I'll cut you down where you{SAUT}stand!",
     "fr": ""
   },
@@ -26,6 +28,7 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Theo? What are you doing here?",
     "fr": ""
   },
@@ -50,6 +53,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Futuristic Gizmo...?",
     "fr": ""
   },
@@ -62,12 +66,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Now that you mention it, that film does{SAUT}take place in the future.{PAGE}The people there were able to revive{SAUT}dinosaurs with their technology.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "But if we're talking about the future,{SAUT}wouldn't \"A.I.G.I.S.\" be better?{PAGE}There's way more tech there, y'know?",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "The technology used in \"Junessic Land\"{SAUT}is a little different from the technology{SAUT}we saw in \"A.I.G.I.S.\"{PAGE}That which is found in \"A.I.G.I.S.\" was{SAUT}derived from fictional physics...",
     "fr": ""
   },
@@ -92,12 +99,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "R-Right... So, uh... physics?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hmm... They're tuning out the normies{SAUT}so they can speak geek with each other.",
     "fr": ""
   },

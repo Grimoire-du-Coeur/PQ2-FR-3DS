@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It's finally time, you guys!{PAGE}If that statue is Kamoshidaman's{SAUT}weakness, this should interfere{SAUT}with his powers!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Well then, let's get into our positions.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hell yeah! C'mon, Panther!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You got it! Just like we planned it,{SAUT}Skull!",
     "fr": ""
   },
@@ -32,12 +36,14 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Leave the switchboard to me. I'll do{SAUT}my part when the time's right!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I can prepare my prop immediately.{SAUT}I'll send word when it's ready to go.",
     "fr": ""
   },
@@ -50,36 +56,42 @@
   {
     "id": "MSG_007",
     "locuteur": "Loudspeaker",
+    "locuteur_fr": "",
     "en": "Citizens of Kamo City, this is a public{SAUT}announcement...{PAGE}The exhibition at Kamoshida Square for{SAUT}punishing the evildoers will finally{SAUT}begin.{PAGE}I repeat...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Excited man",
+    "locuteur_fr": "",
     "en": "Looks like those folks who defied{SAUT}Kamoshidaman are finally getting{SAUT}punished!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Young woman",
+    "locuteur_fr": "",
     "en": "If Kamoshidaman says they're evil,{SAUT}then it was bound to happen!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "HAHAHA! As you all know, I am{SAUT}the absolute justice of this city!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Fanatic man",
+    "locuteur_fr": "",
     "en": "Yeah!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Middle-aged man",
+    "locuteur_fr": "",
     "en": "If we just follow Kamoshidaman,{SAUT}our city will be peaceful, right!?",
     "fr": ""
   },
@@ -92,18 +104,21 @@
   {
     "id": "MSG_014",
     "locuteur": "Pleading woman",
+    "locuteur_fr": "",
     "en": "We're begging you, take care of{SAUT}the criminals―for our sake!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Young boy",
+    "locuteur_fr": "",
     "en": "Kamoshidaman is justice, right?{SAUT}That's what everyone's saying...",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Old man",
+    "locuteur_fr": "",
     "en": "We believe in you, Kamoshidaman!",
     "fr": ""
   },
@@ -140,6 +155,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Looks like everyone's in position...{PAGE}So, let's kick this heist off! Joker, you do{SAUT}the honors!",
     "fr": ""
   },

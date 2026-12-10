@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hell yeah! That dumbass dino followed{SAUT}us here!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "The activation switch should be nearby―{SAUT}Electrify the gate!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Alright, let's do this!",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Let me try!",
     "fr": ""
   },
@@ -38,18 +42,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It's not lit up... The power seems to{SAUT}be off.{PAGE}That explains why the gate was left{SAUT}wide open.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, no! How do we turn it on!?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Perhaps there's a backup power supply{SAUT}somewhere?",
     "fr": ""
   },
@@ -62,24 +69,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Gaudy carnivore",
+    "locuteur_fr": "",
     "en": "GRRRROOOOOOOAR!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This is bad! It's about to get past{SAUT}the gate!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Then... I'll stall it.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Sensei!? Y-You can't...!",
     "fr": ""
   },
@@ -103,6 +114,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―You too, Joker!?",
     "fr": ""
   }

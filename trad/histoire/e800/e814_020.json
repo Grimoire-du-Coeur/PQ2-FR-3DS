@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "First, let's locate the dinosaur. Who{SAUT}knows what'll happen to it if we don't.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Rise, do you sense it nearby?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hmm... One sec.{PAGE}Oh! I'm getting something small near{SAUT}here!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I just hope we don't run into some kinda{SAUT}carnivore...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "If that happens, you're the decoy.{SAUT}We'll help the dino.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Good point. A dish does need a little{SAUT}something to add color―like parsley.",
     "fr": ""
   },
@@ -50,6 +56,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "That's a good idea. Not everyone likes{SAUT}the way animals smell either.",
     "fr": ""
   },

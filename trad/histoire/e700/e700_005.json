@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wait, where are we running!?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Just a sec! Let's see, escape route,{SAUT}escape route...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "We don't have time for that! We have{SAUT}to get away from here before{SAUT}reinforcements arrive...{PAGE}Oracle! Is there anywhere safe for us{SAUT}to go!?",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "All right! Let's go, guys!",
     "fr": ""
   }

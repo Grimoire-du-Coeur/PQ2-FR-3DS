@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Now then, the goal of this special{SAUT}screening...{PAGE}You must reach the designated area{SAUT}in Hikari's movie. Quite a simple{SAUT}objective.{PAGE}...Oh?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "What?",
     "fr": ""
   },
@@ -32,30 +34,35 @@
   {
     "id": "MSG_005",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Does that mean that there are{SAUT}multiple paths to this goal...?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Maybe they're sending us to either{SAUT}hell or purgatory, and it's up to us{SAUT}to pick.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Dude, this is weird enough without{SAUT}these crazy ideas...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Well, can't just stand here thinkin'{SAUT}about it. We'd better go take a look.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   }

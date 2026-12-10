@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "...Just as I expected, this floor has{SAUT}a musical atmosphere too.{PAGE}Swaying flowers and musical notes...{SAUT}This place has the same sing-songy feel{SAUT}about it.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Y'know, I've never actually watched{SAUT}a musical.{PAGE}The people in 'em just start singin'{SAUT}at the drop of a hat, yeah? That's{SAUT}too unrealistic for me...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "That's not true, though!{PAGE}Sound films have existed since the 1920s{SAUT}when talking pictures overlaid with{SAUT}music were―",
     "fr": ""
   },
@@ -44,24 +47,28 @@
   {
     "id": "MSG_007",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "\"Put off\"!? But, the passion that people{SAUT}display when speaking of what they love{SAUT}is so heartening!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Plus, sometimes hearing about others'{SAUT}interests can get you into them too.",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "I love musicals!{PAGE}It may not have been a movie, but when{SAUT}I saw one live on Broadway, I got{SAUT}goosebumps!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I agree. When you hear a large group of{SAUT}people's voices and see their movement{SAUT}come together, it's so moving.{PAGE}It's true that people don't burst into song{SAUT}in real life... but I feel like there are some{SAUT}moments when your heart turns to song.",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "*giggle* You must really love musicals,{SAUT}Hikari-chan.",
     "fr": ""
   },
@@ -110,12 +118,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "She must love musicals because she's{SAUT}that way deep down, and musicals{SAUT}often directly express such emotion.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Mweheheh... An enthusiast won't stop{SAUT}once they get going on their topic. I'm{SAUT}so happy to see Hikari this fired up!",
     "fr": ""
   },
@@ -128,6 +138,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "C'mon, I don't think meat counts!{SAUT}I mean, I do love it and all, but, still...{PAGE}Ooh, but I AM fascinated with kung fu.{SAUT}Do you wanna watch \"Trial of the{SAUT}Dragon\" with me sometime, Yukiko?",
     "fr": ""
   },
@@ -158,6 +169,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Ah, yes. I thought it'd be a standard hero{SAUT}flick, but it was surprisingly thought-{SAUT}provoking about social awareness.",
     "fr": ""
   },
@@ -200,6 +212,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Is there a reason you fell in love with{SAUT}movies, Hikarin?",
     "fr": ""
   },
@@ -212,6 +225,7 @@
   {
     "id": "MSG_035",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hikari-chan?",
     "fr": ""
   },

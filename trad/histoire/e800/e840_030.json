@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Whew... We've walked quite a ways.{SAUT}Should we take a break?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yes! Let's all lie down! I get the spot{SAUT}next to Yuka-chan!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well then I get the one next to Lady{SAUT}Ann!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Then I'll take Mona...!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "You're all hoping to get some pets,{SAUT}huh? Kanji, at least the animals have an{SAUT}excuse, for crying out loud.",
     "fr": ""
   },
@@ -38,6 +43,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Oh, I'm fine.{PAGE}I just get a strange feeling here.{PAGE}It's oddly bright, strange... And scary.{PAGE}But for some reason, I'm kind of{SAUT}comfortable here.",
     "fr": ""
   },

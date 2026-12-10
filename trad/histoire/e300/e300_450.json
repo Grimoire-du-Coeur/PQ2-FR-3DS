@@ -2,54 +2,63 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "...Huh? Is this is a dead end?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "You’re right. Should we head back?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Bark! Bark bark!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "What’s wrong, Koromaru?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Oh, an air duct...{PAGE}Yeah, this connects to the other side.{SAUT}I’m impressed you spotted this.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Koromaru-san says, “We can go through{SAUT}here.\"",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I see. There’s no other option, either.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "What!? You don’t mean...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Welp, time to pop into that air duct―{SAUT}right, Joker?",
     "fr": ""
   },
@@ -68,24 +77,28 @@
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "We’ve followed the Phantom Thieves{SAUT}without hesitation―until now...{PAGE}Although, on second thought, crawling{SAUT}through an air duct is something you{SAUT}normally wouldn’t get to experience.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha, sorry... I guess that'll happen{SAUT}when you spend enough time with us.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Aw, it doesn’t bother me one bit. This is{SAUT}an invaluable experience for us!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Well, you’re awfully keen on doing this.{SAUT}What’s with the enthusiasm?",
     "fr": ""
   },
@@ -110,6 +123,7 @@
   {
     "id": "MSG_018",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Um, it seems like he doesn’t see you{SAUT}that way at all...",
     "fr": ""
   },
@@ -122,6 +136,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Tsk tsk. If you want to call yourself{SAUT}cool and debonair, you have to be{SAUT}more like me!",
     "fr": ""
   },
@@ -134,6 +149,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "At any rate―if there's no other route{SAUT}besides this duct, we’ll just have to{SAUT}use it.",
     "fr": ""
   },
@@ -194,6 +210,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That's true. Fear is your enemy.",
     "fr": ""
   },
@@ -230,6 +247,7 @@
   {
     "id": "MSG_038",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "No, Amada-kun... You should definitely{SAUT}keep your eyes open.",
     "fr": ""
   },
@@ -254,6 +272,7 @@
   {
     "id": "MSG_042",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Heheheh... Don’t sell my acrobatic skills{SAUT}so short!",
     "fr": ""
   },

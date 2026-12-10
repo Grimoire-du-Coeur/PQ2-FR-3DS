@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Good work, everyone. I'd say that just{SAUT}about does it for our investigation.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Does that mean... we're done?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "*sigh* Thank goodness... I thought{SAUT}something was gonna jump out at us...",
     "fr": ""
   }

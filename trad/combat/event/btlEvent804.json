@@ -2,24 +2,28 @@
   {
     "id": "MSG_000_3",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "GRUUUUUAAAAH...",
     "fr": ""
   },
   {
     "id": "MSG_000_5",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "He transformed!? Can he really do that?",
     "fr": ""
   },
   {
     "id": "MSG_000_7",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Ngh... Looks like we're done talking{SAUT}this over.",
     "fr": ""
   },
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "You've given up all your own thoughts...{SAUT}Is that really how you want to live?",
     "fr": ""
   },
@@ -56,12 +60,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "What? You can't back out of this now...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Loud herbivore",
+    "locuteur_fr": "",
     "en": "The majority has spoken―or, would you{SAUT}rather get kicked out of the herd?",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "You can't stop now. This is what we all{SAUT}voted for...",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Timid herbivore",
+    "locuteur_fr": "",
     "en": "Uh, hey... If he keeps this up...",
     "fr": ""
   },
@@ -122,6 +130,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What the―Something's not right here!",
     "fr": ""
   },

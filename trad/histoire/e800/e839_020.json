@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "All right then... Where should we start{SAUT}looking?{PAGE}I mean this place is huge, so we don't{SAUT}want to just wander around aimlessly.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Agreed. We were told that the \"flowers\"{SAUT}would be a clue. So let's start with them.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Well, except there are \"flowers\"{SAUT}everywhere you look.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Can you sense anything, Hikari? Even{SAUT}just a vague direction?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Um... Sorry, I don't feel anything...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "???",
+    "locuteur_fr": "",
     "en": "Hey hey. Have you heard the news?",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Those voices! Where are they{SAUT}coming from?",
     "fr": ""
   },

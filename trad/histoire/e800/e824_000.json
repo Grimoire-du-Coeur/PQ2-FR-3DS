@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Oh, it looks like a dead end. All I see{SAUT}here are those cheery flowers.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Cheery? More like creepy... It's definitely{SAUT}animated, though.{PAGE}It evokes a different kind of disgust{SAUT}than the other movie...",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "I think she means A.I.G.I.S.",
     "fr": ""
   },
@@ -56,6 +59,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Huh? Not a fan of scary stories,{SAUT}Queen?{PAGE}Well, then, Junpei Iori's got just the{SAUT}story for you...",
     "fr": ""
   },

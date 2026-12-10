@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Are you okay, Noir?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Mmhm... And you, Queen?",
     "fr": ""
   },
@@ -32,6 +34,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "HAHAHA!{PAGE}What are you gossiping about? Have{SAUT}you finally decided to confess your{SAUT}misdeeds?",
     "fr": ""
   },
@@ -110,24 +113,28 @@
   {
     "id": "MSG_018",
     "locuteur": "Curious woman",
+    "locuteur_fr": "",
     "en": "Those two... are the evil threatening{SAUT}Kamo City?",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Brazen man",
+    "locuteur_fr": "",
     "en": "That's what Kamoshidaman said,{SAUT}so it's gotta be true!",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Weary woman",
+    "locuteur_fr": "",
     "en": "Yeah... All we have to do is listen to{SAUT}whatever Kamoshidaman says.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Agitated man",
+    "locuteur_fr": "",
     "en": "Anyone defying Kamoshidaman is evil!{SAUT}That's what everybody says!",
     "fr": ""
   },
@@ -200,6 +207,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Fat policeman",
+    "locuteur_fr": "",
     "en": "Sir!",
     "fr": ""
   },

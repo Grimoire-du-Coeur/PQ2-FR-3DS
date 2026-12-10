@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I see―you guys got here through{SAUT}Tartarus...{PAGE}I ended up here without even noticing{SAUT}I'd been relocated when I exited{SAUT}the Velvet Room...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Aaaahem, if I may be so bold to present{SAUT}my thoughts on that matter...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Ahh! You startled me...",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "She's just as weird and hyper as always...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Boy with baseball cap",
+    "locuteur_fr": "",
     "en": "Hold the phone! Who's this lovely{SAUT}lady!?",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "I am Theodore, her younger brother.{SAUT}Since it seems that everyone is quite{SAUT}confused...",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Spirited girl",
+    "locuteur_fr": "",
     "en": "Oh, could these people be residents{SAUT}of the Velvet Room?{PAGE}You know, the place where our leader{SAUT}summons his Personas?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Well-dressed girl",
+    "locuteur_fr": "",
     "en": "We had been informed about you, but...{SAUT}To think we'd meet like this.{PAGE}Also, what do you intend to explain,{SAUT}exactly?",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Yes, it must be inevitable.",
     "fr": ""
   },
@@ -116,6 +125,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "When did you get here!?",
     "fr": ""
   },
@@ -152,6 +162,7 @@
   {
     "id": "MSG_025",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah... Trying to come up with one{SAUT}for popcorn isn't easy.",
     "fr": ""
   },
@@ -164,6 +175,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Quiet girl",
+    "locuteur_fr": "",
     "en": "Um, excuse me... Would it be all right{SAUT}if we got back to the matter at hand?{PAGE}If we really do come from different{SAUT}worlds... are there any problems with{SAUT}us meeting like this?",
     "fr": ""
   },
@@ -206,12 +218,14 @@
   {
     "id": "MSG_034",
     "locuteur": "Aggressive boy",
+    "locuteur_fr": "",
     "en": "I'm starting to get excited just thinking{SAUT}about how strong the enemies in this{SAUT}world might be.",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Boy with beanie",
+    "locuteur_fr": "",
     "en": "Classic input from our resident fight-{SAUT}obsessed, meatheaded idiot...",
     "fr": ""
   },
@@ -242,6 +256,7 @@
   {
     "id": "MSG_040",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Even still...",
     "fr": ""
   },
@@ -254,12 +269,14 @@
   {
     "id": "MSG_042",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Come on, Chie, you already said that―{SAUT}Snrk... Are you even paying attention?{SAUT}Heeheehee...",
     "fr": ""
   },
   {
     "id": "MSG_043",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Having so many Persona-users here is{SAUT}quite the sight! Don't you agree, Inmate?",
     "fr": ""
   },
@@ -278,6 +295,7 @@
   {
     "id": "MSG_046",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I wholeheartedly agree... I'm barely able{SAUT}to memorize all the ladies' names...",
     "fr": ""
   },
@@ -296,6 +314,7 @@
   {
     "id": "MSG_049",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Mm, I agree. The more firepower we've{SAUT}got, the better.",
     "fr": ""
   },
@@ -308,18 +327,21 @@
   {
     "id": "MSG_051",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Awww, again? Is this some kind of{SAUT}punishment?",
     "fr": ""
   },
   {
     "id": "MSG_052",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "I apologize for not introducing ourselves{SAUT}sooner―my name is Mitsuru Kirijo.{PAGE}I am the president of the student council{SAUT}at Gekkoukan High and this Specialized{SAUT}Extracurricular Execution Squad.",
     "fr": ""
   },
   {
     "id": "MSG_053",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Kirijo? Could you be affiliated with{SAUT}the Kirijo Group in some way?",
     "fr": ""
   },
@@ -332,6 +354,7 @@
   {
     "id": "MSG_055",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "I'm Akihiko Sanada. I'm the captain{SAUT}of the school boxing club.",
     "fr": ""
   },
@@ -368,12 +391,14 @@
   {
     "id": "MSG_061",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "I'm Shinjiro Aragaki. I guess I'm{SAUT}a third-year... if you wanna get{SAUT}technical about it.{PAGE}Nice to meet you. Uhh... That's all.",
     "fr": ""
   },
   {
     "id": "MSG_062",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Um... That's it?",
     "fr": ""
   },
@@ -422,18 +447,21 @@
   {
     "id": "MSG_070",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "My name is Ken Amada.{PAGE}This here is Koroumaru, spelled with the{SAUT}characters for tiger and wolf. We just call{SAUT}him Koromaru, though.{PAGE}He's an albino Shiba Inu. He may be{SAUT}a dog, but he's still an amazing{SAUT}Persona-user!",
     "fr": ""
   },
   {
     "id": "MSG_071",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_072",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Awww, how cute! He looks so soft and{SAUT}fluffy!{PAGE}A doggie with a Persona? Such a good{SAUT}boy!",
     "fr": ""
   },
@@ -476,6 +504,7 @@
   {
     "id": "MSG_079",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "I'm the second-year superstar of the{SAUT}Specialized Extracurricular Execution{SAUT}Squad! The name: Junpei Iori!{PAGE}Oh, by the way―my heart is reserved for{SAUT}my love, Chidorita, so keep that in mind,{SAUT}alright, ladies?",
     "fr": ""
   },
@@ -500,6 +529,7 @@
   {
     "id": "MSG_083",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "So, I'm Yukari Takeba. I'm also a second-{SAUT}year, and I'm in the archery club.",
     "fr": ""
   },
@@ -536,6 +566,7 @@
   {
     "id": "MSG_089",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "...Oh, right! It's nice to meet you all.{SAUT}I'm Fuuka Yamagishi.{PAGE}I still have a lot to learn, but I serve as{SAUT}navigator for everyone. It's reassuring to{SAUT}learn that there are others like myself.",
     "fr": ""
   },
@@ -548,6 +579,7 @@
   {
     "id": "MSG_091",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "That's so amazing how we've got three{SAUT}navigators now! I bet we're totally good{SAUT}to go with the backup.",
     "fr": ""
   },
@@ -607,12 +639,14 @@
   {
     "id": "MSG_101",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Um, I can't remember anything clearly...{PAGE}When I came to, I was already here...{SAUT}My memory's been hazy since then.",
     "fr": ""
   },
   {
     "id": "MSG_102",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "And that mysterious being, Doe...{SAUT}He was already here too, no?",
     "fr": ""
   },
@@ -649,6 +683,7 @@
   {
     "id": "MSG_108",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I'm glad to hear that. Your expression{SAUT}is much more relaxed compared to{SAUT}when we first met, too.",
     "fr": ""
   },
@@ -685,6 +720,7 @@
   {
     "id": "MSG_114",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "Yes, I must say I agree. Disregarding{SAUT}the situation we're currently in,{SAUT}I'm glad for you.",
     "fr": ""
   },

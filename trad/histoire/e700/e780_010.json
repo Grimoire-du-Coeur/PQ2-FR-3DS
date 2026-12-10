@@ -2,12 +2,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "You here again, Inmate!? I told you{SAUT}we're not ready yet!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Is there something else?",
     "fr": ""
   },

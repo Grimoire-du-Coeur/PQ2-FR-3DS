@@ -26,6 +26,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Say, this is a place where we can gather{SAUT}items! Want to take a look?",
     "fr": ""
   },

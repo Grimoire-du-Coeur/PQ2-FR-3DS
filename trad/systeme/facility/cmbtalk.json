@@ -2,6 +2,7 @@
   {
     "id": "VELVET_TALK_GREET_TWINS_",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "So here you are, Inmate!",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "VELVET_TALK_GREET_TWINS_#3",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "Welcome.",
     "fr": ""
   },
@@ -256,6 +258,7 @@
   {
     "id": "VELVET_HELP_GREET_MARRY",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "What do you wanna know?",
     "fr": ""
   }

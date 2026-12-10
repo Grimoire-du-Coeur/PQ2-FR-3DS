@@ -5,13 +5,15 @@
 
 Une entrée par message à traduire :
 
-    {"id": "MSG_012", "locuteur": "Yosuke", "en": "…{PAGE}…", "fr": ""}
+    {"id": "MSG_012", "locuteur": "Yosuke", "locuteur_fr": "", "en": "…{PAGE}…", "fr": ""}
 
 Les choix portent ``"choix": true`` et séparent leurs options par
 ``{OPTION}``. Les messages sans aucun mot latin (restes japonais du
 développement, fiches d'aide factices) ne sont pas extraits : le jeu les
 garde tels quels. Les noms de locuteurs se traduisent une seule fois, dans
-trad/noms/locuteurs.json ; ceux des objets, lieux, compétences, Personas
+trad/noms/locuteurs.json ou dans la scène : la première réplique de chaque
+personnage porte une case ``"locuteur_fr"`` (voir memoire.py) ; ceux des
+objets, lieux, compétences, Personas
 et ennemis dans trad/noms/ (noms.py, tables.py). Un nom de compétence qui est
 aussi un nom d'objet (« Rudra Ring ») suit la traduction de l'objet.
 
@@ -38,10 +40,10 @@ import noms
 import tables
 import texte
 from catalogue import Script, identifiants, lire_fichiers, lire_scripts
+from memoire import LOCUTEURS
 from msg1 import AUCUN_LOCUTEUR
 from rom3ds import ErreurImage, PasDeCode, lire_code
 
-LOCUTEURS = "noms/locuteurs.json"
 ORPHELINS = "_orphelins.json"
 _CONSERVES = ("a_revoir", "commentaire")
 
@@ -90,7 +92,40 @@ def _fusionner(rel: str, e: dict, anciennes: dict, revoir: list[str]) -> dict:
     for champ in _CONSERVES:
         if champ in old and champ not in e:
             e[champ] = old[champ]
+    if "locuteur_fr" in old and "locuteur" in e:
+        e = _avec_nom_fr(e, old["locuteur_fr"])
     return e
+
+
+def _avec_nom_fr(e: dict, nom_fr: str) -> dict:
+    """L'entrée avec « locuteur_fr » rangé juste sous le nom anglais."""
+    rangee = {}
+    for champ, valeur in e.items():
+        if champ != "locuteur_fr":
+            rangee[champ] = valeur
+        if champ == "locuteur":
+            rangee["locuteur_fr"] = nom_fr
+    return rangee
+
+
+def preparer_noms(entrees: list[dict]) -> list[dict]:
+    """Un « locuteur_fr » sous la première réplique de chaque personnage.
+
+    Un traducteur ne remplit que les champs qu'il voit : sans cette case, il
+    traduit dans « locuteur », que le build ne retrouve plus dans le jeu.
+    Une case suffit par personnage et par scène (le nom n'a qu'une place
+    dans la table du script) ; une case déjà là, remplie ou non, est gardée.
+    """
+    vus: set[str] = set()
+    sortie = []
+    for e in entrees:
+        nom = e.get("locuteur")
+        if nom and nom not in vus:
+            vus.add(nom)
+            if "locuteur_fr" not in e:
+                e = _avec_nom_fr(e, "")
+        sortie.append(e)
+    return sortie
 
 
 def construire(scripts: list[Script], anciennes: dict, listes: dict[str, list[str]] | None = None,
@@ -119,7 +154,7 @@ def construire(scripts: list[Script], anciennes: dict, listes: dict[str, list[st
         origine[rel] = s.chemin
         partages[rel] = contenu
         locuteurs.update(texte.decoder_texte(n) for n in s.messages.locuteurs)
-        entrees = [_fusionner(rel, e, anciennes, revoir) for e in _entrees_script(s)]
+        entrees = preparer_noms([_fusionner(rel, e, anciennes, revoir) for e in _entrees_script(s)])
         if entrees:
             fichiers[rel] = entrees
     fichiers[LOCUTEURS] = [_fusionner(LOCUTEURS, {"id": n, "en": n, "fr": ""}, anciennes, revoir)

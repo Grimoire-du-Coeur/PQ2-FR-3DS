@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosukesaurus",
+    "locuteur_fr": "",
     "en": "A-Ah... Whaaaa...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Oh no! That carnivore just snatched{SAUT}her!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Why're you just standing there? If we{SAUT}don't hurry after them, there'll be{SAUT}nothing we can do to help!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Stubborn herbivore",
+    "locuteur_fr": "",
     "en": "......{PAGE}So... Isn't this when we do the thing?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "What's the \"thing\"?",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "What? Voting!?",
     "fr": ""
   },
@@ -56,18 +62,21 @@
   {
     "id": "MSG_011",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "Won't it be dangerous, though?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "We could get ourselves eaten too...",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "...Does no one intend to rescue their{SAUT}companion?",
     "fr": ""
   },
@@ -92,6 +101,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Pouting herbivore dino",
+    "locuteur_fr": "",
     "en": "One vote for going after her.",
     "fr": ""
   },
@@ -109,6 +119,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―Seriously!?",
     "fr": ""
   },
@@ -127,6 +138,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "You asshole! Are you seriously fine{SAUT}with this!?",
     "fr": ""
   },
@@ -139,6 +151,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "But didn't you want to save your{SAUT}companion?",
     "fr": ""
   },
@@ -163,6 +176,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Grrrrr! You may have the same face as{SAUT}Yosuke, but you're not like him at all{SAUT}on the inside!{PAGE}The real Yosuke would―He'd...{PAGE}He'd care about his companions more{SAUT}than you!",
     "fr": ""
   },
@@ -175,6 +189,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Hey, Joker―are you fine with{SAUT}abandoning that herbivore like{SAUT}this?",
     "fr": ""
   },
@@ -187,6 +202,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes, she needs to be rescued.",
     "fr": ""
   },
@@ -205,12 +221,14 @@
   {
     "id": "MSG_036",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yep! We heard all of y'all!",
     "fr": ""
   },
   {
     "id": "MSG_037",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yeah, leave it to us―we'll find 'em{SAUT}in a flash!",
     "fr": ""
   },

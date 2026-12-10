@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "It seemed we had reached a dead end...{SAUT}We began thinking it may be best to{SAUT}turn back.",
     "fr": ""
   },
@@ -14,6 +15,7 @@
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Uhh, I think it was a little too subtle...",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* Now that you mention it,{SAUT}movies are often interjected with some{SAUT}form of narration.{PAGE}Considering we're the ones in the{SAUT}movie, it's only natural we can't hear{SAUT}such things on our end.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "I'm interested in seein' how we look{SAUT}from the theater seats.",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "No need to worry. I watched you earlier.{SAUT}You were still the same old thug you{SAUT}usually are.",
     "fr": ""
   },
@@ -62,6 +67,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "However, he had yet to realize...{PAGE}The viewers were actually charmed by{SAUT}his cute tail, pointy ears, and furry{SAUT}paws...!",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Haha, that's a fun game to play. I bet{SAUT}it'd help boost our creativity.",
     "fr": ""
   },

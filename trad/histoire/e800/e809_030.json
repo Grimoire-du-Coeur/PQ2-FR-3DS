@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "This doesn't look unfinished.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Cool... Kamoshidaman?{PAGE}You think he was too hot in that{SAUT}spandex or somethin'? And maybe{SAUT}people wanted to help cool him down?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No, dummy. Obviously it means, like,{SAUT}\"awesome\" here!",
     "fr": ""
   },
@@ -31,12 +34,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "The people of this city did once see him{SAUT}as a hero. It's probably left over from{SAUT}then.{PAGE}Then again, they may be having second{SAUT}thoughts.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You're probably right. Either way, let's{SAUT}keep looking for the graffiti that{SAUT}was changed.",
     "fr": ""
   },

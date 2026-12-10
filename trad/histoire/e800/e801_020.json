@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "So the goal is to defeat eight Basalts,{SAUT}right?{PAGE}There's not much else to go on, so{SAUT}I guess we should just do what we{SAUT}always do?",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hm? Hang on a second, Joker!{PAGE}I'm picking up more FOE signals than{SAUT}usual.{PAGE}Not only that, but the Basalts seem to{SAUT}be hangin' around awfully close to them.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Could that be one of the changes that{SAUT}happens during a special screening...?",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I see... It's like a short film version of{SAUT}the labyrinth that lets us reach our goal{SAUT}quickly.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "You said the Basalts are gathered near{SAUT}the FOEs, isn't that right?",
     "fr": ""
   },

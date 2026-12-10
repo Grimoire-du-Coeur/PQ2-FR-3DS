@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "What the hell is all of this?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "The atmosphere of the movie's totally{SAUT}changed with the genre again.{PAGE}There are a lot of music notes flying{SAUT}around... I guess that has to do with{SAUT}this being a musical?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "It's kinda cute at first glance, but...{SAUT}isn't there something odd about it?{PAGE}It reminds me of a theme park, but it{SAUT}feels creepy for some reason...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I get what you mean, Yukari-chan.{PAGE}It's so bright here, but there's something{SAUT}chilling and spooky about it all―even{SAUT}sort of ominous...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "That has been bothering me as well.{SAUT}This world is unsettling.{PAGE}Don't you sense something about it{SAUT}as well, Joker?",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "True, the colors here are bright enough{SAUT}to nearly blind you...",
     "fr": ""
   },
@@ -62,24 +68,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "When you take a closer look, even{SAUT}the flowers around here look all{SAUT}distorted. It's pretty disturbing.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Could that mean this place symbolizes{SAUT}an artificial happiness?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "They did say in the trailer, \"Lose your{SAUT}individuality. Forget who you are,{SAUT}and follow the crowd.\"{PAGE}It seems this place is no different from{SAUT}the previous films―and, in that case,{SAUT}this movie is also...",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hmm? This movie is also what?{PAGE}I mean, we haven't seen any of the{SAUT}trailers until now―what're we{SAUT}supposed to do here?",
     "fr": ""
   },
@@ -92,6 +102,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oh myyyyy! You're such a reliable boy,{SAUT}Crow!",
     "fr": ""
   },
@@ -110,12 +121,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That sounds best. We really shouldn't{SAUT}judge this movie based on its looks.{PAGE}This place is way more wackadoo than{SAUT}I expected.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "These Shadows are extra vicious{SAUT}compared to the ones we've faced{SAUT}so far...{PAGE}Be careful, guys!",
     "fr": ""
   },
@@ -128,12 +141,14 @@
   {
     "id": "MSG_021",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Mmhm! We should hurry and look for{SAUT}Hikari-chan!",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Calm as ever―quite impressive. It's true{SAUT}that all our efforts would be for{SAUT}nothing if we get taken out here.",
     "fr": ""
   },
@@ -146,12 +161,14 @@
   {
     "id": "MSG_024",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah―unlike us, she has no means{SAUT}of fighting...{PAGE}We should hurry and go look for her.",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You'd better not let your guard down,{SAUT}okay? Let's proceed with maximum{SAUT}caution!",
     "fr": ""
   }

@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Y'know, I've been wonderin'...{SAUT}Can you fight?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Robot with a ribbon",
+    "locuteur_fr": "",
     "en": "NO. I HAVE NO BATTLE FUNCTIONS.{SAUT}PLEASE REMEMBER THIS.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Don't worry! All you gotta do is{SAUT}follow us.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Yeah, leave the fighting to us!",
     "fr": ""
   },
@@ -68,12 +72,14 @@
   {
     "id": "MSG_031",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Now that you mention it―can{SAUT}she leave this movie?",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "I have no idea whether or not there{SAUT}would be any ill effects for her...",
     "fr": ""
   },
@@ -86,6 +92,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "So should we try to hide her{SAUT}somewhere? Oh, but what if she{SAUT}got caught by those security robots?",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Suspend your operations? Do you mean{SAUT}power down?",
     "fr": ""
   },
@@ -110,24 +118,28 @@
   {
     "id": "MSG_038",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Oh? That sounds useful. Then, I shall{SAUT}go ahead and activate―",
     "fr": ""
   },
   {
     "id": "MSG_039",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey! Don't go fiddling with her settings{SAUT}without her permission!",
     "fr": ""
   },
   {
     "id": "MSG_040",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Even if you're able to avoid their sensors,{SAUT}I'm concerned about just leaving you{SAUT}here in the open.{PAGE}Why don't you take cover somewhere{SAUT}before engaging sleep mode?",
     "fr": ""
   },
   {
     "id": "MSG_041",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I agree. That definitely sounds like it{SAUT}would be safer.{PAGE}Well, our next goal is to find the{SAUT}remaining members of SEES.{PAGE}Let's go!",
     "fr": ""
   }

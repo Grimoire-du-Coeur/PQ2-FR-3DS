@@ -2,18 +2,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Wha―Whoooaaah! What's that!?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Is it a Shadow!?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "It's suspicious, but... it doesn't seem{SAUT}to be an enemy? What is this thing!?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "I hope it doesn't attack you...{SAUT}Be careful, {f 6 1 30 0 0 0}.",
     "fr": ""
   },
@@ -79,6 +83,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Why me!?{PAGE}Ugh, fine... Are you guys sure it's okay{SAUT}for me to be doing this?",
     "fr": ""
   },
@@ -97,6 +102,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "It doesn't speak, or move, or react to us{SAUT}at all...{PAGE}Perhaps this is some kind of doll?",
     "fr": ""
   },

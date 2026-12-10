@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Okay, that takes care of all four films!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "All that's left is to play our movie for{SAUT}all the theatergoers.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "So, we're done once Oracle flips{SAUT}the switch?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Should be, yeah...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Um... I... still have something I need{SAUT}to do.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "What do you need to do? Did we forget{SAUT}something?",
     "fr": ""
   },
@@ -44,6 +50,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You WHAT!?",
     "fr": ""
   },
@@ -56,6 +63,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Well, we are talking about people's{SAUT}reactions to pain. These kinds of{SAUT}issues might never go away.",
     "fr": ""
   },
@@ -134,30 +142,35 @@
   {
     "id": "MSG_021",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ahaha! You know, that's true!",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, that plan sounds good to me.{SAUT}Let's go show Enlil what's up.",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Yeah―she's not getting the better of me{SAUT}anymore.",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Me too, me too! I'll tag along to the very{SAUT}end!",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "None of us came this far with{SAUT}half-assed intentions...{PAGE}There's no way we can just turn tail{SAUT}without showin' her we mean{SAUT}business.",
     "fr": ""
   },
@@ -176,48 +189,56 @@
   {
     "id": "MSG_028",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "So many hopes are on the line here...{SAUT}So many people's futures.",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Is everyone else ready?",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah, I'm good whenever!",
     "fr": ""
   },
   {
     "id": "MSG_031",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Same here! If I were to back down now,{SAUT}I'd feel like less of a man.",
     "fr": ""
   },
   {
     "id": "MSG_032",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "We all seem to be prepared.",
     "fr": ""
   },
   {
     "id": "MSG_033",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_034",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Go ahead and prepare as much as you{SAUT}can―we'll be here to give you the best{SAUT}support possible.",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Listen up, everybody: we're gonna{SAUT}square off with Enlil. Make sure we're{SAUT}fully prepared, okay?{PAGE}Whenever you think we're ready,{SAUT}it's time to find Enlil and let Hikari{SAUT}give her a piece of her mind!",
     "fr": ""
   }

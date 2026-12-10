@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Doesn't look like there are a lot{SAUT}around here...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah, not here either.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Excuse me, but I was wondering...{PAGE}Are you two really such big eaters?{SAUT}I would never have guessed...",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Whoa, whoa, man. Anyone who can{SAUT}finish Aiya's Mega Beef Bowl is{SAUT}definitely some kind of monster...{PAGE}That thing's loaded with five times{SAUT}the beef, right?",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "The only ones who can finish it are{SAUT}{f 6 1 13 0 0 0}-kun, or maybe Chie.",
     "fr": ""
   },
@@ -50,24 +55,28 @@
   {
     "id": "MSG_008",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, look who's talking! You eat{SAUT}like a horse too, right?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Extra noodles in your ramen, speed-{SAUT}eating takoyaki... I think you've got a{SAUT}reputation at Paulownia Mall.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Your intake exceeds your body's{SAUT}estimated capacity, yet your vitals{SAUT}and expression indicate no difficulty.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Those two really are amazing...{SAUT}No wonder the blue crew's all over{SAUT}them.",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh. So your leader's the same way?{PAGE}I guess if you wanna be the boss,{SAUT}you gotta eat tons of food?",
     "fr": ""
   },
@@ -152,6 +162,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "So a ravenous appetite is the key{SAUT}to true leadership...? Fascinating...",
     "fr": ""
   },

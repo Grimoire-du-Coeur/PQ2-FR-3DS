@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whew... We defeated the new challenger!{SAUT}I'm pretty sure that's all of them.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hey, Kanji! You aight?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "No problem here! I'm pretty good at{SAUT}takin' a hit.{PAGE}Still, I gotta say, I'm sorry for shovin'{SAUT}you guys like that.",
     "fr": ""
   },
@@ -56,6 +59,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Sounds about right.",
     "fr": ""
   },
@@ -80,12 +84,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Understandable. It's the truth.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Yeah, not much we can do there. Kanji's{SAUT}not exactly the most inviting person in{SAUT}the world.",
     "fr": ""
   },

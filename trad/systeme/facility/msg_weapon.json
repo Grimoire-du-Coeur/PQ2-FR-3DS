@@ -74,6 +74,7 @@
   {
     "id": "Y_FCLSHOP_BUY_MSG",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "{f 2 5 3 65535 0} is {f 0 1 2}{f 2 4 1} yen{f 0 1 0}.{SAUT}Will that be all right?",
     "fr": ""
   },
@@ -144,6 +145,7 @@
   {
     "id": "Y_FCLSHOP_ADD_MES2",
     "locuteur": "　",
+    "locuteur_fr": "",
     "en": "Y_FCLSHOP_ADD_MES2{SAUT}è未使用！",
     "fr": ""
   },
@@ -162,6 +164,7 @@
   {
     "id": "Y_FCLSHOP_ADD_MES_MARGAR",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Y_FCLSHOP_ADD_MES_MARGARET {SAUT}è未使用！",
     "fr": ""
   },
@@ -293,6 +296,7 @@
   {
     "id": "WSHOP_EXP_ITEM_MAX_M",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "It seems the maximum number of{SAUT}items you can carry is 60.{PAGE}It's true that {f 4 4 3 0 1348} and{SAUT}{f 4 4 3 0 1333} are extremely{SAUT}useful...{PAGE}But if you carry too many, you may{SAUT}find you have no room to pick up{SAUT}treasures you find along the way.{PAGE}Perhaps it'd be best to bring about{SAUT}10 to 20 items when departing on{SAUT}your journey?",
     "fr": ""
   },

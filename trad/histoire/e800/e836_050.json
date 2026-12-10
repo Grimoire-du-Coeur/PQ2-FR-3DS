@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Nice! That's all of 'em! We got all{SAUT}the parts we need!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Now we just need to get it back safely.{SAUT}We'll be there soon.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "*giggle* I'm getting excited just thinking{SAUT}about building it!{PAGE}I haven't been able to tinker with{SAUT}any of these mechs, so it's kind of{SAUT}a thrill...",
     "fr": ""
   },
@@ -38,18 +41,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Those two are real techies, huh?{SAUT}Sounds like they even do this stuff{SAUT}in their free time.{PAGE}I figured girls usually liked, y'know...{SAUT}shopping, and desserts, and popular{SAUT}stuff.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I dunno. Chie's not really into that.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wha―H-Hey, I do that stuff!{PAGE}I've gone out to shop for steak, and{SAUT}check out popular new fighting styles,{SAUT}and practice them down by the river!",
     "fr": ""
   },
@@ -68,18 +74,21 @@
   {
     "id": "MSG_011",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What's going on, Oracle?{SAUT}Is there a problem?",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Lab security",
+    "locuteur_fr": "",
     "en": "UNAUTHORIZED PRESENCE DETECTED.{SAUT}UNAUTHORIZED PRESENCE DETECTED.{PAGE}ALL UNITS, CONVERGE ON INTRUDERS.{SAUT}I REPEAT, UNAUTHORIZED PRESENCE{SAUT}DETECTED.",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Guys, this is bad! We're reading a{SAUT}huge spike in Shadow presence!{SAUT}You're surrounded!",
     "fr": ""
   },
@@ -110,12 +119,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Tsk. I suppose a fight is unavoidable.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Hmph. I'll just knock them out.{SAUT}I was just thinking I wanted to{SAUT}punch something!",
     "fr": ""
   },

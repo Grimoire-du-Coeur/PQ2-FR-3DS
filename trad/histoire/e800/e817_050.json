@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "This is the last one.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All right, let's see what we can{SAUT}find out!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "*sigh* I didn't learn anything...",
     "fr": ""
   },
@@ -44,6 +47,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Oh...? Is there a problem with me being{SAUT}here?",
     "fr": ""
   },
@@ -68,6 +72,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well, he's on his feet again, so I guess it{SAUT}worked out.",
     "fr": ""
   },
@@ -158,6 +163,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Oh, Mitsuru-senpai!",
     "fr": ""
   },
@@ -206,6 +212,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes, it likely raises their chances of{SAUT}success when compared with targeting{SAUT}muscular men.",
     "fr": ""
   },
@@ -248,6 +255,7 @@
   {
     "id": "MSG_032",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "But won't it be dangerous for whoever{SAUT}plays the bait?",
     "fr": ""
   },
@@ -314,6 +322,7 @@
   {
     "id": "MSG_042",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Y-Yes, ma'am!",
     "fr": ""
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Look―there!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huh? What's happening?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Robot with a ribbon",
+    "locuteur_fr": "",
     "en": "AFTER CONDUCTING AN INTERNAL{SAUT}ANALYSIS, I HAVE IDENTIFIED{SAUT}A TECHNICAL ERROR.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mass-produced robot A",
+    "locuteur_fr": "",
     "en": "ALL ERRORS MUST BE ELIMINATED.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Mass-produced robot B",
+    "locuteur_fr": "",
     "en": "COME WITH US. WE WILL RESET YOUR{SAUT}AI TO FACTORY CONDITIONS.",
     "fr": ""
   },
@@ -38,18 +43,21 @@
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Is that the robot from the trailer!?",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Wow, she really does look like Aigis...",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Um, more importantly―they said{SAUT}they're going to format her!",
     "fr": ""
   },
@@ -62,12 +70,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Right! We can't let that happen to her!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Wait―we need to go about this{SAUT}with more caution.{PAGE}They haven't noticed us yet. Let's see{SAUT}what happens first, then―",
     "fr": ""
   },
@@ -80,12 +90,14 @@
   {
     "id": "MSG_013",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "No way, this is an opportunity! We can{SAUT}get the jump on 'em right now.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "You just wanna beat the shit outta them.{SAUT}Stop chargin' into things without tryin'{SAUT}to use your two brain cells first.",
     "fr": ""
   },
@@ -98,12 +110,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Will you two stop!? We don't have{SAUT}the time for this!",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Then, let's make it a competition!{SAUT}How quickly do you think you could{SAUT}take down those robots?",
     "fr": ""
   },
@@ -140,6 +154,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Wow! You sure know how to play them{SAUT}like a fiddle.",
     "fr": ""
   },
@@ -158,6 +173,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "We can't fall behind, either. Let's back{SAUT}them up!",
     "fr": ""
   }

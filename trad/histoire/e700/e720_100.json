@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hm? There's a lever of some kind on this{SAUT}machine.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Oh? ...This seems to be related to that{SAUT}cage.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "If that's true, then it would be helpful.{SAUT}We'll be able to proceed further if we{SAUT}can rotate it.",
     "fr": ""
   },

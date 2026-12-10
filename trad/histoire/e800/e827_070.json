@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Thank you for bringing the parts{SAUT}in. Here is your reward.",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_002",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Doesn't look like we have the{SAUT}\"privilege\" of refusing.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. I'm steeling my stomach...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Now, I will prepare the fryer.{SAUT}Please give me a moment.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "How did I get stuck on the cooking{SAUT}crew...?",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Allow me to review the rules.{SAUT}Your objective is simple...{PAGE}Whoever can eat more donuts than{SAUT}his opponent within the time limit{SAUT}shall be declared the winner.{PAGE}Are you two ready?",
     "fr": ""
   },
@@ -74,18 +80,21 @@
   {
     "id": "MSG_012",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "I believe in you, Senpai!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "-san, I know you can do it!",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Good luck, you two!",
     "fr": ""
   },
@@ -104,6 +113,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "The donuts are vanishing so swiftly...",
     "fr": ""
   },
@@ -140,6 +150,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "They're both eating so much, but{SAUT}it looks like it's getting tough.",
     "fr": ""
   },
@@ -152,12 +163,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah, eating nothin' but donuts{SAUT}would get your mouth all dry...",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "No. If they drink water now, it'll{SAUT}all expand in their stomach.{PAGE}That's why they're fighting against{SAUT}the urge to take a drink.",
     "fr": ""
   },
@@ -170,18 +183,21 @@
   {
     "id": "MSG_028",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "If they want to boost their hunger,{SAUT}maybe try something spicy! Senpai,{SAUT}I have some superhot sauce!",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Some sort of acid would help settle{SAUT}their stomach, right? How about{SAUT}some vinegar?",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Are you trying to kill them!?",
     "fr": ""
   },
@@ -200,6 +216,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Wh-Who won...?",
     "fr": ""
   },
@@ -332,6 +349,7 @@
   {
     "id": "MSG_057",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "What...? My donuts...",
     "fr": ""
   },
@@ -344,6 +362,7 @@
   {
     "id": "MSG_059",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Then let's have a donut party when{SAUT}we get back, too!",
     "fr": ""
   },

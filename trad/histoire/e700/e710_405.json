@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Looks like that Kamoshida Square is{SAUT}on the other side of these gates.{PAGE}I'm getting readings of Queen and Noir...{SAUT}and Kamoshidaman, too.{PAGE}Be careful, everyone!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, I doubt he'd just pleasantly hand{SAUT}those two over to us...{PAGE}He'll most likely be a tough opponent,{SAUT}so we could potentially benefit from{SAUT}heading back and regrouping first.{PAGE}We'll leave that decision to you, Joker―{SAUT}what should we do?",
     "fr": ""
   },

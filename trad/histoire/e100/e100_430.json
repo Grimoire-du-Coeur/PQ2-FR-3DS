@@ -7,18 +7,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "...And that's why we need so many.{SAUT}Would you be able to prepare them{SAUT}for us?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Dear me, this is quite the bold request...{PAGE}But it's also a very exciting plan.{SAUT}I shall prepare them for you at once.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Thanks, Theodore!{PAGE}...Oh hey, didn't see you there,{SAUT}{f 6 1 30 0 0 0}. Did you come to{SAUT}check up on us?",
     "fr": ""
   },

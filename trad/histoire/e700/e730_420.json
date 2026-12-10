@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "I-I'm sorry, but... I don't know where{SAUT}to go next.{PAGE}I mean, there is a path, but it has{SAUT}a locked door, so it won't do you{SAUT}any good...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "Then, shall I decimate this wall?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Huh? Wait, decim―Stop, stop!{PAGE}No, no, definitely no! It'd be super bad{SAUT}if this place exploded, right!?",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "IT WOULD BE ESPECIALLY DANGEROUS{SAUT}SINCE ELECTRICAL CONDUITS RUN{SAUT}THROUGH THESE WALLS.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Aigis, go easy on them―they can't tell{SAUT}you're kidding.",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Wh-Whoa, she's got jokes!? Talk about{SAUT}being high-specced! Daaaamn...{PAGE}But, in all honesty... My blood totally{SAUT}ran cold for a second there.",
     "fr": ""
   },
@@ -92,6 +98,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Well, let's wrap this conversation up{SAUT}for now and resume our exploration.",
     "fr": ""
   },

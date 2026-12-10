@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I've got two FOE readings! Just like they{SAUT}said.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "All right, no use thinkin' about it. We{SAUT}start with one then nail the other!",
     "fr": ""
   },

@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Hey everyone, look at the Meta-Nav.{SAUT}It's not working... Something's wrong{SAUT}here.",
     "fr": "Tout le monde, regardez le Meta-Nav.{SAUT}Il ne fonctionne pas... Quelque chose{SAUT}cloche ici."
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Everyone's got the same error screen...{SAUT}So, everyone's app is bugged out at the{SAUT}same time?",
     "fr": "Ils ont tous le même message d'erreur...{SAUT}Donc, l'application bugue pour tout{SAUT}le monde en même temps ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "No, that seems highly unlikely. We need{SAUT}to gather more information.",
     "fr": "Non, cela semble très peu probable.{SAUT}Nous devons recueillir davantage{SAUT}d'informations."
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Maybe we can find a clue to this if we{SAUT}look around the area...",
     "fr": "On peut peut-être trouver un indice en{SAUT}examinant les environs..."
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Crap―a cop!",
     "fr": "Merde, un flic !"
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait a sec, look at his uniform! That's{SAUT}not for Japan's police.",
     "fr": "Attendez, regardez son uniforme !{SAUT}C'est pas celui de la police japonaise."
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Looks like some foreign cop's uniform―{SAUT}it reminds me of the ones I've seen{SAUT}in FPSes.{PAGE}Hmm... seems like he's not a Shadow,{SAUT}either.",
     "fr": "On dirait une tenue de policier étranger,{SAUT}ça me rappelle ceux que j'ai vus{SAUT}dans les FPS.{PAGE}Hmm... il a pas l'air d'être une Ombre{SAUT}non plus."
   },
@@ -110,6 +117,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Serious policeman",
+    "locuteur_fr": "",
     "en": "Hmm―whoa there, what's with{SAUT}the getup?",
     "fr": "Hmm, dis donc... c'est quoi{SAUT}cet accoutrement ?"
   },
@@ -152,6 +160,7 @@
   {
     "id": "MSG_025",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Perhaps our ostentatious styles{SAUT}helped to bolster our credibility.",
     "fr": "Peut-être nos styles ostentatoires{SAUT}ont-ils contribué à asseoir notre{SAUT}crédibilité."
   },
@@ -278,6 +287,7 @@
   {
     "id": "MSG_046",
     "locuteur": "Fat policeman",
+    "locuteur_fr": "",
     "en": "Roger that―we'll take the charge!",
     "fr": "Bien reçu, on prend les choses{SAUT}en main !"
   },

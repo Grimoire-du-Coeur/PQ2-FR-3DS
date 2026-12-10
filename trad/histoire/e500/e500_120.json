@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Heh! That ain't gonna stop us!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Enlil",
+    "locuteur_fr": "",
     "en": "It's true that you're all quite strong.{SAUT}You even have the power to resist me.{PAGE}However, expecting such strength from{SAUT}every person is nothing but arrogance...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "What do you mean by that?",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "Are you trying to tell us we're wrong{SAUT}for wanting to help these people?",
     "fr": ""
   },

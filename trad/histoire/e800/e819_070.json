@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Welcome back, everyone.{PAGE}Even those once-terrifying FOEs were{SAUT}nothing but mere playthings against{SAUT}your current strength.{PAGE}I cannot help but be surprised by the{SAUT}rate at which you've grown.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "Hmph, she's exaggerating. We were{SAUT}falling asleep over here.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "You may have won the battle, yes, but{SAUT}your slow pace made for a rather{SAUT}dull viewing.",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "*giggle* They must be really worried{SAUT}about you, {f 6 1 30 0 0 0}-kun.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Well, you were technically the lead role{SAUT}in that showing. I guess they're kinda{SAUT}like your fans.",
     "fr": ""
   },
@@ -68,6 +73,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Mwehehe, textbook excuses. I'm getting{SAUT}embarrassed just watching.",
     "fr": ""
   },

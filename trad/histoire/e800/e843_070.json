@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "An out-of-control cart careens toward{SAUT}the doomed workers! But at the last{SAUT}moment, {f 6 1 30 0 0 0} decides their fate!{PAGE}...Perhaps it was only two questions,{SAUT}but they may have shown great{SAUT}insight into your hearts.{PAGE}While this was a bit of a departure{SAUT}from the usual special screenings,{SAUT}I enjoyed it nonetheless.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "But who made those signs in the{SAUT}first place? And what about the{SAUT}spooky announcer lady?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Actually, now that I think of it, that{SAUT}sexy voice was kinda familiar...{PAGE}Ring any bells for you, {f 6 1 30 0 0 0}?",
     "fr": ""
   },
@@ -38,6 +41,7 @@
   {
     "id": "MSG_006",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "I'm glad you enjoyed the show,{SAUT}as usual.",
     "fr": ""
   },

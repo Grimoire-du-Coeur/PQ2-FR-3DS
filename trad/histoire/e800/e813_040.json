@@ -7,24 +7,28 @@
   {
     "id": "MSG_000_3",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Oh...? What brings everyone here?",
     "fr": ""
   },
   {
     "id": "MSG_000_5",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Please forgive the sudden intrusion.{SAUT}We just want to ask you a few questions.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "......{PAGE}What's with the huge crowd?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...Have we come at a bad time?",
     "fr": ""
   },

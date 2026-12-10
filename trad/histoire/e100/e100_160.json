@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well done in returning, my minions!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, that stuff you mentioned about{SAUT}the door got us all curious.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm so glad you're safe...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, you were worried about us! Thank{SAUT}you.",
     "fr": ""
   },
@@ -38,6 +42,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "I'm sure that's not the case... Hikari-san{SAUT}must not be used to all of this yet,{SAUT}that's all.",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "By the way, Futaba―what's the situation{SAUT}with the powerful unknown presence{SAUT}you mentioned earlier?",
     "fr": ""
   },
@@ -74,6 +80,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "You haven't any idea either,{SAUT}Nagi-san?",
     "fr": ""
   },

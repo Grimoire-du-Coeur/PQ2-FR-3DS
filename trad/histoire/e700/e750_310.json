@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Whoa!? Is that an FOE!?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "What a monster... It's really freaking me{SAUT}out.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "It's got quite the keen eye―it seems to be{SAUT}watching our every move.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "But, it hasn't budged yet... Maybe you'll{SAUT}be able to just keep going without{SAUT}having to worry about it?",
     "fr": ""
   },

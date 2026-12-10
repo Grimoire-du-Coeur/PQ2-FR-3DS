@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Brown-haired girl",
+    "locuteur_fr": "",
     "en": "Whoa! Reinforcements!? They look{SAUT}strong too!",
     "fr": "Ouaah ! Des renforts !?{SAUT}Et ils ont l'air balèzes en plus !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hell no! We ain't your enemy!",
     "fr": "Sûrement pas !{SAUT}On est pas tes ennemis !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "You're friends with Theodore, right?",
     "fr": "Tu es amie avec Theodore, pas vrai ?"
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "We'll explain later! Let's go, Joker!",
     "fr": "On t'expliquera plus tard !{SAUT}C'est parti, Joker !"
   },
@@ -38,12 +42,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It does! Something seems off about{SAUT}its data too...",
     "fr": "Grave ! Et il y a un truc louche{SAUT}dans ses données aussi..."
   },
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "If regular attacks won't work, then{SAUT}perhaps we go about this another way...",
     "fr": "Si nos attaques habituelles échouent,{SAUT}tentons une autre approche..."
   },

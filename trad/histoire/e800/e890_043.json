@@ -8,6 +8,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Don't play dumb, you lawless fiend!{SAUT}You disturber of the peace!",
     "fr": ""
   },
@@ -32,24 +33,28 @@
   {
     "id": "MSG_010",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "The blue of compassionate courage!{SAUT}Velvet Navy!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "The blue of gracious grace.{SAUT}Velvet Sapphire.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Caroline",
+    "locuteur_fr": "",
     "en": "The blue of guts and glory!{SAUT}Velvet Cobalt!",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "Justine",
+    "locuteur_fr": "",
     "en": "...Th-The blue of careful calm.{SAUT}Velvet Indigo.",
     "fr": ""
   },

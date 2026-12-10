@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Hey, we came back here without much{SAUT}thought―couldn't we get trapped here{SAUT}again?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Considering what Enlil told us, I doubt{SAUT}she would do that...",
     "fr": ""
   },
@@ -20,18 +22,21 @@
   {
     "id": "MSG_002",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Hm. While this place may still be safe{SAUT}for us, the remaining movie theaters{SAUT}are the real issue...{PAGE}Until their inhabitants gain the will{SAUT}to leave, their doors will remain{SAUT}closed.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I wonder what'll happen to those people{SAUT}if they stay here forever...{PAGE}I mean, Enlil said they'd be safe...",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "But they're not thinking for themselves.{SAUT}That's just...",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Think about it... That's no different than{SAUT}being dead!",
     "fr": ""
   },
@@ -56,24 +62,28 @@
   {
     "id": "MSG_008",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Correct. They've lost their wills to live,{SAUT}just like those in the mental shutdown{SAUT}cases...",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "There are that many people like that{SAUT}here!? And their numbers are still{SAUT}growing!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Noooo! This is an emergency! If this{SAUT}keeps up... um, um...{PAGE}...What's going to happen?",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Would you calm down!? Now's the time{SAUT}that we sorta need out―",
     "fr": ""
   },
@@ -86,6 +96,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "You're the one who needs to calm down.",
     "fr": ""
   },
@@ -104,24 +115,28 @@
   {
     "id": "MSG_015",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "...So, do you know anything about this,{SAUT}Margaret?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Well, to begin with, the ramifications{SAUT}it will have on the real world cannot{SAUT}be overlooked.",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Why is that?",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Eventually, those movie theaters will{SAUT}encroach upon the very fabric of your{SAUT}realities...",
     "fr": ""
   },
@@ -134,24 +149,28 @@
   {
     "id": "MSG_019",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "The world's gonna get flooded with{SAUT}those shitty theaters?",
     "fr": ""
   },
   {
     "id": "MSG_020",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "The whole place is gonna be lousy with{SAUT}dead-eyed shut-ins...{PAGE}That sounds like a real garbage heap{SAUT}to me.",
     "fr": ""
   },
   {
     "id": "MSG_021",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I don't want anyone else to go through{SAUT}what happened to me here...",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Yeah―we definitely won't let it{SAUT}happen! Let's take care of this{SAUT}theater world.",
     "fr": ""
   },

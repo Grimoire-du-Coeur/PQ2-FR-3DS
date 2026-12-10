@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...Ah! What's this!?",
     "fr": ""
   },
@@ -14,18 +15,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hup, Fox's art alarm's gone off again...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Come on! There's no time for playing{SAUT}around, all right? We're about to go{SAUT}save Queen and Noir.{PAGE}It could very well lead to a battle, so{SAUT}you'd better be careful.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...Joker? What's wrong? You looked like{SAUT}you were lost in thought there.{PAGE}You seem awfully curious about{SAUT}this camera...",
     "fr": ""
   },

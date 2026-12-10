@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "A most moving tale of two dinosaurs...{SAUT}How beautiful.{PAGE}It truly warmed my heart. In fact, I'd say{SAUT}it reached temperatures of over 2000{SAUT}degrees.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Would there even be anythin' left{SAUT}of you...?{PAGE}Anyway, I'm just glad the little guy{SAUT}was able to find his mom.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Y'know, it may look like he doesn't care{SAUT}all that much, but Kanji had tears in his{SAUT}eyes when those two reunited.",
     "fr": ""
   },
@@ -26,18 +29,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hehe, Kanji's so easily embarrassed.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Well, they were only able to reunite{SAUT}thanks to everyone here.{PAGE}Thank you, Yukiko-chan, for working so{SAUT}hard to help them.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I... Haru-san...{PAGE}I'm so glad we got to meet each other.",
     "fr": ""
   },
@@ -80,6 +86,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Looks like you two are getting along just{SAUT}fine. Keep it up, you guys!",
     "fr": ""
   },
@@ -98,6 +105,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Haha... Glad you two are getting{SAUT}along...",
     "fr": ""
   },

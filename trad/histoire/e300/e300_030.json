@@ -7,30 +7,35 @@
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Now that we're actually in here, wow...{SAUT}This looks so different from Yasoinaba!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "It's like the entire world is made with{SAUT}CGI. It's all so flat and uniform.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Gah! What's happening...!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Security interface",
+    "locuteur_fr": "",
     "en": "ID VERIFICATION IN PROGRESS...{SAUT}VERIFICATION ERROR!{PAGE}NO RECORDS FOUND. REGISTERING{SAUT}NEW MODELS...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Verification? New models?",
     "fr": ""
   },
@@ -43,18 +48,21 @@
   {
     "id": "MSG_007",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Assigning serial numbers as identities?{SAUT}That's pretty standard fare for dystopian{SAUT}sci-fi settings.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Daaaamn, this place really is just like{SAUT}a sci-fi movie! I mean, that's exactly{SAUT}what it is―but still!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "It's like a techno-wonderland!",
     "fr": ""
   },
@@ -97,18 +105,21 @@
   {
     "id": "MSG_016",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "It means we shouldn't judge people{SAUT}based on their appearances...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed. The geometric architecture is{SAUT}a marriage of beauty and function...{SAUT}It makes my heart dance with glee!",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "It's kinda fun thinkin' about this stuff―{SAUT}like, what do people in the future eat?",
     "fr": ""
   },
@@ -127,12 +138,14 @@
   {
     "id": "MSG_021",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "A sci-fi world, huh...",
     "fr": ""
   },
   {
     "id": "MSG_022",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "You all right, Noir?",
     "fr": ""
   },
@@ -145,12 +158,14 @@
   {
     "id": "MSG_024",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "So―time to start changing this movie!{SAUT}Which way should we go?",
     "fr": ""
   },
   {
     "id": "MSG_025",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I guess we should start by looking for{SAUT}that robot with the red ribbon...",
     "fr": ""
   },
@@ -223,6 +238,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Haha... That reminds me, do you know{SAUT}what the standard ingredient is for{SAUT}manufactured meat in sci-fi films?",
     "fr": ""
   },

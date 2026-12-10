@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Eff, eff, F-O-E. If you read it backwards,{SAUT}E-O-F...{PAGE}...That's enough of that, Theo.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "M-Me...!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Uh, could you get to the point?",
     "fr": ""
   },
@@ -32,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "What's with the robot-speak...?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "\"SCM-8801,\" huh? That's the{SAUT}executioner robot.",
     "fr": ""
   },
@@ -74,6 +79,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Hahah, well, this is Akihiko-senpai{SAUT}we're talking about. Maybe he can{SAUT}help you toughen up.",
     "fr": ""
   },

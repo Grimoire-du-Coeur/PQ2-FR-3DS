@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Here we are! See? There's a lot, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Yes... We can eat these! This one...{SAUT}That one...! Hahahaha! It's a gold mine!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Oh, please... It's just a buncha grass...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Well, whatever, let's gather what we{SAUT}can. I'm sure Fox'll tell us if it's good or{SAUT}not.",
     "fr": ""
   },
@@ -31,12 +35,14 @@
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "A bunch of Persona-users collecting{SAUT}wild plants... You don't see that every day.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Ughhh... My back's startin' to hurt. I'm{SAUT}gonna take a break...",
     "fr": ""
   },
@@ -55,12 +61,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "You idiot! You're getting it all over me!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Fox, what about this one?",
     "fr": ""
   },
@@ -73,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Huh... You know your stuff.{SAUT}Why is that?",
     "fr": ""
   },
@@ -115,6 +124,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "It's almost like you're training. Still, it{SAUT}doesn't exactly seem like you're doing it{SAUT}willingly. ",
     "fr": ""
   },
@@ -157,6 +167,7 @@
   {
     "id": "MSG_027",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "We've gathered up a lot of wild plants.{SAUT}This should be enough.",
     "fr": ""
   },
@@ -175,6 +186,7 @@
   {
     "id": "MSG_030",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I do agree that plants might not be{SAUT}enough. Perhaps if we had some type of{SAUT}meat or fish?",
     "fr": ""
   },
@@ -193,6 +205,7 @@
   {
     "id": "MSG_033",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "But we all ready used up all the frozen{SAUT}meat in the containers...",
     "fr": ""
   },
@@ -211,6 +224,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Fish! That sounds great!{PAGE}Heheh! I'll finally get to eat some sushi!",
     "fr": ""
   },
@@ -253,6 +267,7 @@
   {
     "id": "MSG_043",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Now that you mention it, I do{SAUT}remember seeing what looked like{SAUT}a pond earlier.{PAGE}It's at the northeastern corner of this{SAUT}floor. Perhaps you should take a look?",
     "fr": ""
   },

@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Wait! Everyone―stop, stop!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "What's wrong, Panther!?",
     "fr": ""
   },
@@ -20,36 +22,42 @@
   {
     "id": "MSG_003",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Whoa, you're right! Should we run,{SAUT}or are we gonna fight 'em!?",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Hold on―that herd... They look like{SAUT}the dinosaurs from the movie trailer.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "As I recall, Crow said that the key to{SAUT}changing this movie lies with{SAUT}those dinosaurs.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Right. Just as we did before with{SAUT}Kamoshidaman, it seems that we{SAUT}need to change their mentality.{PAGE}Now, as for how exactly to do that...",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uhhh, guys―one of 'em is coming{SAUT}this way!",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Dinosaur with headphones",
+    "locuteur_fr": "",
     "en": "*munch munch* Fresh grass is just{SAUT}the best!",
     "fr": ""
   },
@@ -68,12 +76,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "THAT'S Hanamura-kun? He has{SAUT}a human head, but―his body...",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wait, did we even see a dino that looks{SAUT}like him in the trailer?",
     "fr": ""
   },
@@ -86,6 +96,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yosuke, nooooo! Have you been{SAUT}turned into a dino in the short time{SAUT}we were apart?{PAGE}Well... I won't let something like this{SAUT}ruin our friendship!",
     "fr": ""
   },
@@ -98,6 +109,7 @@
   {
     "id": "MSG_016",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "If he loves greens that much, maybe{SAUT}I should give him a head of cabbage{SAUT}next time I get a chance...",
     "fr": ""
   },
@@ -146,6 +158,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Back to the matter at hand, what{SAUT}exactly could that dinosaur be?{PAGE}Considering the striking similarities,{SAUT}it seems foolish to think they're{SAUT}unrelated.",
     "fr": ""
   },
@@ -206,12 +219,14 @@
   {
     "id": "MSG_034",
     "locuteur": "Nervous herbivore",
+    "locuteur_fr": "",
     "en": "Look out! Predators are coming!",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Loud herbivore",
+    "locuteur_fr": "",
     "en": "Aaaaaaah! R-Run for it!",
     "fr": ""
   },
@@ -224,6 +239,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "...Oh, he tripped.",
     "fr": ""
   },
@@ -248,12 +264,14 @@
   {
     "id": "MSG_041",
     "locuteur": "Sulky herbivore",
+    "locuteur_fr": "",
     "en": "It's coming! Everyone, we gotta get{SAUT}out of here!",
     "fr": ""
   },
   {
     "id": "MSG_042",
     "locuteur": "Stubborn herbivore",
+    "locuteur_fr": "",
     "en": "Yeah, hurry!",
     "fr": ""
   },
@@ -278,6 +296,7 @@
   {
     "id": "MSG_046",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "At this rate, he's going to get attacked{SAUT}by the enemy! What should we do!?",
     "fr": ""
   },

@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Yet another special screening has been{SAUT}added.{PAGE}It seems this screening will take place{SAUT}within Kamo City.{PAGE}Having lost their hero, the townspeople{SAUT}need encouragement as they set off{SAUT}toward a new tomorrow...{PAGE}Such is the heartfelt setup for this{SAUT}showing.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Encouraging the people... This seems a{SAUT}little different from what we're{SAUT}normally tasked with.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, we are the ones who took down{SAUT}Kamoshidaman...{PAGE}I won't exactly say we're responsible,{SAUT}but... you think maybe we should take{SAUT}this one?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "Yeah. We should help if we can.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "All right, then let's get out there and{SAUT}make it happen!",
     "fr": ""
   },
@@ -50,6 +55,7 @@
   {
     "id": "MSG_008",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Huh? Why's that?",
     "fr": ""
   },
@@ -62,6 +68,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "There's no way that's what was written{SAUT}down...{PAGE}So basically, the triple beauties are the{SAUT}stars of this show?",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Beauties...? I'm included in that too?",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Ahaha, you seem pretty fired up,{SAUT}Teddie. You must be confident.",
     "fr": ""
   },
@@ -116,6 +125,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "This would mean your aspirations to{SAUT}participate in girl talk hinge on this{SAUT}screening.",
     "fr": ""
   },
@@ -152,6 +162,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "I know what you mean. I know all too{SAUT}well...",
     "fr": ""
   },
@@ -170,6 +181,7 @@
   {
     "id": "MSG_027",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That's true. Just don't push yourselves if{SAUT}it gets too tough.",
     "fr": ""
   },
@@ -182,6 +194,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "You know, Junpei...{PAGE}You're really... REALLY disgusting.",
     "fr": ""
   },

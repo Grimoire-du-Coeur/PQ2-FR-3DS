@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "A dead end, hm? *sigh* I'm getting tired{SAUT}of seeing Kamoshidaman everywhere...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "No kidding, it's bummin' me out...{SAUT}You see those signs on the way here?{PAGE}All of 'em were praisin' him. Creepy as{SAUT}hell...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Sheesh, why'd you have to bring that up?{SAUT}I've been trying not to look at them.",
     "fr": ""
   },
@@ -74,6 +77,7 @@
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Joker's right. We don't want to draw any{SAUT}attention to ourselves.",
     "fr": ""
   },
@@ -104,6 +108,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "That's right! C'mon, let's keep going!",
     "fr": ""
   }

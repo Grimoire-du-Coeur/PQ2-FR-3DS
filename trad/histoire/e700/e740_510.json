@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Oh, look―dwarves! They're kinda cute!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Wait―Panther! Don't go near them!",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Look out!",
     "fr": ""
   },
@@ -44,12 +47,14 @@
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Ooh, bravo, Mona! I'm surprised you{SAUT}could move that fast. I guess it's thanks{SAUT}to the power of love?{PAGE}It must've been scary to end up in{SAUT}the crosshairs so suddenly.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "From what we've witnessed, they seem{SAUT}to {f 0 1 2}point their guns at anything standing{SAUT}before them{f 0 1 0}.{PAGE}We won't be able to avoid a fight if they{SAUT}lock onto us... Be careful around those{SAUT}guys, Joker.",
     "fr": ""
   }

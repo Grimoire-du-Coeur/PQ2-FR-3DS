@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Huh? Looks like this is a dead end.{SAUT}I guess we'll have to find another way.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "It's definitely a hassle, but what else{SAUT}can we do?{PAGE}*sigh* I could walk around forever if{SAUT}I was window shopping.",
     "fr": ""
   },
@@ -62,6 +64,7 @@
   {
     "id": "MSG_010",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "But isn't it possible for it to be so lame{SAUT}that it's actually cool?",
     "fr": ""
   },
@@ -74,6 +77,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Don't worry, Panther!{PAGE}I'm positive you'd look absolutely{SAUT}gorgeous in Kamoshidaman clothes!",
     "fr": ""
   },

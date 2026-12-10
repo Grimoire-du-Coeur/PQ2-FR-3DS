@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Ah... And now, all that remains{SAUT}is disappointment.{PAGE}Not because I have been bested,{SAUT}but because our performance has{SAUT}drawn to a close.",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "That was a wonderful fight. I felt{SAUT}a fire blaze in my heart from{SAUT}spectation alone.",
     "fr": ""
   },
@@ -50,6 +52,7 @@
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Oh right, that film...",
     "fr": ""
   },
@@ -61,6 +64,7 @@
   {
     "id": "MSG_009",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Is it...?",
     "fr": ""
   },
@@ -84,6 +88,7 @@
   {
     "id": "MSG_013",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "It's like... something's changed{SAUT}within me.",
     "fr": ""
   },
@@ -155,6 +160,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "I'd say it's thanks to us keeping up{SAUT}with those special screenings.",
     "fr": ""
   },
@@ -167,18 +173,21 @@
   {
     "id": "MSG_024",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Yeah, we'd have gotten nowhere{SAUT}without those! Makes you wonder{SAUT}who was pullin' the strings.",
     "fr": ""
   },
   {
     "id": "MSG_025_1",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Um... Well, I don't know if anyone{SAUT}set it up deliberately... but I've{SAUT}been thinking about it.{PAGE}I wonder if it's more like... the{SAUT}special screenings happen based on{SAUT}your emotions? Or... wishes, I guess?",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I see. An interesting hypothesis...{PAGE}Our memories did seem to alter{SAUT}the characters in those movies{SAUT}we've been investigating.{PAGE}More importantly, Hikari-san's movie{SAUT}seemed deeply reflective of her own{SAUT}mindset and perspective.",
     "fr": ""
   },
@@ -203,12 +212,14 @@
   {
     "id": "MSG_030",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Tons of my wishes came true, too!",
     "fr": ""
   },
   {
     "id": "MSG_031",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "I wanted to get to know everybody{SAUT}better, and that came true. Now{SAUT}we're all friends, aren't we?",
     "fr": ""
   },
@@ -233,6 +244,7 @@
   {
     "id": "MSG_034",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "*sigh* We get enough of your{SAUT}delusions already. I don't need a{SAUT}personal ticket to them.",
     "fr": ""
   },

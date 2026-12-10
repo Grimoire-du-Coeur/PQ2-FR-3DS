@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "I am glad you were able to gather the{SAUT}materials safely.{PAGE}Now to hand them over to Theo.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Theodore",
+    "locuteur_fr": "",
     "en": "Thank you.{PAGE}Ah, these are indeed the materials I'd{SAUT}hoped for... They'll likely allow me to{SAUT}craft you new equipment.{PAGE}I'll do my very best. If all of you would{SAUT}please wait here.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Hooray! Now we'll have even more to{SAUT}choose from.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah, but be sure you actually equip the{SAUT}stuff or else there's no point in buying it.",
     "fr": ""
   },
@@ -50,18 +54,21 @@
   {
     "id": "MSG_008",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wh-What!?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "But if a man gives a woman a ring...{SAUT}That's almost like saying...",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Wait a minute. We have to hear{SAUT}{f 6 1 27 0 0 0}-chan's response.{PAGE}What's your answer? Are you going to{SAUT}say yes, or...",
     "fr": ""
   },
@@ -74,6 +81,7 @@
   {
     "id": "MSG_012",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Materials?",
     "fr": ""
   },
@@ -98,12 +106,14 @@
   {
     "id": "MSG_016",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "It's really just pieces of the materials we{SAUT}found, so it's not much, but...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "They were so pretty, we thought we'd{SAUT}turn them into an accessory.",
     "fr": ""
   },
@@ -140,6 +150,7 @@
   {
     "id": "MSG_023",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "We were hoping this ring would help us{SAUT}show that.{PAGE}It is made of Shadows, though...",
     "fr": ""
   },
@@ -170,12 +181,14 @@
   {
     "id": "MSG_029",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "-san does look{SAUT}happy.",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Yes. It certainly wasn't our intention to{SAUT}make her feel lonely.{PAGE}Although, judging from her expression,{SAUT}it looks like we won't have to worry{SAUT}about that anymore...",
     "fr": ""
   },

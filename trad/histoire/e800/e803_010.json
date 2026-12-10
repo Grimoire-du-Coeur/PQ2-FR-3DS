@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "The special screening this time is...{PAGE}A story about a passionate battle{SAUT}between men... A violent clash that{SAUT}could split the very earth in two!{PAGE}The rules are simple: Defeat the large,{SAUT}muscular Shadows. That is all.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Heh! Sounds like fun! I'm gettin'{SAUT}pumped just thinkin' about it!{PAGE}Hell yeah! Bring 'em on! It's Kanji time!",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, looks like you're all set. We're{SAUT}counting on you, Kanji.",
     "fr": ""
   },
@@ -44,12 +47,14 @@
   {
     "id": "MSG_008",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Hey, wait a sec.{PAGE}Weren't you glaring at Morgana earlier{SAUT}too?{PAGE}If you got somethin' to say, just say it!",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Hey, Ryuji, cut it out! Kanji-kun, you{SAUT}too!",
     "fr": ""
   },

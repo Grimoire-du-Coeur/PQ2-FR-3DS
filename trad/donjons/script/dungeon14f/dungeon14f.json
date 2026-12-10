@@ -27,6 +27,7 @@
   {
     "id": "MSG_SHORTCUT_NAOTO",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Looks like a shortcut. {SAUT}Should we open it? ",
     "fr": ""
   },

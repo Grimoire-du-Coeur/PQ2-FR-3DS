@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Kamoshidaman",
+    "locuteur_fr": "",
     "en": "Allow me to teach you the workings{SAUT}of justice and peace!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I don't care to learn something{SAUT}so presumptuous as that.",
     "fr": ""
   },

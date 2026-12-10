@@ -7,30 +7,35 @@
   {
     "id": "MSG_000",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": ", huh... Nice to meet{SAUT}you. You seem pretty experienced too,{SAUT}so we should make a good team.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yep yep! When you told us you're{SAUT}phantom thieves, it didn't make any{SAUT}sense to me at first...{PAGE}But the more you told us, the more{SAUT}exciting it sounded―it makes me{SAUT}wanna be one, too!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Ain't no way that'd work, Chie-senpai.{SAUT}You'd just solve everything with your{SAUT}fists.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Yes, me too! I want to try being{SAUT}a phantom thief!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Hmm... I imagine that you'd burst out{SAUT}laughing during an infiltration and be{SAUT}found out right away, Yukiko-senpai.",
     "fr": ""
   },
@@ -49,6 +54,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Cheerful girl",
+    "locuteur_fr": "",
     "en": "Guys!",
     "fr": ""
   },
@@ -67,12 +73,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I'm glad she's recovered...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "I must say, I'm relieved as well. Still,{SAUT}please don't push yourself too hard{SAUT}just yet.",
     "fr": ""
   },
@@ -85,18 +93,21 @@
   {
     "id": "MSG_013",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Y-You surprised me too, you know!{SAUT}You just collapsed on us!{PAGE}...Well, it's fine, if you're better now.",
     "fr": ""
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh... A picture-perfect blueprint{SAUT}of a tsundere!",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "H-Hey... It's the real-life Risette!",
     "fr": ""
   },
@@ -139,18 +150,21 @@
   {
     "id": "MSG_022",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "That makes sense. It'd be best for us{SAUT}to sort through what we know as well.{PAGE}Let's explain our circumstances up{SAUT}to now and share intel.",
     "fr": ""
   },
   {
     "id": "MSG_023",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, that's a good idea. Well, first{SAUT}we were all...",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "That covers everything we know.",
     "fr": ""
   },
@@ -175,6 +189,7 @@
   {
     "id": "MSG_028",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Don't talk like that to them! We're all{SAUT}companions already, okay?",
     "fr": ""
   },
@@ -193,6 +208,7 @@
   {
     "id": "MSG_031",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Mmhm, sure am!{PAGE}And if I heard correctly, you are too,{SAUT}right, Futaba-chan? Let's do our best{SAUT}together!",
     "fr": ""
   },
@@ -211,12 +227,14 @@
   {
     "id": "MSG_034",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Ahaha, yeah... I was so surprised when{SAUT}I came to and noticed I was all alone!{PAGE}But, my companions are all strong.{SAUT}That's why I believe that we'll be{SAUT}safely reunited, eventually.",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "I... I'm so moved! She's so cheerful,{SAUT}even though she's been separated{SAUT}from her friends...{PAGE}Miss, you can leave it to me! I shall find{SAUT}every single one of them, not only our{SAUT}Yosuke!",
     "fr": ""
   },
@@ -241,6 +259,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Allow us to lend our assistance as{SAUT}well.",
     "fr": ""
   },

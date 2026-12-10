@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Whew! Finally took care of that...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I was so focused on rescuing everyone{SAUT}that I really went overboard on those{SAUT}Shadows back there.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "*giggle* I think I may have gone a bit{SAUT}crazy as well...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "A-Anyway, thanks for that... I'm glad you{SAUT}were reunited with your companions{SAUT}a lot sooner than we expected!",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Well-dressed girl",
+    "locuteur_fr": "",
     "en": "I must thank you for helping us back{SAUT}there. We were ambushed in this strange{SAUT}world we've found ourselves in...",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Boy with baseball cap",
+    "locuteur_fr": "",
     "en": "Uhh, so... Are you a student at{SAUT}Gekkoukan High?",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Spirited girl",
+    "locuteur_fr": "",
     "en": "Um, she's not a fan of yours, Junpei.{SAUT}I only need common sense to know{SAUT}that much.",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Boy with beanie",
+    "locuteur_fr": "",
     "en": "She can wield a Persona―maybe she's{SAUT}a new addition to the squad that{SAUT}the Chairman set up?",
     "fr": ""
   },
@@ -92,18 +100,21 @@
   {
     "id": "MSG_015",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Something feels off here. There seems{SAUT}to be an inconsistency in their{SAUT}recognition of one another...",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Quiet girl",
+    "locuteur_fr": "",
     "en": "Um... She's got a SEES armband.{SAUT}Her Evoker seems authentic, too...",
     "fr": ""
   },
   {
     "id": "MSG_017",
     "locuteur": "Aggressive boy",
+    "locuteur_fr": "",
     "en": "What the hell's going on? She doesn't{SAUT}seem like an enemy, but...",
     "fr": ""
   },
@@ -134,6 +145,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Wait a minute, wait a minute! What is{SAUT}happening here?",
     "fr": ""
   },
@@ -152,12 +164,14 @@
   {
     "id": "MSG_025",
     "locuteur": "Somber child",
+    "locuteur_fr": "",
     "en": "Um, I'm sorry...",
     "fr": ""
   },
   {
     "id": "MSG_026",
     "locuteur": "Dog",
+    "locuteur_fr": "",
     "en": "*whine*",
     "fr": ""
   },
@@ -182,12 +196,14 @@
   {
     "id": "MSG_030",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "I'm fairly certain we won't get anywhere{SAUT}discussing all of this here.{PAGE}Why don't we talk things over in{SAUT}the movie theater we've been{SAUT}using as our base of operations?",
     "fr": ""
   },
   {
     "id": "MSG_031",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "I concur.{PAGE}They seem rather exhausted... and I'm{SAUT}starting to get rather hungry.",
     "fr": ""
   },
@@ -218,6 +234,7 @@
   {
     "id": "MSG_036",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Moron, don't say it like that! Now we{SAUT}sound even more suspicious! Act like{SAUT}a gentleman―got it!?",
     "fr": ""
   },
@@ -278,6 +295,7 @@
   {
     "id": "MSG_046",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Looks like things are even more{SAUT}complicated than we first thought.",
     "fr": ""
   },
@@ -296,6 +314,7 @@
   {
     "id": "MSG_050",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "C'mon, why don't we head back and{SAUT}see what they have to say first? There{SAUT}could be some kinda reason for all this...",
     "fr": ""
   },

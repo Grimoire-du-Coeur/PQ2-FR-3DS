@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "All right! We beat him!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "He was awfully quick to reveal himself.{SAUT}I thought he'd try to play dumb.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Normally, that's what they would do.{SAUT}However, this is a special screening.{PAGE}It's essentially a movie, so I imagined{SAUT}the Shadow would follow some sort of{SAUT}rule for how the ending plays out.{PAGE}I surmised that if we found the right{SAUT}one, it would be forced to reveal its{SAUT}true self. I figured it was worth a shot.",
     "fr": ""
   },
@@ -32,6 +35,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yeah, Oracle was amazing too! She{SAUT}remembered all of those testimonies!",
     "fr": ""
   },
@@ -86,12 +90,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Heeey, I don't mean to spoil the fun,{SAUT}but...",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "The hell are you guys talkin' about...?",
     "fr": ""
   },
@@ -116,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "...Hmm. That was quite a show,{SAUT}Detective Prince. Very entertaining.",
     "fr": ""
   }

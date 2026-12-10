@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Hold on―Doe's waiting just beyond{SAUT}here... I'm not sure how I know that,{SAUT}but that's the feeling I'm getting.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "I think Hikari's right. I'm getting a strong{SAUT}reading from there too―now we pretty{SAUT}much know why.",
     "fr": ""
   },

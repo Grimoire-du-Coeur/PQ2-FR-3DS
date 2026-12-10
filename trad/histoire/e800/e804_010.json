@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "For this special screening, all of you will{SAUT}be required to complete a certain{SAUT}mission.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Mission?",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "...Huh? That's all? That sounds easy!",
     "fr": ""
   },
@@ -38,12 +41,14 @@
   {
     "id": "MSG_006",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Come on, you should've seen that{SAUT}coming.",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Dude, does anything faze you? Even just{SAUT}a little?",
     "fr": ""
   },
@@ -68,6 +73,7 @@
   {
     "id": "MSG_011",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "That's...",
     "fr": ""
   },
@@ -116,6 +122,7 @@
   {
     "id": "MSG_019",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "A sweet-toothed girl from the city and{SAUT}a meat-lover from the country...{PAGE}Both so different yet so pretty! I can't{SAUT}bear to choose between them!",
     "fr": ""
   },
@@ -134,6 +141,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "They really are worked up... Guess we{SAUT}should get movin' too.",
     "fr": ""
   }

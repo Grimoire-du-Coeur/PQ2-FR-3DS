@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Tch, they're here!",
     "fr": "Tch, ils sont là !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "It's just like I thought. They seem{SAUT}different from the ones we find in the{SAUT}Palaces.",
     "fr": "C'est bien ce que je pensais. Ils ont{SAUT}l'air différents de ceux qu'on trouve{SAUT}dans les palais."
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Regardless, they're still our enemy.{SAUT}If they stand in our way, they must be{SAUT}defeated!",
     "fr": "Malgré tout, ils restent nos{SAUT}ennemis. S'ils nous barrent{SAUT}la route, il faudra les vaincre !"
   },
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Inari's right.{PAGE}They don't look too strong, so let's{SAUT}charge on through like always!",
     "fr": "Inari a raison.{PAGE}Ils n'ont pas l'air bien forts, alors{SAUT}fonçons dans le tas comme d'hab !"
   }

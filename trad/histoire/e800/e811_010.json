@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Elizabeth",
+    "locuteur_fr": "",
     "en": "Now then, the goal of this special{SAUT}screening is to...{PAGE}Steal the Seidoptera's treasure!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "T-Treasure!?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "I don't think it's the kind of treasure{SAUT}we're familiar with.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Right. This isn't a Palace, so perhaps{SAUT}it's something like gold or silver?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Aw yeah! Now THAT sounds like{SAUT}treasure!",
     "fr": ""
   },
@@ -44,6 +49,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Wait, those things are FOEs, right?{PAGE}If we try to take 'em head-on, we'll{SAUT}probably just end up as dinosaur food.{SAUT}How we supposed to get the treasure?",
     "fr": ""
   },
@@ -56,6 +62,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Huh? How do we get the treasure, then?",
     "fr": ""
   },
@@ -86,6 +93,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Then, we move in and take 'em!{SAUT}Business as usual!",
     "fr": ""
   },
@@ -104,6 +112,7 @@
   {
     "id": "MSG_017",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Whoa, Theodore made this? He's so{SAUT}talented.",
     "fr": ""
   },
@@ -128,6 +137,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Um, I don't know if we can do all that...",
     "fr": ""
   },
@@ -158,6 +168,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oho! Morgana's looking beary{SAUT}motivated!",
     "fr": ""
   },
@@ -176,6 +187,7 @@
   {
     "id": "MSG_029",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Yes. You. Are. C-A-T!",
     "fr": ""
   },
@@ -224,6 +236,7 @@
   {
     "id": "MSG_037",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...I doubt we're capable of that.",
     "fr": ""
   },

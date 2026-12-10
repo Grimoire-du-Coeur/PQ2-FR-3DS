@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "There's a strong reading just beyond{SAUT}that door! Multiple enemies at that...{SAUT}Be extra careful!",
     "fr": ""
   },
@@ -14,12 +15,14 @@
   {
     "id": "MSG_002",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "A bunch of strong enemies, huh?{SAUT}I'm itching for a fight. I can't wait{SAUT}to see what they've got!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Yessir! We have to be totally ready{SAUT}for battle before we do that!",
     "fr": ""
   }

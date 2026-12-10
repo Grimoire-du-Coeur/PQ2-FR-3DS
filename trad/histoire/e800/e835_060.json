@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Looks like we're comin' up on the end,{SAUT}guys!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "About time... So this is our Easter egg,{SAUT}huh!?{PAGE}...Wait, what?",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Ahaha, that's a bit of a letdown, but{SAUT}it's not all bad, right?{PAGE}Trying to find it was kinda fun. It was{SAUT}like a game.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I think, now, I have a better idea of what{SAUT}Easter was like for you, Panther.",
     "fr": ""
   },

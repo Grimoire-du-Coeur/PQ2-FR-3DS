@@ -7,12 +7,14 @@
   {
     "id": "MSG_001",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "The movie... New scenes appeared after{SAUT}everyone showed up...{PAGE}Is it... is it going to keep changing?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "All we can do now is believe in them―{SAUT}and watch what happens.{PAGE}I wonder... What kind of movie will this{SAUT}turn out to be?",
     "fr": ""
   }

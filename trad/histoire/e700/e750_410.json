@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "Hey―ain't that glowing part of the floor{SAUT}one of those switches?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hmm. That should mean there's a wind{SAUT}generator nearby...{PAGE}But there doesn't seem to be anything{SAUT}we can do about it from here.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Actually, I think there might be a way:{SAUT}look just beyond it.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "One of those copyca―mimicking FOEs,{SAUT}huh? I see... Get what he means, Joker?",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Uh, I kinda don't get it at all, eheheh...",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Yeah. We don't have a way to reach{SAUT}the switch that we need to activate.",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Oh, I get it! Then the wind that we need{SAUT}will start blowing!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "If this works as we've planned, we{SAUT}should be able to ride the wind to{SAUT}the other side.{PAGE}There doesn't seem to be any alternative{SAUT}solution, so let's give this a try.",
     "fr": ""
   }

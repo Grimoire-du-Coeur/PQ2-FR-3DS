@@ -2,24 +2,28 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Aha! So this is where you went!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "You can't escape us now. Are you ready{SAUT}to get wrung out!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "Wait!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Hikari? What's wrong!?",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_006",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Huh? But, that's dangerous!",
     "fr": ""
   },
@@ -62,12 +67,14 @@
   {
     "id": "MSG_012",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "WHAT!?",
     "fr": ""
   },
   {
     "id": "MSG_013",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Kanji-kun, shh! Let's just watch what{SAUT}happens, okay?",
     "fr": ""
   },
@@ -80,6 +87,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Doe",
+    "locuteur_fr": "",
     "en": "I have always watched you. Always{SAUT}and always.",
     "fr": ""
   },
@@ -152,12 +160,14 @@
   {
     "id": "MSG_028",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That's right, you're not alone. There's{SAUT}no need to suffer all by yourself.",
     "fr": ""
   },
   {
     "id": "MSG_029",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, don't forget about us!",
     "fr": ""
   },
@@ -176,6 +186,7 @@
   {
     "id": "MSG_032",
     "locuteur": "P3 Hero",
+    "locuteur_fr": "",
     "en": "What the―!?",
     "fr": ""
   }

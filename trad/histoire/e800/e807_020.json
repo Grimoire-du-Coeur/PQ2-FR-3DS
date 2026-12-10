@@ -2,42 +2,49 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "*sniff* *sniff*{PAGE}Yes... That's it! The smell of juicy meat!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Hmm, yes. I, too, am picking up the{SAUT}faint aroma of meat from the south...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Huh? I can't smell a damn thing.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Don't worry, you're fine. They've just{SAUT}got a freakish sense of smell.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Hrm, hrm... I can smell it too! The sweet,{SAUT}sweet smell of cooked beef!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Huh? I thought that FOE was holding{SAUT}chicken, not beef.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Well, chicken or beef, I'm definitely{SAUT}picking up an FOE to the south.",
     "fr": ""
   },
@@ -50,18 +57,21 @@
   {
     "id": "MSG_008",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Hold on, guys! I'm sensing a bunch of{SAUT}treasure boxes up north!",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "T-Treasure!?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Oh, that's right. In special screenings,{SAUT}not only is the area of activity different,{SAUT}but the layout is too, isn't that right?{PAGE}I guess that also applies to the treasure{SAUT}boxes this time around.",
     "fr": ""
   },

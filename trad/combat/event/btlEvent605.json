@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "New enemies... They have a rather{SAUT}interesting shape to them.",
     "fr": "De nouveaux ennemis... Ils arborent{SAUT}une silhouette plutôt singulière."
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, I'm sure it'll be a breeze if we{SAUT}figure out their weaknesses, yeah?",
     "fr": "Bah, je suis sûr que ce sera du gâteau{SAUT}si on trouve leur point faible,{SAUT}pas vrai ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Actually... these guys are more{SAUT}aggressive than the ones from before.{SAUT}Be careful, everyone!",
     "fr": "En fait... ces types sont plus{SAUT}agressifs que ceux de tout à l'heure.{SAUT}Faites gaffe, tout le monde !"
   },

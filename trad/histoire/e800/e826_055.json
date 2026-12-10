@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Whew, we made it...",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Heh, tired already? Some number-one{SAUT}mascot you are.",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Woof! Woof!",
     "fr": ""
   },
@@ -26,12 +29,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Good work, guys! Make sure you give{SAUT}yourselves a rest before getting back on{SAUT}track!",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Honestly, I'm kinda surprised we got{SAUT}through. It definitely made the trip{SAUT}shorter, though!",
     "fr": ""
   },
@@ -86,18 +91,21 @@
   {
     "id": "MSG_014",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Okay, on to the grand prize.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Any idea of what that might be?{PAGE}None of what we've found so far has{SAUT}been particularly beautiful or alluring.",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "It's gonna be something a girl would{SAUT}like, right? I'll bet it's...",
     "fr": ""
   },
@@ -164,6 +172,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Aigis",
+    "locuteur_fr": "",
     "en": "He said if you do that again, you{SAUT}will be escorted off the premises.",
     "fr": ""
   },

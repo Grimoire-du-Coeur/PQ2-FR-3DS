@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Well, it's time for us to get back into{SAUT}the action. Add us into the front line{SAUT}when you'd like to change up the party.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "I apologize for the trouble we've caused.{SAUT}We'll continue to do our best from here{SAUT}on out.",
     "fr": ""
   },

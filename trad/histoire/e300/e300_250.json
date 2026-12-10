@@ -2,36 +2,42 @@
   {
     "id": "MSG_000",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoaaaaaa! This... This is amazing!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "Could this be a facility used by humans{SAUT}in the past?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Most likely...{PAGE}Though now, it seems to be used by{SAUT}the robots to create more robots.",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Wowww... This is seriously just like{SAUT}a sci-fi movie!",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "There's nothing \"like\" about it. We're{SAUT}literally inside a sci-fi movie.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Huh, sci-fi... Which ones are those{SAUT}again?",
     "fr": ""
   },
@@ -44,6 +50,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Oho... So, are ice creams and juices{SAUT}sold in sci-fi worlds too?",
     "fr": ""
   },
@@ -56,12 +63,14 @@
   {
     "id": "MSG_009",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, do you think Yosuke could actually{SAUT}be the sassy type?",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Now that you mention it, he's always{SAUT}talking back like his life depends on it...",
     "fr": ""
   },
@@ -98,6 +107,7 @@
   {
     "id": "MSG_016",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "But, it really is thanks to Yosuke that{SAUT}the Investigation Team's conversations{SAUT}can carry on as well as they do.",
     "fr": ""
   },
@@ -110,12 +120,14 @@
   {
     "id": "MSG_018",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "When you get a big group of people{SAUT}together, it's only natural that trouble{SAUT}comes too. It's all up to personalities.",
     "fr": ""
   },
   {
     "id": "MSG_019",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "The members of SEES are quite full of{SAUT}personality as well...",
     "fr": ""
   },
@@ -128,6 +140,7 @@
   {
     "id": "MSG_021",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Indeed. The Persona-users we've{SAUT}encountered are all highly fascinating{SAUT}and brimming with personality.{PAGE}It's made me realize just how ordinary{SAUT}I am.",
     "fr": ""
   },
@@ -140,12 +153,14 @@
   {
     "id": "MSG_023",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Are you kidding me!?",
     "fr": ""
   },
   {
     "id": "MSG_024",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "You're definitely not ordinary, Fox. If{SAUT}anything, you're... exceedingly unique.",
     "fr": ""
   },
@@ -158,6 +173,7 @@
   {
     "id": "MSG_026",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "So you didn't have a clue, huh? Well,{SAUT}I guess that's just how it is for unique{SAUT}people...",
     "fr": ""
   },
@@ -206,12 +222,14 @@
   {
     "id": "MSG_034",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "Well, that's all well and good, but that{SAUT}kind of individuality isn't something{SAUT}they praise in this world, right?",
     "fr": ""
   },
   {
     "id": "MSG_035",
     "locuteur": "Ribbon",
+    "locuteur_fr": "",
     "en": "CORRECT. INDIVIDUALITY IS AN{SAUT}ERROR. DIFFERING FROM OTHERS{SAUT}IS SUBOPTIMAL.{PAGE}IF THE POPULATION ATTAINED{SAUT}INDIVIDUALITY, THIS WORLD'S{SAUT}HARMONY WOULD BE DISRUPTED...{PAGE}AND ITS MANAGEMENT WOULD GROW{SAUT}TOO COSTLY. INDIVIDUALITY IS AN{SAUT}EVIL―THIS IS OUR PROGRAMMING.",
     "fr": ""
   },
@@ -236,6 +254,7 @@
   {
     "id": "MSG_039",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "I certainly agree... Plus, a homogenized{SAUT}world would be far too bland, and any{SAUT}harmony in it would be artificial.",
     "fr": ""
   },
@@ -284,12 +303,14 @@
   {
     "id": "MSG_047",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf!",
     "fr": ""
   },
   {
     "id": "MSG_048",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Well then, let's push forward! This is{SAUT}the enemy's stronghold, so don't let{SAUT}your guard down!",
     "fr": ""
   }

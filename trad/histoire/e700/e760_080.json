@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Man, what a sight... There're robots{SAUT}everywhere you look.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Hey, that reminds me. Everyone here's{SAUT}from a different time, right?{PAGE}Then, does that mean there's a chance{SAUT}that future Japan looks just like this?",
     "fr": ""
   },
@@ -26,12 +28,14 @@
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Of course not.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Considering they know who Rise is,{SAUT}wouldn't that mean that our times{SAUT}aren't that far apart?",
     "fr": ""
   },
@@ -44,6 +48,7 @@
   {
     "id": "MSG_007",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "Well, if it's mystery you want, I think{SAUT}Aigis's existence is pretty fascinating.",
     "fr": ""
   },
@@ -56,6 +61,7 @@
   {
     "id": "MSG_009",
     "locuteur": "Ken",
+    "locuteur_fr": "",
     "en": "I get that!",
     "fr": ""
   },
@@ -68,12 +74,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Oh, I can understand that as well.{SAUT}I'm... well... somewhat interested in{SAUT}machinery...",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Ooh, everyone's interests may differ a{SAUT}little, but it sounds like you're all pretty{SAUT}passionate.",
     "fr": ""
   },

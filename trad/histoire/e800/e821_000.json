@@ -2,6 +2,7 @@
   {
     "id": "MSG_000",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Ngh...{PAGE}At this rate... I'm going to collapse...",
     "fr": ""
   },
@@ -26,6 +27,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "What's wrong, Fox? You feelin' sick or{SAUT}something?",
     "fr": ""
   },
@@ -92,6 +94,7 @@
   {
     "id": "MSG_015",
     "locuteur": "Shinjiro",
+    "locuteur_fr": "",
     "en": "...So, you want me to make you{SAUT}somethin'?",
     "fr": ""
   },

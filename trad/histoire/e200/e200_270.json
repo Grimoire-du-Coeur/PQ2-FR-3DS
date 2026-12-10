@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "Let's see―the reading was coming from{SAUT}up ahead, right?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yukiko",
+    "locuteur_fr": "",
     "en": "Mmhm. If we don't hurry, that herbivore{SAUT}might get eaten...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Distant voice",
+    "locuteur_fr": "",
     "en": "Waaaah!?",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "Wh-What was that!? It sounded like{SAUT}someone getting squashed... Oh no,{SAUT}don't tell me...",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "H-Hey, cut it out! I mean―did ghosts{SAUT}even exist in prehistoric times?",
     "fr": ""
   },
@@ -74,18 +79,21 @@
   {
     "id": "MSG_010",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Whoa, Teddie's gonna go feral on 'em!{SAUT}Sic 'em, Teddie!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "No, that voice was definitely―",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Panicked voice",
+    "locuteur_fr": "",
     "en": "Aaaaagh! Get awaaaay!",
     "fr": ""
   },
@@ -98,6 +106,7 @@
   {
     "id": "MSG_014",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "We've finally located Yosuke-senpai!{SAUT}Looks like he's on the other side of{SAUT}those trees!",
     "fr": ""
   },
@@ -110,6 +119,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Awesome! Now that we've found him,{SAUT}let's hurry and―",
     "fr": ""
   },
@@ -122,6 +132,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "B-But...",
     "fr": ""
   },
@@ -146,6 +157,7 @@
   {
     "id": "MSG_022",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "If we don't hurry, he'll be in real trouble.{SAUT}Let's go!",
     "fr": ""
   }

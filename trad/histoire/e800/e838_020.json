@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "So, Kanji. I hear you want training{SAUT}too? You want to break your limits?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Kanji",
+    "locuteur_fr": "",
     "en": "Uh... I wanna break SOMEthin',{SAUT}I guess.",
     "fr": ""
   },
@@ -20,6 +22,7 @@
   {
     "id": "MSG_003",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "At least let us walk! And what do you{SAUT}mean by \"first\"!?",
     "fr": ""
   },

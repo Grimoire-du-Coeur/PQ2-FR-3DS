@@ -2,12 +2,14 @@
   {
     "id": "MSG_000",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "Huh... Yeah, I can feel some good{SAUT}pathos in that. Not bad.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Nyeheheh... I know, right?",
     "fr": ""
   },

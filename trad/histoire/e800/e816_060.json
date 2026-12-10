@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "There's the container!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "Now to look for that \"Next-Gen{SAUT}Mechanism\"!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Koromaru",
+    "locuteur_fr": "",
     "en": "Arf, arf!",
     "fr": ""
   },
@@ -25,18 +28,21 @@
   {
     "id": "MSG_004",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Sheesh, nothin' but dust and mold... and{SAUT}now we're covered in it.",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "It seems the container's been left{SAUT}like this for some time.",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Well, we pulled everything out, but it{SAUT}looks like it's all just a buncha crap.",
     "fr": ""
   },
@@ -79,6 +85,7 @@
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Aw, man... They're gonna be a while.",
     "fr": ""
   },
@@ -103,12 +110,14 @@
   {
     "id": "MSG_017",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Aw, that's not fair... I want to see it too!",
     "fr": ""
   },
   {
     "id": "MSG_018",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "C'mon, the techie here wants a turn. We{SAUT}can't leave her out of it.{PAGE}Hey, you mecha nerds, come back here{SAUT}when you're done.",
     "fr": ""
   },

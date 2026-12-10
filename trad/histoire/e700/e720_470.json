@@ -2,24 +2,28 @@
   {
     "id": "MSG_000",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "Hey, where are you going? We need to{SAUT}go get some meat from the freezer{SAUT}container.",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "Yeah, we better get over there! It'd be{SAUT}just awful if someone swiped it before{SAUT}we could!{PAGE}After all, it's the law of the jungle out{SAUT}here―first come, first serve! The moment{SAUT}we turn our backs, it's goodbye, meat!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Uh, you're probably the only one in this{SAUT}whole movie who's that obsessed with{SAUT}meat...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "When will we be able to sample this{SAUT}meat we speak of? My stomach won't{SAUT}stop growling.",
     "fr": ""
   },
@@ -32,6 +36,7 @@
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
+    "locuteur_fr": "",
     "en": "Looks like we shouldn't get sidetracked―{SAUT}let's head straight to that freezer{SAUT}container.",
     "fr": ""
   },
@@ -44,12 +49,14 @@
   {
     "id": "MSG_007",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "Hold on. Let's take this opportunity to{SAUT}look for a place to cook the meat.",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Yeah, we need a spot with a water{SAUT}source nearby for cooking. Lead{SAUT}the way, Joker!",
     "fr": ""
   },

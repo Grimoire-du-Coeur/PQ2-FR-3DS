@@ -2,30 +2,35 @@
   {
     "id": "MSG_000",
     "locuteur": "Chie",
+    "locuteur_fr": "",
     "en": "All right! There really are more{SAUT}Treasure Spots out here!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Nyeheheh... No matter how many{SAUT}times I find treasure, I still get that{SAUT}rush...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "That takes care of the first one.{SAUT}Two places left, guys!",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Mitsuru",
+    "locuteur_fr": "",
     "en": "Good. On to the next warp point.{SAUT}We should find more treasure there.",
     "fr": ""
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "It's a rather large area, so maybe we{SAUT}should mark where we've been to.",
     "fr": ""
   },

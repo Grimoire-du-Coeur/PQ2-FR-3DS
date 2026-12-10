@@ -2,18 +2,21 @@
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yo, Hikari? Why're you just spacin' out{SAUT}right there?",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "I was just... turning over something in{SAUT}my mind...",
     "fr": ""
   },
   {
     "id": "MSG_003",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Yeah? What's that?",
     "fr": ""
   },
@@ -56,12 +59,14 @@
   {
     "id": "MSG_010",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Don't get so down on Hikari-chan; she just{SAUT}didn't want to be a burden. But she doesn't{SAUT}know this stuff is easy for us!",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Yukari",
+    "locuteur_fr": "",
     "en": "How do you know?",
     "fr": ""
   },
@@ -86,12 +91,14 @@
   {
     "id": "MSG_015",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Give it a rest. And don't forget that the{SAUT}Investigation Team is here, too! Right,{SAUT}partner?",
     "fr": ""
   },
   {
     "id": "MSG_016",
     "locuteur": "P4 Hero",
+    "locuteur_fr": "",
     "en": "That's right. We're the ones Hikari can{SAUT}really rely on.",
     "fr": ""
   },
@@ -104,6 +111,7 @@
   {
     "id": "MSG_018",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Mm-hm. We can get it done in no time.",
     "fr": ""
   },

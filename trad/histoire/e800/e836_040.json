@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Rise",
+    "locuteur_fr": "",
     "en": "Good job, guys! That's the second one!{PAGE}Just one more to go! You've got this!",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "You know now that I think about it,{SAUT}the navigators are amazing.{PAGE}It's not just about scanning enemies.{SAUT}They have to keep track of all our{SAUT}health, our positions, our powers...",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Yosuke",
+    "locuteur_fr": "",
     "en": "Yeah. Without the navigation, we'd be{SAUT}screwed... Guess we'd better be{SAUT}thankful.",
     "fr": ""
   },
@@ -26,6 +29,7 @@
   {
     "id": "MSG_004",
     "locuteur": "Naoto",
+    "locuteur_fr": "",
     "en": "Is that... navigating? I feel like{SAUT}advice should be more...",
     "fr": ""
   },
@@ -56,24 +60,28 @@
   {
     "id": "MSG_009",
     "locuteur": "Teddie",
+    "locuteur_fr": "",
     "en": "That's not all! Like Sensei said,{SAUT}they're all special in their own way!{PAGE}Fuu-chan is so kind and polite!{SAUT}It makes my bear heart go all{SAUT}fluttery...{PAGE}But Oracle is always pumped up!{SAUT}I'm always hyped when she's around.",
     "fr": ""
   },
   {
     "id": "MSG_010",
     "locuteur": "Junpei",
+    "locuteur_fr": "",
     "en": "Yeah, I know what you mean... Still,{SAUT}out of all of them, Risette's probably{SAUT}the biggest surprise.",
     "fr": ""
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Yeah. We've got an idol backing us up!{SAUT}We're totally like VIPs over here!",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "Oh yeah? Well as long as you two{SAUT}have your idols, I guess you don't{SAUT}need my help, huh?",
     "fr": ""
   },
@@ -86,12 +94,14 @@
   {
     "id": "MSG_014",
     "locuteur": "Akihiko",
+    "locuteur_fr": "",
     "en": "It's thanks to our navigators that{SAUT}we can fight as hard as we do.{PAGE}As long as we keep moving forward,{SAUT}we should remember that we{SAUT}couldn't do without them.",
     "fr": ""
   },
   {
     "id": "MSG_015",
     "locuteur": "Fuuka",
+    "locuteur_fr": "",
     "en": "Oh no, I-I think that's a little much...",
     "fr": ""
   },

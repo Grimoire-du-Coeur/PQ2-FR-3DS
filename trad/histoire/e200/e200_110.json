@@ -2,18 +2,21 @@
   {
     "id": "MSG_000",
     "locuteur": "Morgana",
+    "locuteur_fr": "",
     "en": "Whew... We made it back safe!{SAUT}Is everyone still with us?",
     "fr": ""
   },
   {
     "id": "MSG_001",
     "locuteur": "Energetic girl",
+    "locuteur_fr": "",
     "en": "Whoa, daaaamn! This really, seriously{SAUT}is a movie theater!",
     "fr": ""
   },
   {
     "id": "MSG_002",
     "locuteur": "Reserved girl",
+    "locuteur_fr": "",
     "en": "This is unbelievable... Where'd{SAUT}the forest go? The island?{SAUT}The ammonites!?",
     "fr": ""
   },
@@ -26,36 +29,42 @@
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
+    "locuteur_fr": "",
     "en": "W-Whoaaa... More Persona-users...{SAUT}Our lineup's expanding so fast...{SAUT}Like dried seaweed in soup...",
     "fr": ""
   },
   {
     "id": "MSG_005",
     "locuteur": "Intelligent-looking boy",
+    "locuteur_fr": "",
     "en": "Um... May I ask something? When did{SAUT}you change into those clothes!?",
     "fr": ""
   },
   {
     "id": "MSG_006",
     "locuteur": "Person in bear costume",
+    "locuteur_fr": "",
     "en": "Whoaaaaa! You're like super-duper-{SAUT}surprising illusionists!",
     "fr": ""
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
+    "locuteur_fr": "",
     "en": "Ohhh, this... It's a long story. We'll get{SAUT}into that later.{PAGE}You got someone with you who's{SAUT}really sick, right?",
     "fr": ""
   },
   {
     "id": "MSG_008",
     "locuteur": "Composed boy",
+    "locuteur_fr": "",
     "en": "Yeah. Is there a place where she{SAUT}can rest?",
     "fr": ""
   },
   {
     "id": "MSG_009",
     "locuteur": "Hikari",
+    "locuteur_fr": "",
     "en": "...Is she okay?",
     "fr": ""
   },
@@ -68,12 +77,14 @@
   {
     "id": "MSG_011",
     "locuteur": "Makoto",
+    "locuteur_fr": "",
     "en": "She's Hikari-chan.{PAGE}She seems to have been trapped in this{SAUT}world just like we were.{PAGE}And this over here is...",
     "fr": ""
   },
   {
     "id": "MSG_012",
     "locuteur": "Nagi",
+    "locuteur_fr": "",
     "en": "It's nice to make your acquaintance.{SAUT}I am the curator of this movie theater.{SAUT}Please call me Nagi.{PAGE}We've seen the circumstances that led{SAUT}up to now. Your associate requires{SAUT}immediate treatment.",
     "fr": ""
   },
@@ -98,6 +109,7 @@
   {
     "id": "MSG_016",
     "locuteur": "Menacing-looking boy",
+    "locuteur_fr": "",
     "en": "Dude, you guys are nice, even{SAUT}though we just met'n'all...",
     "fr": ""
   },
@@ -110,6 +122,7 @@
   {
     "id": "MSG_018",
     "locuteur": "P3 Fem Protag",
+    "locuteur_fr": "",
     "en": "I've only known everyone for a short{SAUT}while, but they're all really reliable{SAUT}people.{PAGE}Plus, it's only natural to help each{SAUT}other out―especially at a time{SAUT}like this.",
     "fr": ""
   },
@@ -122,6 +135,7 @@
   {
     "id": "MSG_020",
     "locuteur": "Woman in blue",
+    "locuteur_fr": "",
     "en": "However, if she's been afflicted with{SAUT}poison, she'll require a specific{SAUT}antidote.{PAGE}We'll do all we can to help. Won't you{SAUT}carry her over here?",
     "fr": ""
   },
@@ -146,6 +160,7 @@
   {
     "id": "MSG_024",
     "locuteur": "Girl in a punk outfit",
+    "locuteur_fr": "",
     "en": "...Me too.",
     "fr": ""
   },
@@ -164,6 +179,7 @@
   {
     "id": "MSG_027",
     "locuteur": "Ann",
+    "locuteur_fr": "",
     "en": "No way! Even more people!?{PAGE}I mean, who's that? Do you know her,{SAUT}{f 6 1 30 0 0 0}?",
     "fr": ""
   },
@@ -176,12 +192,14 @@
   {
     "id": "MSG_029",
     "locuteur": "Haru",
+    "locuteur_fr": "",
     "en": "Really? You have quite the large circle{SAUT}of acquaintances.",
     "fr": ""
   },
   {
     "id": "MSG_030",
     "locuteur": "Yusuke",
+    "locuteur_fr": "",
     "en": "...Although, isn't he just referring to that{SAUT}woman in blue we met earlier?",
     "fr": ""
   },
@@ -224,12 +242,14 @@
   {
     "id": "MSG_037",
     "locuteur": "Margaret",
+    "locuteur_fr": "",
     "en": "Introduce yourself.",
     "fr": ""
   },
   {
     "id": "MSG_038",
     "locuteur": "Marie",
+    "locuteur_fr": "",
     "en": "...I'm Marie.",
     "fr": ""
   },
