@@ -1,19 +1,19 @@
 [
   {
     "id": "MSG_000",
-    "locuteur": "Dinosaure avec un casque",
+    "locuteur": "Dinosaur with headphones",
     "en": "Oh crap... What am I gonna do?{SAUT}I fell behind...",
-    "fr": "Oh merde... Qu'est-ce que je{SAUT}vais faire ? J'ai l'impression{SAUT}d'être à la ramasse..."
+    "fr": "Oh merde... Qu'est-ce que je{SAUT}vais faire ? Je suis à la traîne..."
   },
   {
     "id": "MSG_001",
-    "locuteur": "Héros de P4",
+    "locuteur": "P4 Hero",
     "en": "Just stay put and leave this to us!",
     "fr": "Reste où tu es, on s'en occupe !"
   },
   {
     "id": "MSG_002",
-    "locuteur": "Dinosaure avec un casque",
+    "locuteur": "Dinosaur with headphones",
     "en": "What the―Who are you guys!?",
     "fr": "Qu'est-ce que... Vous êtes{SAUT}qui, vous !?"
   },
@@ -21,12 +21,12 @@
     "id": "MSG_003",
     "locuteur": "Naoto",
     "en": "No time to explain. Please, stay back!",
-    "fr": "Pas le temps d'expliquer. s'il te{SAUT}plaît, reste en arrière !"
+    "fr": "Pas le temps d'expliquer. S'il te{SAUT}plaît, reste en arrière !"
   },
   {
     "id": "MSG_004",
     "locuteur": "Yusuke",
     "en": "Defeating the enemy before us is all{SAUT}that matters right now. Let's go!",
-    "fr": "Vaincre l'ennemi qui se dresse devant{SAUT}nous est tout ce qui imoprte à{SAUT}présent. En avant !"
+    "fr": "Vaincre l'ennemi qui se dresse devant{SAUT}nous est tout ce qui importe à{SAUT}présent. En avant !"
   }
 ]
