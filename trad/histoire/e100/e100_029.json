@@ -2,31 +2,31 @@
   {
     "id": "MSG_000",
     "en": "The projection room...",
-    "fr": ""
+    "fr": "La cabine de projection..."
   },
   {
     "id": "MSG_001",
     "locuteur": "Ryuji",
     "en": "Whoa, I've never been in a projection{SAUT}room before. Is this huge thing{SAUT}the projector?",
-    "fr": ""
+    "fr": "Whoa, j'avais jamais mis les pieds dans{SAUT}une cabine de projection. C'est ce gros{SAUT}truc, le projecteur ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Futaba",
     "en": "Hey, don't go messing with that!{SAUT}Complex devices like projectors{SAUT}are delicate.",
-    "fr": ""
+    "fr": "Hé, pas touche !{SAUT}Les appareils complexes comme les{SAUT}projecteurs sont délicats."
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
     "en": "Wha―Whoooaaah! What's that!?",
-    "fr": ""
+    "fr": "Wha-Whoooaah ! C'est quoi ça !?"
   },
   {
     "id": "MSG_005",
     "locuteur": "Akechi",
     "en": "Is it a Shadow!?",
-    "fr": ""
+    "fr": "Est-ce que c'est une Ombre !?"
   },
   {
     "id": "MSG_007",
