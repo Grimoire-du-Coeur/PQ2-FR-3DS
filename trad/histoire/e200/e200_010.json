@@ -7,7 +7,7 @@
   {
     "id": "MSG_000_1",
     "en": "There exists a theme park of living dinosaurs,{SAUT}revived through genetic manipulation.",
-    "fr": "Il existe un parc peuplé de dinosaures vivants,{SAUT}ressuscités grâce à des manipulations génétiques."
+    "fr": "Il existe un parc de dinosaures vivants,{SAUT}ressuscités par manipulation génétique."
   },
   {
     "id": "MSG_001",
@@ -32,7 +32,7 @@
   {
     "id": "MSG_004",
     "en": "Meanwhile, the herbivores struggled{SAUT}to survive in this harsh world.",
-    "fr": "Pedant ce temps, les herbivores luttaient{SAUT} pour survivre dans ce monde hostile."
+    "fr": "Pendant ce temps, les herbivores luttaient{SAUT}pour survivre dans ce monde hostile."
   },
   {
     "id": "MSG_005",
@@ -42,7 +42,7 @@
   {
     "id": "MSG_006",
     "en": "At this time, an evil rises from within the ranks:{SAUT}one that can't take a hint and fall in line!",
-    "fr": "En ce moment, un mal surgit des rangs : une qui ne{SAUT}sait pas capter le message et filer droit !"
+    "fr": "C'est alors qu'un mal surgit du troupeau :{SAUT}une forte tête qui refuse de marcher au pas !"
   },
   {
     "id": "MSG_007",
@@ -52,7 +52,7 @@
   {
     "id": "MSG_008",
     "en": "Numbers don't lie! The majority rules!",
-    "fr": "Les chiffres ne mentent pas !{SAUT} La majorité l'emporte !"
+    "fr": "Les chiffres ne mentent pas !{SAUT}La majorité l'emporte !"
   },
   {
     "id": "MSG_008_1",
