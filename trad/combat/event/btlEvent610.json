@@ -4,68 +4,68 @@
     "locuteur": "P3 Fem Protag",
     "locuteur_fr": "",
     "en": "Hey, are you guys alright!?",
-    "fr": ""
+    "fr": "Hé, ça va, tout le monde !?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Yosuke",
     "locuteur_fr": "",
     "en": "We'll take care of this!",
-    "fr": ""
+    "fr": "On va s'en occuper !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Aggressive boy",
     "locuteur_fr": "",
     "en": "Who're you!?",
-    "fr": ""
+    "fr": "Qui êtes-vous !?"
   },
   {
     "id": "MSG_003",
     "locuteur": "Dog",
     "locuteur_fr": "",
     "en": "Bark bark!",
-    "fr": ""
+    "fr": "Ouaf ouaf !"
   },
   {
     "id": "MSG_004",
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Go ahead and retreat out of harm's way!",
-    "fr": ""
+    "fr": "Allez-y, mettez vous à l'abri !"
   },
   {
     "id": "MSG_005",
     "locuteur": "Spirited girl",
     "locuteur_fr": "",
     "en": "Wha―!? What's with this army{SAUT}of masked people!?",
-    "fr": ""
+    "fr": "Qu-quoi !? C'est quoi cette{SAUT}armée de gens masqués !?"
   },
   {
     "id": "MSG_006",
     "locuteur": "Boy with baseball cap",
     "locuteur_fr": "",
     "en": "How should I know!?",
-    "fr": ""
+    "fr": "Qu'est-ce que j'en sais !?"
   },
   {
     "id": "MSG_007",
     "locuteur": "P3 Fem Protag",
     "en": "Don't worry, they're Persona-users too!{SAUT}They're on our side!",
-    "fr": ""
+    "fr": "Ne vous inquiétez pas, ce sont aussi{SAUT}des utilisateurs de Persona ! Ils{SAUT}sont de notre côté !"
   },
   {
     "id": "MSG_008",
     "locuteur": "Somber child",
     "locuteur_fr": "",
     "en": "Huh...?",
-    "fr": ""
+    "fr": "Hein... ?"
   },
   {
     "id": "MSG_009",
     "locuteur": "Well-dressed girl",
     "locuteur_fr": "",
     "en": "Personas!?",
-    "fr": ""
+    "fr": "Des Personae !?"
   }
 ]
