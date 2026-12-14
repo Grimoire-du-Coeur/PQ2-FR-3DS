@@ -30,7 +30,7 @@ remplace son texte lisible par le français, réécrit le script, puis patche
 | `python outils/memoire.py` | mémoire de traduction : entrées couvertes par propagation, répliques traduites de plusieurs façons |
 | `python outils/mesurer.py IMAGE` | régénère `police/largeurs.json` |
 | `python outils/importer.py IMAGE DOSSIER --table TABLE` | importe des fichiers traduits avec PersonaEditor |
-| `python -m pytest tests` | tests, sur des données fabriquées (aucun fichier du jeu) |
+| `python -m pip install -r requirements-dev.txt` puis `python -m pytest tests` | tests, sur des données fabriquées (aucun fichier du jeu) ; pytest est la seule dépendance, épinglée dans `requirements-dev.txt` |
 
 `aller_retour.py` est le garde-fou de tout l'outillage : sur le jeu
 complet, 1 776 scripts, 36 500 messages et 43 338 pages ressortent

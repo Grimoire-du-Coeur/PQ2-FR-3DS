@@ -1,5 +1,6 @@
 """Configuration commune des tests.
 
+    python -m pip install -r requirements-dev.txt
     python -m pytest tests
 
 Les outils vivent à plat dans outils/ et s'importent entre eux par leur nom

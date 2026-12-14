@@ -1,0 +1,4 @@
+# Dépendances de développement : uniquement pour lancer les tests.
+# Les outils eux-mêmes n'utilisent que la bibliothèque standard.
+#     python -m pip install -r requirements-dev.txt
+pytest==9.2.0

@@ -22,9 +22,9 @@ jobs:
   preparer:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: '3.12'
 
@@ -48,7 +48,7 @@ jobs:
           sha256sum "dist/$nom.zip" > "dist/$nom.zip.sha256"
 
       - name: Ouvrir la version en brouillon
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # v3.0.6
         with:
           draft: true
           name: ${{ github.ref_name }}
