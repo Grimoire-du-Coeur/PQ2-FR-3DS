@@ -4,20 +4,20 @@
     "locuteur": "Mass-produced robot",
     "locuteur_fr": "",
     "en": "SUSPICIOUS INDIVIDUALS DETECTED!{SAUT}SUSPICIOUS INDIVIDUALS DETECTED!",
-    "fr": ""
+    "fr": "INDIVIDUS SUSPECTS DÉTECTÉS !{SAUT}INDIVIDUS SUSPECTS DÉTECTÉS !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Akihiko",
     "locuteur_fr": "",
     "en": "We may be competing here, but you'd{SAUT}better not let your guard down, Shinji!",
-    "fr": ""
+    "fr": "On est peut-être en compétition ici,{SAUT}mais t'as intérêt à pas baisser ta{SAUT}garde, Shinji !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Shinjiro",
     "locuteur_fr": "",
     "en": "Ha, who do you think you're talkin' to?{SAUT}Let's hurry up and trash these things!",
-    "fr": ""
+    "fr": "Ah, à qui tu crois que tu parles ?{SAUT}Dépêchons-nous de démolir ces trucs !"
   }
 ]
