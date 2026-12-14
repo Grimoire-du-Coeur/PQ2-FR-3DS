@@ -38,6 +38,38 @@ identiques. Deux scripts (`btlEvent614.bf`, `e813_040.bf`) ont un message
 déclaré deux fois et un ancien message devenu inaccessible : ils ressortent
 « équivalents » (mêmes messages, sans les octets morts).
 
+### Quand le suivi se met à jour
+
+Le workflow Suivi (`.github/workflows/suivi.yml`) republie la branche
+`suivi` (`SUIVI.md`, badges, carte) sur quatre déclencheurs :
+
+- un push sur `main` qui touche `trad/`, `outils/stats.py`,
+  `outils/memoire.py` ou le fichier du workflow ;
+- la fin de chaque exécution de « Valider » (`workflow_run`), soit quelques
+  minutes après l'ouverture, la mise à jour ou la réouverture d'une PR, et
+  après chaque fusion ;
+- chaque jour à 05 h 23 UTC ;
+- à la main (« Run workflow »).
+
+`pull_request_target` n'est pas utilisé : GitHub le bloque par défaut sur les
+dépôts publics, et les exécutions finissaient en `startup_failure`.
+
+Règle de sécurité : le job exécute la copie de `main` du fichier avec un
+jeton en écriture. Il ne récupère jamais le code d'une PR (checkout de
+`main`, jamais `head_sha` ni `head_branch`), ne lit rien de l'événement et
+relance la liste des PR avec `gh`. Toute valeur de l'événement ajoutée un jour
+passe par `env:` et des variables shell entre guillemets.
+
+Limites :
+
+- une PR fermée sans fusion, ou un brouillon passé en « prêt », n'est vu
+  qu'au déclencheur suivant (au pire, l'exécution quotidienne) ;
+- le nom `Valider` est partagé entre `valider.yml` et `suivi.yml` ;
+  `tests/test_workflows.py` veille à ce qu'ils restent d'accord ;
+- `workflow_run` n'utilise que le fichier de workflow de la branche par
+  défaut : une modification de ce déclencheur ne s'observe qu'après la
+  fusion.
+
 ## Le CPK
 
 Archive CRI : en-tête et TOC au format @UTF (gros-boutiste, colonnes typées,

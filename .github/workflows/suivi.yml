@@ -5,13 +5,30 @@
 # obligatoires) : aucun robot n'y écrit. La branche « suivi » est refaite de
 # zéro à chaque fois, en un seul commit, pour rester légère.
 #
-# Il tourne aussi quand une Pull Request s'ouvre, bouge ou se ferme : une
-# proposition ouverte doit apparaître en « en cours » TOUT DE SUITE, sinon
-# deux personnes prennent le même dossier dans la journée. Il utilise
-# `pull_request_target` (et non `pull_request`) parce qu'une proposition
-# venue d'un fork n'aurait qu'un jeton en lecture seule ; en contrepartie, ce
-# déclencheur s'exécute avec les droits du dépôt : on ne récupère donc JAMAIS
-# le code de la proposition — checkout explicite de main, et rien d'autre.
+# Il tourne aussi dès qu'une Pull Request s'ouvre ou bouge : une proposition
+# ouverte doit apparaître en « en cours » sans attendre, sinon deux personnes
+# prennent le même dossier dans la journée. Il ne s'accroche pas directement
+# à la Pull Request : GitHub bloque `pull_request_target` sur les dépôts
+# publics (le workflow ne démarrait plus du tout), et `pull_request` ne donne
+# qu'un jeton en lecture seule aux propositions venues d'un fork. Il se
+# déclenche donc par `workflow_run`, quand le workflow « Valider » (qui, lui,
+# tourne sur chaque proposition) se termine, qu'il ait réussi ou non.
+#
+# Sécurité : `workflow_run` exécute CE fichier tel qu'il est sur main, avec
+# un jeton en écriture. On ne récupère donc JAMAIS le code de la proposition
+# (checkout explicite de main, jamais head_sha ni head_branch de
+# l'événement) et on ne lit rien dans l'événement : la liste des
+# propositions est redemandée à GitHub avec `gh`. Si un jour une valeur de
+# l'événement devient nécessaire, elle passe par env: et se lit entre
+# guillemets, jamais interpolée dans un script.
+#
+# Limites : le suivi se rafraîchit quelques minutes après l'ouverture (le
+# temps que Valider finisse). Une proposition fermée sans fusion, ou un
+# brouillon marqué prêt, ne relancent pas Valider : ils sont pris en compte
+# au déclenchement suivant, au plus tard par le passage quotidien.
+#
+# Le nom ci-dessous (« Valider ») doit rester identique au `name:` de
+# valider.yml : tests/test_workflows.py le vérifie.
 name: Suivi
 
 on:
@@ -22,15 +39,14 @@ on:
       - 'outils/stats.py'
       - 'outils/memoire.py'
       - '.github/workflows/suivi.yml'
-  pull_request_target:
-    types: [opened, reopened, closed, synchronize, ready_for_review]
+  workflow_run:
+    workflows: ["Valider"]
+    types: [completed]
   schedule:
     - cron: '23 5 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pull-requests: read
+permissions: {}
 
 concurrency:
   group: suivi
@@ -39,10 +55,13 @@ concurrency:
 jobs:
   suivi:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write        # pousser la branche « suivi »
+      pull-requests: read    # gh pr list
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          ref: main   # jamais le code de la proposition, voir plus haut
+          ref: main   # jamais le code de la proposition (ni head_sha ni head_branch), voir plus haut
 
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:

@@ -4,11 +4,12 @@
     python outils/stats.py --sortie DOSSIER
     python outils/stats.py --court             # affiche seulement le résumé
 
-Lancé automatiquement par .github/workflows/suivi.yml à chaque fusion, qui
-publie le résultat sur la branche « suivi ». La branche main est protégée :
-aucun robot n'y écrit. Le README affiche la carte et le badge depuis la
-branche « suivi ». Personne ne met ces fichiers à jour à la main : c'est la
-seule façon qu'ils soient justes.
+Lancé automatiquement par .github/workflows/suivi.yml à chaque fusion et à
+la fin de chaque vérification d'une Pull Request (voir l'en-tête du
+workflow), qui publie le résultat sur la branche « suivi ». La branche main
+est protégée : aucun robot n'y écrit. Le README affiche la carte et le badge
+depuis la branche « suivi ». Personne ne met ces fichiers à jour à la main :
+c'est la seule façon qu'ils soient justes.
 """
 
 from __future__ import annotations
