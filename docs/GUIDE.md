@@ -129,7 +129,8 @@ avant la fusion.
 - on ne réécrit pas son historique, et on ne peut pas la supprimer.
 
 L'avancement (SUIVI.md, badges, carte du README) n'est pas dans `main` : un
-robot le recalcule à chaque fusion et le publie sur la branche
+robot le recalcule à chaque fusion, et quand une Pull Request s'ouvre ou
+bouge, puis le publie sur la branche
 [`suivi`](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS/tree/suivi).
 
 ## 8. En cas de doute

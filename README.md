@@ -64,8 +64,8 @@ Azahar : accents, retours à la ligne et choix s'affichent dans la police d'orig
 </p>
 
 Le détail par dossier est dans **[SUIVI.md](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS/blob/suivi/SUIVI.md)**, recalculé
-automatiquement à chaque fusion. Ce qui reste à faire, et dans quel ordre,
-est écrit dans la **[feuille de route](docs/FEUILLE_DE_ROUTE.md)**.
+automatiquement à chaque fusion et à chaque proposition ouverte. Ce qui
+reste à faire, et dans quel ordre, est écrit dans la **[feuille de route](docs/FEUILLE_DE_ROUTE.md)**.
 
 > [!NOTE]
 > Une ligne pas encore traduite s'affiche en anglais. Le patch reste donc
