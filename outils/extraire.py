@@ -53,7 +53,7 @@ _CONSERVES = ("a_revoir", "commentaire")
 # « Reserve » n'y sont pas : ils peuvent s'afficher dans un menu, comme
 # « Learned all skills dummy MSG. », que Tyron26 a vu et traduit.
 _FACTICES = {"dummy", "not used", "unused", "reserved", "reserve myth", "blank"}
-_FACTICE = re.compile(r"^(test( \d+| [A-Z]+)|.+ skill help text not used\.)$", re.I)
+_FACTICE = re.compile(r"^(test( \d+| [A-Z]+)|.+ skill help text not used\.)$", re.IGNORECASE)
 
 
 def est_factice(lisible: str) -> bool:

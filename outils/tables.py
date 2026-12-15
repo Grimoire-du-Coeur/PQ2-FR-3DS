@@ -24,6 +24,7 @@ from __future__ import annotations
 import re
 import struct
 from dataclasses import dataclass
+from itertools import pairwise
 
 import texte
 
@@ -59,7 +60,7 @@ def lire_table(brut: bytes) -> TableNoms:
     zone = brut[2 + 2 * n:]
     debuts = positions[0] == 0
     bornes = [*positions, len(zone)] if debuts else [0, *positions]
-    morceaux = [zone[a:b] for a, b in zip(bornes, bornes[1:])]
+    morceaux = [zone[a:b] for a, b in pairwise(bornes)]
     if bornes[-1] != len(zone) or not all(m.endswith(b"\0") and b"\0" not in m[:-1] for m in morceaux):
         raise ErreurTable("table de noms illisible (positions incohérentes)")
     return TableNoms([texte.decoder_texte(m[:-1]) for m in morceaux], debuts)

@@ -1,0 +1,13 @@
+# Contrôle de style des outils et des tests (job « ruff » de valider.yml) :
+#     python -m ruff check outils tests
+# On garde les règles par défaut de ruff.
+
+# Python 3.10 est le minimum annoncé dans docs/JOUER.md.
+target-version = "py310"
+# Les outils vivent à plat et s'importent par leur nom (voir tests/conftest.py).
+src = ["outils", "tests"]
+
+[lint]
+# ISC004 : une phrase coupée en deux chaînes dans une liste est voulue ici
+# (longues lignes Markdown de stats.py, messages de valider.py).
+ignore = ["ISC004"]

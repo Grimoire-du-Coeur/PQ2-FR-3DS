@@ -4,7 +4,9 @@
   numéro de version en commentaire ;
 - aucun « ${{ ... }} » dans un script `run:` (risque d'injection de script) :
   les valeurs passent par `env:` ;
-- Dependabot surveille github-actions et pip, et pytest est épinglé ;
+- Dependabot surveille github-actions et pip, et pytest et ruff sont épinglés ;
+- valider.yml garde les trois vérifications exigées par la protection de main
+  (traductions, outils, sans-donnees-du-jeu) ;
 - suivi.yml démarre par `workflow_run` sur Valider, jamais par
   `pull_request_target`, et ne lit jamais la tête de la proposition.
 
@@ -123,7 +125,7 @@ def _workflows_ecoutes(bloc):
 
 
 def _nom(texte):
-    m = re.search(r"^name:\s*(.+?)\s*$", texte, re.M)
+    m = re.search(r"^name:\s*(.+?)\s*$", texte, re.MULTILINE)
     return m.group(1).strip("\"'") if m else None
 
 
@@ -149,7 +151,7 @@ def test_pas_d_interpolation_dans_les_scripts():
 
 
 def test_dependabot_surveille_actions_et_pip():
-    """Dependabot suit github-actions et pip ; pytest est épinglé dans requirements-dev.txt."""
+    """Dependabot suit github-actions et pip ; pytest et ruff sont épinglés dans requirements-dev.txt."""
     dependabot = RACINE / ".github" / "dependabot.yml"
     assert dependabot.is_file(), "fichier .github/dependabot.yml absent"
     texte = dependabot.read_text(encoding="utf-8")
@@ -157,7 +159,9 @@ def test_dependabot_surveille_actions_et_pip():
     assert re.search(r"package-ecosystem:\s*[\"']?pip", texte), "pip non surveillé"
     dev = RACINE / "requirements-dev.txt"
     assert dev.is_file(), "requirements-dev.txt absent"
-    assert re.search(r"^pytest==\d", dev.read_text(encoding="utf-8"), re.M), "pytest non épinglé (pytest==X.Y.Z)"
+    texte_dev = dev.read_text(encoding="utf-8")
+    assert re.search(r"^pytest==\d", texte_dev, re.MULTILINE), "pytest non épinglé (pytest==X.Y.Z)"
+    assert re.search(r"^ruff==\d", texte_dev, re.MULTILINE), "ruff non épinglé (ruff==X.Y.Z)"
 
 
 # --- Les détecteurs eux-mêmes, sur des YAML en ligne -------------------------
@@ -245,7 +249,7 @@ def test_suivi_se_declenche_par_workflow_run_sur_valider():
     declencheurs = _declencheurs(texte)
     assert "pull_request_target" not in declencheurs
     assert "pull_request" not in declencheurs
-    assert re.search(r"^\s*pull_request_target\s*:", texte, re.M) is None
+    assert re.search(r"^\s*pull_request_target\s*:", texte, re.MULTILINE) is None
     assert "workflow_run" in declencheurs, "déclencheur workflow_run absent"
     bloc = declencheurs["workflow_run"]
     valider = _nom((RACINE / ".github" / "workflows" / "valider.yml").read_text(encoding="utf-8"))
@@ -274,7 +278,7 @@ def test_suivi_ne_touche_jamais_au_code_de_la_proposition():
 def test_suivi_permissions_minimales():
     """Aucun droit au niveau du workflow ; le job n'a que contents: write et pull-requests: read."""
     texte = _sans_commentaires(_suivi())
-    assert re.search(r"^permissions:\s*\{\}\s*$", texte, re.M), "« permissions: {} » attendu en tête"
+    assert re.search(r"^permissions:\s*\{\}\s*$", texte, re.MULTILINE), "« permissions: {} » attendu en tête"
     assert _permissions_du_job(texte) == {("contents", "write"), ("pull-requests", "read")}
     assert "write-all" not in texte
 
@@ -282,10 +286,10 @@ def test_suivi_permissions_minimales():
 def test_suivi_serialise():
     """Une seule exécution à la fois, la plus récente remplace la précédente."""
     texte = _sans_commentaires(_suivi())
-    m = re.search(r"^concurrency:\s*\n((?:[ \t]+.*\n|\n)+)", texte, re.M)
+    m = re.search(r"^concurrency:\s*\n((?:[ \t]+.*\n|\n)+)", texte, re.MULTILINE)
     assert m, "bloc concurrency: absent"
-    assert re.search(r"^\s+group:\s*suivi\s*$", m.group(1), re.M)
-    assert re.search(r"^\s+cancel-in-progress:\s*true\s*$", m.group(1), re.M)
+    assert re.search(r"^\s+group:\s*suivi\s*$", m.group(1), re.MULTILINE)
+    assert re.search(r"^\s+cancel-in-progress:\s*true\s*$", m.group(1), re.MULTILINE)
 
 
 def test_detecteur_declencheurs():
@@ -305,3 +309,80 @@ def test_detecteur_workflows_ecoutes():
 def test_detecteur_sans_commentaires():
     texte = "# pull_request_target\non:\n  push:  # pull_request_target\n"
     assert "pull_request_target" not in _sans_commentaires(texte)
+
+
+# --- valider.yml : les vérifications exigées par la protection de main ---
+
+
+def _jobs(texte):
+    """Bloc `jobs:` -> {id du job: texte du bloc} (clés à 2 espaces)."""
+    lignes = texte.splitlines()
+    debut = next((i for i, ligne in enumerate(lignes) if re.match(r"^jobs:\s*$", ligne)), None)
+    if debut is None:
+        return {}
+    blocs = {}
+    cle = None
+    for ligne in lignes[debut + 1:]:
+        if ligne.strip() and _indentation(ligne) == 0:
+            break
+        m = re.match(r"^  ([\w-]+):\s*$", ligne)
+        if m:
+            cle = m.group(1)
+            blocs[cle] = ligne
+        elif cle is not None:
+            blocs[cle] += "\n" + ligne
+    return blocs
+
+
+def _valider_jobs():
+    texte = (RACINE / ".github" / "workflows" / "valider.yml").read_text(encoding="utf-8")
+    return _jobs(_sans_commentaires(texte))
+
+
+def test_valider_garde_les_verifications_requises():
+    """Les trois vérifications exigées par la protection de main existent, sous leur id."""
+    jobs = _valider_jobs()
+    requis = {"traductions", "outils", "sans-donnees-du-jeu"}
+    assert requis <= set(jobs), "vérifications requises absentes de valider.yml : " + ", ".join(sorted(requis - set(jobs)))
+    avec_nom = [cle for cle in sorted(requis) if re.search(r"^\s{4}name:", jobs[cle], re.MULTILINE)]
+    assert not avec_nom, "le nom de la vérification est l'id du job, sans `name:` : " + ", ".join(avec_nom)
+
+
+def test_outils_resume_la_matrice():
+    """`outils` résume le job `tests` (Linux et Windows) et tourne même après un échec."""
+    jobs = _valider_jobs()
+    assert "outils" in jobs and "tests" in jobs, "jobs outils et tests attendus"
+    assert re.search(r"^\s{4}needs:\s*tests\s*$", jobs["outils"], re.MULTILINE), "outils doit dépendre de tests"
+    assert re.search(r"^\s{4}if:\s*always\(\)\s*$", jobs["outils"], re.MULTILINE), "outils doit avoir `if: always()`"
+    for systeme in ("ubuntu-latest", "windows-latest"):
+        assert systeme in jobs["tests"], f"{systeme} absent de la matrice du job tests"
+
+
+def test_ruff_est_lance():
+    """Un job `ruff` lance `ruff check outils tests`."""
+    jobs = _valider_jobs()
+    assert "ruff" in jobs, "job ruff absent de valider.yml"
+    assert "ruff check outils tests" in jobs["ruff"], "« ruff check outils tests » absent du job ruff"
+
+
+def test_detecteur_jobs():
+    texte = _sans_commentaires(
+        "name: X\n"
+        "jobs:\n"
+        "  a:\n"
+        "    runs-on: ubuntu-latest\n"
+        "    steps:\n"
+        "      - run: echo a\n"
+        "  # commentaire\n"
+        "  b-c:\n"
+        "    needs: a\n"
+        "    steps:\n"
+        "      - run: echo b\n"
+        "permissions:\n"
+        "  x:\n"
+    )
+    jobs = _jobs(texte)
+    assert list(jobs) == ["a", "b-c"]
+    assert "echo a" in jobs["a"] and "echo b" not in jobs["a"]
+    assert "needs: a" in jobs["b-c"] and "x:" not in jobs["b-c"]
+    assert _jobs("name: X\n") == {}

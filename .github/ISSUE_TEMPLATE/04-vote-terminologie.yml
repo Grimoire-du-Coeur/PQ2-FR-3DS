@@ -1,0 +1,45 @@
+name: "Vote terminologie"
+description: "Soumettre au vote la traduction d'un terme qui revient souvent."
+title: "Vote terminologie : "
+labels: ["terminologie"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Un vote sert à trancher un terme récurrent avant qu'il ne soit traduit de dix façons.
+
+        Avant d'ouvrir : vérifiez dans le [Dictionnaire](../blob/main/docs/Dictionnaire.md) que le terme
+        n'est pas déjà validé (✅), et qu'un [vote](../issues?q=is%3Aissue+label%3Aterminologie) n'existe pas déjà.
+
+        Complétez le titre avec le terme anglais, par exemple : `Vote terminologie : « All-Out Attack »`.
+
+        Une fois l'issue créée, postez **un commentaire par option** (« Option **A** — … », puis
+        « 👍 pour voter pour celle-ci. ») : c'est sous ces commentaires que l'on vote.
+  - type: textarea
+    id: contexte
+    attributes:
+      label: "Le terme et son contexte"
+      description: "Où il apparaît, pourquoi il faut le trancher, ce que disent les versions françaises officielles (Persona 5 Royal, Persona 3 Reload) ou les traductions du Grimoire (Persona, Persona 2)."
+      placeholder: "L'attaque de tout le groupe quand les ennemis sont à terre ; apparaît dans les combats et les tutoriels."
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: "Les options"
+      description: "Deux options au moins, une par ligne."
+      value: |
+        - **A** — …
+        - **B** — …
+        - **C** — …
+    validations:
+      required: true
+  - type: textarea
+    id: comment-voter
+    attributes:
+      label: "Comment voter"
+      description: "À laisser tel quel : c'est le mode d'emploi pour les votants."
+      value: |
+        Un 👍 sous le commentaire de l'option que tu préfères (une seule, de préférence). Un argument, un exemple de réplique ou la version officielle d'un autre Persona en français : en commentaire, c'est précieux. La décision est annoncée sur le [Discord](https://discord.gg/personafr), puis inscrite au [Dictionnaire](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS/blob/main/docs/Dictionnaire.md) avec le statut ✅.
+    validations:
+      required: true

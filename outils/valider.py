@@ -165,7 +165,7 @@ def _verifier_texte(e: dict, partie: str, largeurs: dict, dico) -> list[tuple[st
     if "  " in nu and "  " not in _BALISE.sub(" ", en):
         remarques.append(("ATTENTION", "double espace"))
     for formes_en, formes_fr in dico:
-        if any(re.search(rf"\b{re.escape(t)}\b", en, re.I) for t in formes_en) and \
+        if any(re.search(rf"\b{re.escape(t)}\b", en, re.IGNORECASE) for t in formes_en) and \
                 not any(t.lower() in fr.lower() for t in formes_fr):
             remarques.append(("ATTENTION", f"« {formes_en[0]} » se traduit « {formes_fr[0]} » "
                                            "(docs/Dictionnaire.md)"))
@@ -352,7 +352,7 @@ def _texte(r: Remarque) -> str:
 def _version_de_base(base: str, chemin: Path) -> list | None:
     rel = chemin.resolve().relative_to(commun.RACINE).as_posix()
     res = subprocess.run(["git", "show", f"{base}:{rel}"], cwd=commun.RACINE,
-                         capture_output=True, text=True, encoding="utf-8")
+                         check=False, capture_output=True, text=True, encoding="utf-8")
     if res.returncode != 0:
         return None                 # fichier nouveau sur cette branche
     try:

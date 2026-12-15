@@ -6,8 +6,17 @@ import aller_retour
 import executable
 import msg1
 import noms
-from fabrique import (fabriquer_3ds, fabriquer_bf, fabriquer_code, fabriquer_cpk, fabriquer_ctd, fabriquer_itemtbl, fabriquer_msg1,
-                      fabriquer_pak, fabriquer_table_noms)
+from fabrique import (
+    fabriquer_3ds,
+    fabriquer_bf,
+    fabriquer_code,
+    fabriquer_cpk,
+    fabriquer_ctd,
+    fabriquer_itemtbl,
+    fabriquer_msg1,
+    fabriquer_pak,
+    fabriquer_table_noms,
+)
 
 MSG = fabriquer_msg1()
 
