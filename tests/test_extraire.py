@@ -7,7 +7,13 @@ import commun
 import extraire
 import msg1
 import noms
-from fabrique import fabriquer_3ds, fabriquer_bf, fabriquer_cpk, fabriquer_msg1, fabriquer_pak
+from fabrique import (
+    fabriquer_3ds,
+    fabriquer_bf,
+    fabriquer_cpk,
+    fabriquer_msg1,
+    fabriquer_pak,
+)
 
 JAPONAIS = msg1.Message("jp_c", False, 0xFFFF, ["テスト".encode("cp932") + b"\0"])
 

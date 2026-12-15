@@ -12,8 +12,17 @@ import noms
 import pak
 import tables
 from cpk import Cpk
-from fabrique import (fabriquer_3ds, fabriquer_bf, fabriquer_code, fabriquer_cpk, fabriquer_ctd, fabriquer_itemtbl, fabriquer_msg1,
-                      fabriquer_pak, fabriquer_table_noms)
+from fabrique import (
+    fabriquer_3ds,
+    fabriquer_bf,
+    fabriquer_code,
+    fabriquer_cpk,
+    fabriquer_ctd,
+    fabriquer_itemtbl,
+    fabriquer_msg1,
+    fabriquer_pak,
+    fabriquer_table_noms,
+)
 
 MSG = fabriquer_msg1()
 MSG1_PAGES = msg1.lire_msg1(MSG).messages[0].pages

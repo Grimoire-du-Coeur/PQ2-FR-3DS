@@ -1,4 +1,6 @@
-# Dépendances de développement : uniquement pour lancer les tests.
-# Les outils eux-mêmes n'utilisent que la bibliothèque standard.
+# Dépendances de développement : pour lancer les tests (pytest) et le
+# contrôle de style (ruff). Les outils eux-mêmes n'utilisent que la
+# bibliothèque standard.
 #     python -m pip install -r requirements-dev.txt
 pytest==9.2.0
+ruff==0.17.7

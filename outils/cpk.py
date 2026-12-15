@@ -112,8 +112,7 @@ class Cpk:
         self.content_offset = int(h["ContentOffset"])
         # Les positions de la TOC sont relatives à TocOffset, sauf si la TOC
         # est rangée après le contenu.
-        self.origine_decalages = (self.content_offset if self.toc_offset > self.content_offset
-                                  else self.toc_offset)
+        self.origine_decalages = min(self.toc_offset, self.content_offset)
         self.toc_brut = self._paquet(self.toc_offset, b"TOC ")
         self.toc = lire_utf(self.toc_brut[0x10:])
         self.entrees: dict[str, EntreeCpk] = {}

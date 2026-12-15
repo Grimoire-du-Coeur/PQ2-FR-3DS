@@ -135,7 +135,7 @@ bouge, puis le publie sur la branche
 
 ## 8. En cas de doute
 
-- **Un terme** : le Dictionnaire, puis Discord.
+- **Un terme** : le Dictionnaire, puis Discord ; s'il revient souvent et divise, une issue « Vote terminologie ».
 - **Le contexte d'une réplique** : Discord, ou un `"commentaire"` dans l'entrée
   pour que le relecteur tranche.
 - **Un bug, un texte qui déborde en jeu** : une issue « Bug en jeu » ou
