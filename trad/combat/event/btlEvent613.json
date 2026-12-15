@@ -4,24 +4,24 @@
     "locuteur": "Overseer",
     "locuteur_fr": "",
     "en": "Irregularities incapable of conformity:{SAUT}discard your individualities...",
-    "fr": ""
+    "fr": "Irrégularités incapables de se conformer :{SAUT}abandonnez vos individualités..."
   },
   {
     "id": "MSG_000_5",
     "locuteur": "Overseer",
     "en": "Obey the rule of this world!",
-    "fr": ""
+    "fr": "Obéissez à la règle de ce monde !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Overseer",
     "en": "Irregularities... Errors to be righted...{SAUT}Face the law of this land!",
-    "fr": ""
+    "fr": "Irrégularités... Des erreurs a corriger...{SAUT}Affrontez la loi de ce pays !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Overseer",
     "en": "Irregularities must... must... eliminate...{SAUT}Irre...gu... Irr... re...{PAGE}Irrerererererererererrrreeeerrrroooo...{SAUT}TU9H5AY8OU@$%＆*******************",
-    "fr": ""
+    "fr": "Les irrégularités doivent... être éliminées...{SAUT}Irré...gu... Irr... ré...{PAGE}Irrerererererererererrrreeeerrrroooo...{SAUT}TU9H5AY8OU@$%＆*******************"
   }
 ]
