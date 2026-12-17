@@ -2,7 +2,7 @@
   {
     "id": "S00_DG_GIMMICK_SWITCH_MS",
     "en": "Flipped the switch.",
-    "fr": ""
+    "fr": "Interrupteur actionné."
   },
   {
     "id": "S01_DG_GIMMICK_SWITCH_MS",
@@ -12,37 +12,37 @@
   {
     "id": "S02_DG_GIMMICK_SWITCH_MS",
     "en": "The switch has been flipped.",
-    "fr": ""
+    "fr": "L'interrupteur a été actionné."
   },
   {
     "id": "S03_DG_GIMMICK_SWITCH_MS",
     "en": "The switch has already been flipped{SAUT}firmly into its other position.",
-    "fr": ""
+    "fr": "L'interrupteur a déjà été fermement actionné fermement en son sens inverse."
   },
   {
     "id": "S04_DG_GIMMICK_CHANGE_SW",
     "en": "Flipped the switch to ON.",
-    "fr": ""
+    "fr": "Interrupteur sur ON."
   },
   {
     "id": "S05_DG_GIMMICK_CHANGE_SW",
     "en": "Flipped the switch to OFF.",
-    "fr": ""
+    "fr": "Interrupteur sur OFF."
   },
   {
     "id": "S06_DG_GIMMICK_CHANGE_SE",
     "en": "The searchlights have been shut off.",
-    "fr": ""
+    "fr": "Les projecteurs ont été eteints."
   },
   {
     "id": "S07_DG_GIMMICK_CHANGE_SE",
     "en": "The searchlights are already{SAUT}shut off.",
-    "fr": ""
+    "fr": "Les projecteurs sont{SAUT}déjà éteints."
   },
   {
     "id": "S08_DG_GIMMICK_CHANGE_SE",
     "en": "The searchlights' pattern has{SAUT}switched.",
-    "fr": ""
+    "fr": "Le tracé des projecteurs{SAUT}a changé."
   },
   {
     "id": "S09_DG_GIMMICK_KAITENSAK",
