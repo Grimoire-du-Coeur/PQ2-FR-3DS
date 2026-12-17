@@ -3,51 +3,51 @@
     "id": "msg_ps_skill_sel",
     "choix": true,
     "en": "Yes{OPTION}No",
-    "fr": ""
+    "fr": "Oui{OPTION}Non"
   },
   {
     "id": "msg_ps_skill_get",
     "en": "{f 0 1 1}{f 2 4 0}{f 0 1 0} learned{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0}!",
-    "fr": ""
+    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a appris{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0} !"
   },
   {
     "id": "msg_ps_skill_rmskill",
     "en": "All skill slots are currently full.{SAUT}Please select a skill to erase.",
-    "fr": ""
+    "fr": "Tous les emplacements de compétences sont occupés.{SAUT}Veuillez supprimer une compétence."
   },
   {
     "id": "msg_ps_skill_rmskill_q",
     "en": "Erase {f 0 1 1}{f 2 4 0}{f 0 1 0}?",
-    "fr": ""
+    "fr": "Supprimer {f 0 1 1}{f 2 4 0}{f 0 1 0} ?"
   },
   {
     "id": "msg_ps_skill_rmskill0",
     "en": "{f 0 1 1}{f 2 4 0}{f 0 1 0} forgot{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0}.",
-    "fr": ""
+    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a oublié{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0}."
   },
   {
     "id": "msg_ps_skill_rmskill1",
     "en": "{f 0 1 1}{f 2 4 1}{f 0 1 0} has replaced{SAUT}{f 0 1 1}{f 2 4 0}{f 0 1 0}.",
-    "fr": ""
+    "fr": "{f 0 1 1}{f 2 4 1}{f 0 1 0} a remplacé{SAUT}{f 0 1 1}{f 2 4 0}{f 0 1 0}."
   },
   {
     "id": "msg_ps_skill_rmskill2",
     "en": "{f 0 1 1}{f 2 4 0}{f 0 1 0} has been upgraded to{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0}!",
-    "fr": ""
+    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a été améliorée en{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0} !"
   },
   {
     "id": "msg_ps_skill_chgend",
     "en": "Do you want to stop replacing skills?",
-    "fr": ""
+    "fr": "Voulez-vous arrêter ?"
   },
   {
     "id": "msg_ps_skill_check_money",
     "en": "That will cost {f 2 4 0} yen.{SAUT}Proceed?",
-    "fr": ""
+    "fr": "Cela coûtera {f 2 4 0} yens.{SAUT}Continuer ?"
   },
   {
     "id": "msg_ps_skill_check_money#2",
     "en": "You don't have enough money.",
-    "fr": ""
+    "fr": "Vous n'avez pas assez d'argent."
   }
 ]
