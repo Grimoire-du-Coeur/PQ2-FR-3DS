@@ -152,43 +152,43 @@
     "id": "MSG_021",
     "locuteur": "Hikari",
     "en": "Was that movie... that odd?",
-    "fr": ""
+    "fr": "Ce film était... bizarre à{SAUT}ce point ?"
   },
   {
     "id": "MSG_022",
     "locuteur": "Haru",
     "en": "Huh? You didn't think anything was{SAUT}off about it?",
-    "fr": ""
+    "fr": "Hein ? Tu n'a rien trouvé{SAUT}de bizarre là-dedans ?"
   },
   {
     "id": "MSG_023",
     "locuteur": "Hikari",
     "en": "I'm just curious why you're...{PAGE}Why do you feel so angry... or sad{SAUT}about it?",
-    "fr": ""
+    "fr": "Je suis juste curieuse de savoir{SAUT}pourquoi tu es...{PAGE}Pourquoi tu ressens autant de{SAUT}colère... ou de tristesse{SAUT}à ce sujet ?"
   },
   {
     "id": "MSG_024",
     "locuteur": "Ryuji",
     "en": "Deep down, that dinosaur wants to save{SAUT}her bud, but no one's willing to help,{SAUT}so she can't... That's a real bummer.",
-    "fr": ""
+    "fr": "Au fond, cette dinosaure veut sauver{SAUT}sa pote, mais personne veut l'aider,{SAUT}alors elle peut pas... C'est vraiment nul. "
   },
   {
     "id": "MSG_025",
     "locuteur": "Hikari",
     "en": "But her companions were opposed to{SAUT}the idea. If they tried to rescue that one,{SAUT}everyone else would be put in danger...",
-    "fr": ""
+    "fr": "Mais ses compagnes étaient contre cette{SAUT}idée. Si elles essayaient de la secourir,{SAUT}tout le groupe serait mis en danger..."
   },
   {
     "id": "MSG_026",
     "locuteur": "Morgana",
     "en": "Still, it's possible that they could get{SAUT}rescued―then everyone would be safe,{SAUT}right?{PAGE}I think it's nonsense to make decisions{SAUT}without even trying first.",
-    "fr": ""
+    "fr": "Pourtant, il y a un chance qu'elle s'en{SAUT}sorte... et tout le monde serait sain{SAUT}et sauf, non ?{PAGE}Je pense que c'est absurde de décider{SAUT}quoi que ce soit sans même avoir{SAUT}essayé avant."
   },
   {
     "id": "MSG_027",
     "locuteur": "Hikari",
     "en": "That's...",
-    "fr": ""
+    "fr": "C'est..."
   },
   {
     "id": "MSG_028",
