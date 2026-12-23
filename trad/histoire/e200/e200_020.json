@@ -4,191 +4,191 @@
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "Great, another movie that leaves{SAUT}a bad taste in your mouth.",
-    "fr": ""
+    "fr": "Super, un autre film qui laisse{SAUT}un mauvais goût en bouche."
   },
   {
     "id": "MSG_001",
     "locuteur": "Futaba",
     "locuteur_fr": "",
     "en": "Right? It was just the same as it was{SAUT}with Kamoshidaman―like it's making{SAUT}me feel kinda empty inside...",
-    "fr": ""
+    "fr": "Pas vrai ? C'était pareil avec{SAUT}Kamoshidaman, ça me laisse comme un{SAUT}sentiment de vide intérieur..."
   },
   {
     "id": "MSG_002",
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "It appears to be based on the principle{SAUT}of majority rule.{PAGE}The movie makes it pretty clear that{SAUT}whatever most people agree with is{SAUT}correct, and no other opinions are valid.",
-    "fr": ""
+    "fr": "On dirait que tout repose sur le principe{SAUT}de la majorité.{PAGE}Le film montre que l'opinion de la{SAUT}majorité est considérée comme juste,{SAUT}sans aucun autre avis possible."
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Whatever most people agree with, huh?{SAUT}That's not really our kinda thing.{PAGE}I mean, we USED to choose our targets{SAUT}based on their rep in society...",
-    "fr": ""
+    "fr": "Ce que la majorité considère comme{SAUT}juste, hein ? C'est pas vraiment{SAUT}notre truc.{PAGE}J'veux dire, AVANT, on choisissait nos{SAUT}cibles par rapport à leur{SAUT}réputation dans la société."
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "Ryuji...",
-    "fr": ""
+    "fr": "Ryuji..."
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
     "locuteur_fr": "",
     "en": "But now, we know better.{PAGE}We exact our justice without being{SAUT}influenced by society's whims―that's{SAUT}how the Phantom Thieves do things.",
-    "fr": ""
+    "fr": "Mais désormais, nous en{SAUT}savons davantage.{PAGE}On rend notre justice sans céder{SAUT}aux caprices de la société, c'est{SAUT}ainsi qu'agissent les Voleurs Fantômes."
   },
   {
     "id": "MSG_005_05",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "Our methods aside―Hikari, is this{SAUT}movie the one that you need to see?",
-    "fr": ""
+    "fr": "Nos méthodes mises à part... Hikari,{SAUT}est-ce là le film que tu as besoin{SAUT}de voir ?"
   },
   {
     "id": "MSG_006",
     "locuteur": "Hikari",
     "locuteur_fr": "",
     "en": "...I don't know.",
-    "fr": ""
+    "fr": "... Je ne sais pas."
   },
   {
     "id": "MSG_007",
     "locuteur": "Akechi",
     "locuteur_fr": "",
     "en": "How about you, Nagi-san? Do you{SAUT}have any knowledge of this film?",
-    "fr": ""
+    "fr": "Et vous, Nagi ? Savez-vous{SAUT}quelque chose au sujet de{SAUT}ce film ?"
   },
   {
     "id": "MSG_008",
     "locuteur": "Nagi",
     "locuteur_fr": "",
     "en": "No, none whatsoever.",
-    "fr": ""
+    "fr": "Non, absolument rien."
   },
   {
     "id": "MSG_009",
     "locuteur": "P3 Fem Protag",
     "locuteur_fr": "",
     "en": "Hm... Hmmm...",
-    "fr": ""
+    "fr": "Hm... Hmmm..."
   },
   {
     "id": "MSG_010",
     "locuteur": "Ann",
     "en": "What's up?",
-    "fr": ""
+    "fr": "Qu'est-ce qu'il y a ?"
   },
   {
     "id": "MSG_011",
     "locuteur": "P3 Fem Protag",
     "en": "Oh―well, it's not that big a deal...",
-    "fr": ""
+    "fr": "Oh, enfin... rien de bien grave..."
   },
   {
     "id": "MSG_011_5",
     "locuteur": "P3 Fem Protag",
     "en": "But, aren't normal dinosaur movies{SAUT}more like―BLAAAAM! Or, something{SAUT}like that...",
-    "fr": ""
+    "fr": "Mais, les films de dinosaures{SAUT}normaux, c'est pas plutôt BLAAAAM !{SAUT}Enfin, un truc dans le genre..."
   },
   {
     "id": "MSG_012",
     "locuteur": "Futaba",
     "en": "Yeah, yeah!{PAGE}And they're all like, GRAAAAAAAARH!{SAUT}And KA-BOOOOM!!! Right?",
-    "fr": ""
+    "fr": "Ouais, ouais !{PAGE}Et ça fait tout le temps GRAAAAAAAARH !{SAUT}Et KA-BOOOOM !!! Pas vrai ?"
   },
   {
     "id": "SEL_013",
     "choix": true,
     "en": "GRAAAAAAAARH?{OPTION}KA-BOOOOM?{OPTION}They're also ROOOOOAAAAAAR.",
-    "fr": ""
+    "fr": "GRAAAAAAAARH ?{OPTION}KA-BOOOOM ?{OPTION}Et aussi ROOOOOAAAAAAR."
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
     "en": "Ooh, yeah! And then it's all like,{SAUT}BOOMBOOMBOOMBOOM!!!",
-    "fr": ""
+    "fr": "Ooh, grave ! Et après c'est genre,{SAUT}BOUMBOUMBOUMBOUM !!!"
   },
   {
     "id": "MSG_015",
     "locuteur": "Makoto",
     "en": "While I won't comment on the{SAUT}explanation, I get your meaning.{PAGE}A dinosaur that wants to save her{SAUT}companion, but can't speak up because{SAUT}of the majority opinion...{PAGE}This is supposed to be a dinosaur movie,{SAUT}but it's too realistic―as if we're watching{SAUT}the painful difficulties of human life.",
-    "fr": ""
+    "fr": "Je ne commenterai pas l'explication,{SAUT}mais je vois ce que vous voulez{SAUT}dire.{PAGE}Une dinosaure qui veut sauver sa{SAUT}compagne, mais que la majorité fait{SAUT}taire...{PAGE}C'est censé être un film de dinosaures,{SAUT}mais c'est trop réaliste... on dirait la{SAUT}dure réalité d'une vie humaine."
   },
   {
     "id": "MSG_016",
     "locuteur": "Haru",
     "en": "Mmhm―how anyone disrupting the{SAUT}peace is evil and everyone constantly{SAUT}worries how others feel and think...{PAGE}The same could be said about the{SAUT}Kamoshidaman movie too―why are{SAUT}the stories like that?",
-    "fr": ""
+    "fr": "Mmh... que troubler la paix{SAUT}fait de vous un ennemi, et qu'on craint{SAUT}sans cesse le regard des autres...{PAGE}On pourrait en dire autant du film{SAUT}sur Kamoshidaman... pourquoi ces{SAUT}histoires sont-elles ainsi ?"
   },
   {
     "id": "MSG_017",
     "locuteur": "Yusuke",
     "en": "This doesn't only apply to films, but{SAUT}creators include messages of some kind{SAUT}in their work quite often.{PAGE}In this case, I suppose the filmmakers{SAUT}are saying, \"Cast aside who you are and{SAUT}conform to what everyone else does...\"",
-    "fr": ""
+    "fr": "Cela ne vaut pas que pour le cinéma,{SAUT}les créateurs glissent très souvent un{SAUT}message dans leurs oeuvres.{PAGE}Ici, j'imagine que les cinéastes{SAUT}nous disent, \"Renoncez à ce que vous êtes{SAUT}et fondez-vous dans la masse...\""
   },
   {
     "id": "MSG_018",
     "locuteur": "Ryuji",
     "en": "What? Giving up on what you actually{SAUT}want to do for some bullshit like that?{SAUT}That's no different from just bein' dead!",
-    "fr": ""
+    "fr": "Quoi ? T'abandonnes ce que tu veux{SAUT}vraiment faire pour des conneries{SAUT}pareilles ? Autant crever directement !"
   },
   {
     "id": "MSG_019",
     "locuteur": "Yusuke",
     "en": "I agree. No matter what those around{SAUT}me may say, I have no intention of ever{SAUT}giving up on art.",
-    "fr": ""
+    "fr": "Je suis d'accord. Peu importe ce que{SAUT}mon entourage peut dire, je n'ai nullement{SAUT}l'intention d'abandonner l'art."
   },
   {
     "id": "MSG_020",
     "locuteur": "Haru",
     "en": "Then again... I can kind of understand{SAUT}the feeling of having to go along with{SAUT}others...{PAGE}Had I not met you all, I would've just{SAUT}gone with what my company and{SAUT}the adults demanded of me...",
-    "fr": ""
+    "fr": "Cela dit... je peux comprendre ce{SAUT}sentiment de devoir suivre les autres...{PAGE}Si je ne vous avais pas rencontrés,{SAUT}j'aurais juste suivi les exigences{SAUT}de mon entreprise et des adultes..."
   },
   {
     "id": "MSG_021",
     "locuteur": "Hikari",
     "en": "Was that movie... that odd?",
-    "fr": ""
+    "fr": "Ce film était... bizarre à{SAUT}ce point ?"
   },
   {
     "id": "MSG_022",
     "locuteur": "Haru",
     "en": "Huh? You didn't think anything was{SAUT}off about it?",
-    "fr": ""
+    "fr": "Hein ? Tu n'as rien trouvé{SAUT}de bizarre là-dedans ?"
   },
   {
     "id": "MSG_023",
     "locuteur": "Hikari",
     "en": "I'm just curious why you're...{PAGE}Why do you feel so angry... or sad{SAUT}about it?",
-    "fr": ""
+    "fr": "Je suis juste curieuse de savoir{SAUT}pourquoi tu es...{PAGE}Pourquoi tu ressens autant de{SAUT}colère... ou de tristesse{SAUT}à ce sujet ?"
   },
   {
     "id": "MSG_024",
     "locuteur": "Ryuji",
     "en": "Deep down, that dinosaur wants to save{SAUT}her bud, but no one's willing to help,{SAUT}so she can't... That's a real bummer.",
-    "fr": ""
+    "fr": "Au fond, cette dinosaure veut sauver{SAUT}sa pote, mais personne veut l'aider,{SAUT}alors elle peut pas... C'est vraiment nul."
   },
   {
     "id": "MSG_025",
     "locuteur": "Hikari",
     "en": "But her companions were opposed to{SAUT}the idea. If they tried to rescue that one,{SAUT}everyone else would be put in danger...",
-    "fr": ""
+    "fr": "Mais ses compagnes étaient contre cette{SAUT}idée. Si elles essayaient de la secourir,{SAUT}tout le groupe serait mis en danger..."
   },
   {
     "id": "MSG_026",
     "locuteur": "Morgana",
     "en": "Still, it's possible that they could get{SAUT}rescued―then everyone would be safe,{SAUT}right?{PAGE}I think it's nonsense to make decisions{SAUT}without even trying first.",
-    "fr": ""
+    "fr": "Pourtant, il y a une chance qu'elle s'en{SAUT}sorte... et tout le monde serait sain{SAUT}et sauf, non ?{PAGE}Je pense que c'est absurde de décider{SAUT}quoi que ce soit sans même avoir{SAUT}essayé avant."
   },
   {
     "id": "MSG_027",
     "locuteur": "Hikari",
     "en": "That's...",
-    "fr": ""
+    "fr": "C'est..."
   },
   {
     "id": "MSG_028",
