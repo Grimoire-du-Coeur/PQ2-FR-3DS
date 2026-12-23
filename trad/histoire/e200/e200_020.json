@@ -242,84 +242,84 @@
     "id": "MSG_035",
     "locuteur": "Futaba",
     "en": "B-But i-if you lie to your own{SAUT}feelings... I-It'll just make things{SAUT}more painful!{PAGE}Ah... Um, I mean... That's how I was, so...{SAUT}S-Sorry...",
-    "fr": ""
+    "fr": "M-mais s-si tu mens à tes propres{SAUT}sentiments... Ç-Ça ne fera que rendre{SAUT}les choses plus dures !{PAGE}Ah... Euh, je veux dire... J'étais{SAUT}comme ça alors... P-Pardon..."
   },
   {
     "id": "MSG_036",
     "locuteur": "Hikari",
     "en": "Lie...?",
-    "fr": ""
+    "fr": "Mentir... ?"
   },
   {
     "id": "MSG_037",
     "locuteur": "Futaba",
     "en": "You saw how Kamoshidaman ended{SAUT}and you were glad how that went, right?{PAGE}So, um... Basically...",
-    "fr": ""
+    "fr": "Tu as vu comment Kamoshidaman{SAUT}s'est fini et tu étais contente{SAUT}de la fin, pas vrai ?{PAGE}Alors, euh... En gros..."
   },
   {
     "id": "MSG_038",
     "locuteur": "Hikari",
     "en": "If it'll change again... If there's a different{SAUT}ending to this...{PAGE}I think―I do want to see that...",
-    "fr": ""
+    "fr": "Si ça peut encore changer... S'il y a une fin{SAUT}différente à tout cela...{PAGE}Je crois... que je veux vraiment{SAUT}voir ça..."
   },
   {
     "id": "MSG_039",
     "locuteur": "Futaba",
     "en": "Really!?",
-    "fr": ""
+    "fr": "Vraiment !?"
   },
   {
     "id": "MSG_040",
     "locuteur": "Ryuji",
     "en": "Alright! Then, leave it to us!",
-    "fr": ""
+    "fr": "Génial ! Alors, laisse-nous faire !"
   },
   {
     "id": "MSG_040_5",
     "locuteur": "Ryuji",
     "en": "Hey, {f 6 1 30 0 0 0}? Let's change this{SAUT}movie, just like the first one!",
-    "fr": ""
+    "fr": "Hé, {f 6 1 30 0 0 0} ? Allons changer ce{SAUT}film, comme pour le premier !"
   },
   {
     "id": "SEL_041",
     "choix": true,
     "en": "Yeah.{OPTION}We need to prioritize our escape.{OPTION}What does everyone else say?",
-    "fr": ""
+    "fr": "Ouais.{OPTION}On doit d'abord penser à s'échapper.{OPTION}Qu'en pensent les autres ?"
   },
   {
     "id": "MSG_042",
     "locuteur": "Akechi",
     "en": "I agree as well.{PAGE}I believe changing these movies will{SAUT}lead to our escape from here in the end.",
-    "fr": ""
+    "fr": "Je suis également d'accord.{PAGE}Je pense que changer ces films nous{SAUT}permettra de nous échapper d'ici{SAUT}à la fin."
   },
   {
     "id": "MSG_043",
     "locuteur": "Akechi",
     "en": "No, I think that changing these movies{SAUT}will be our fastest way to escape from{SAUT}here.",
-    "fr": ""
+    "fr": "Non, je pense que changer ces films{SAUT}sera notre moyen le plus rapide de fuir{SAUT}d'ici"
   },
   {
     "id": "MSG_044",
     "locuteur": "Akechi",
     "en": "Well, I agree with that plan, at least.{PAGE}I believe changing these movies will lead{SAUT}to our escape from here in the end.",
-    "fr": ""
+    "fr": "Eh bien, pour ma part, je suis d'accord{SAUT}avec ce plan.{PAGE}Je pense que changer ces films nous{SAUT}permettra de nous échapper d'ici{SAUT}à la fin."
   },
   {
     "id": "MSG_045",
     "locuteur": "Morgana",
     "en": "When we changed it, a key came out of{SAUT}Doe... You're banking on the same{SAUT}happening this time too, huh?",
-    "fr": ""
+    "fr": "Quand on l'a changé, une clé est sortie{SAUT}de Doe... Tu paries que ça va encore{SAUT}arriver cette fois, hein ?"
   },
   {
     "id": "MSG_046",
     "locuteur": "Makoto",
     "en": "That pattern hasn't been confirmed{SAUT}yet, but I think it's likely.{PAGE}Even more so when you consider how{SAUT}Doe is the one playing these bizarre{SAUT}movies.",
-    "fr": ""
+    "fr": "Ce schéma n'est pas encore confirmé,{SAUT}mais je pense que c'est probable.{PAGE}D'autant plus que c'est Doe{SAUT}lui-même qui projette ces films{SAUT}étranges."
   },
   {
     "id": "MSG_047",
     "locuteur": "Futaba",
     "en": "Then that settles that! Let's go explore{SAUT}that movie, {f 6 1 30 0 0 0}!",
-    "fr": ""
+    "fr": "Alors c'est réglé ! Allons explorer{SAUT}ce film, {f 6 1 30 0 0 0} !"
   }
 ]
