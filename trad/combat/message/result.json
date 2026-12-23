@@ -43,7 +43,7 @@
   {
     "id": "BTLMSGID_RESULT08",
     "en": "{f 0 1 1}{f 2 4 0}{f 0 1 0} has been upgraded to{SAUT}{f 0 1 1}{f 2 4 1}{f 0 1 0}!",
-    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a evolué{SAUT}en {f 0 1 1}{f 2 4 1}{f 0 1 0} !"
+    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a évolué{SAUT}en {f 0 1 1}{f 2 4 1}{f 0 1 0} !"
   },
   {
     "id": "BTLMSGID_RESULT09",
@@ -138,6 +138,6 @@
   {
     "id": "BTLMSGID_RESULT27",
     "en": "{f 0 1 1}{f 2 4 0}{f 0 1 0} has been upgraded!",
-    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a evolue!"
+    "fr": "{f 0 1 1}{f 2 4 0}{f 0 1 0} a évolué !"
   }
 ]
