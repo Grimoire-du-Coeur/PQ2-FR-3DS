@@ -65,7 +65,7 @@ entre eux fait le sel du jeu. Repères de départ, à affiner ensemble :
 | Qui | Ton | Exemple de piège |
 |---|---|---|
 | **Voleurs Fantômes** (P5) | lycéens d'aujourd'hui, familiers entre eux | Ryuji parle cash, sans être vulgaire à chaque ligne |
-| **Brigade d'investigation** (P4) | bande de copains de petite ville | Yosuke vanne, Kanji bougonne, Naoto reste posé |
+| **Équipe d'investigation** (P4) | bande de copains de petite ville | Yosuke vanne, Kanji bougonne, Naoto reste posé |
 | **SEES** (P3) | plus réservés, Mitsuru très soutenue | Mitsuru ne dit pas « ouais » |
 | **Morgana, Teddie, Koromaru** | mascottes, chacune sa marque | Teddie et ses calembours d'ours |
 | **Velvet Room** | soutenu, un peu théâtral | Elizabeth, Margaret, Theodore, Marie : quatre styles différents |
@@ -75,8 +75,9 @@ entre eux fait le sel du jeu. Repères de départ, à affiner ensemble :
 premier contact, c'est selon l'âge et le caractère : à décider scène par
 scène, puis à garder. Les résidents de la Velvet Room vouvoient le héros.
 
-**Les suffixes japonais** (-senpai, -kun, -chan) : à décider ensemble
-(voir le Dictionnaire) ; en attendant, garde ceux qui portent du sens.
+**Les suffixes japonais** : on ne garde que « senpai » (« Yu-senpai »). Les
+-kun, -chan et -san disparaissent, et la nuance passe par le tutoiement, le
+vouvoiement ou un surnom.
 
 ## 4. La mise en page
 

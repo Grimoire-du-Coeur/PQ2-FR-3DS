@@ -48,5 +48,6 @@ Repérés pendant les premiers tests en jeu, ils ne sont pas dans les fichiers
 
 ## 5. Questions ouvertes pour l'équipe
 
-Les termes 💬 du [Dictionnaire](Dictionnaire.md), à commencer par le **genre
-de « Persona »** : le Grimoire a choisi *la* Persona pour P1 et P2.
+Les termes 💬 et 🔶 du [Dictionnaire](Dictionnaire.md). Les cinq premiers votes
+sont tranchés : *la* Persona / *les* Personae, « senpai » seul suffixe gardé,
+Équipe d'investigation, Assaut général, PV / PM.
