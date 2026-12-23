@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Allies will suggest {f 0 1 2}Unison Skills{f 0 1 0} when{SAUT}they get a critical hit or strike a weakness.",
-    "fr": ""
+    "fr": "Vos alliés proposent une {f 0 1 2}Compétence d'unisson{f 0 1 0}{SAUT}après un coup critique ou un point faible{SAUT}touché."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "Along with heavy damage, Unison{SAUT}Skills have a high chance of knocking{SAUT}down the enemy. Definitely use them{SAUT}when you get the chance!",
-    "fr": ""
+    "fr": "Elle inflige de lourds dégâts et a de grandes{SAUT}chances de mettre l'ennemi à terre. Ne laissez{SAUT}pas passer l'occasion !"
   }
 ]

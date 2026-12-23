@@ -2,11 +2,11 @@
   {
     "id": "MSG_000",
     "en": "There are {f 0 1 2}treasure chests that only open{SAUT}after a floor is 100% explored{f 0 1 0}.{PAGE}But if that condition isn't met, there is{SAUT}one other option: {f 0 1 2}spend Play Coins{f 0 1 0}!{PAGE}The chests contain {f 0 1 2}very useful items{f 0 1 0}, so{SAUT}you should strive to open them.",
-    "fr": ""
+    "fr": "Certains {f 0 1 2}coffres ne s'ouvrent que si l'étage{SAUT}est exploré à 100 %{f 0 1 0}.{PAGE}Sinon, il reste une autre solution : {f 0 1 2}dépenser{SAUT}des pièces de jeu{f 0 1 0} !{PAGE}Ces coffres contiennent des {f 0 1 2}objets très utiles{f 0 1 0} :{SAUT}essayez de les ouvrir."
   },
   {
     "id": "MSG_001",
     "en": "See how much floor you've explored in the{SAUT}{f 0 1 2}upper right corner of the bottom screen{f 0 1 0}.",
-    "fr": ""
+    "fr": "La part de l'étage déjà explorée s'affiche {f 0 1 2}en{SAUT}haut à droite de l'écran du bas{f 0 1 0}."
   }
 ]

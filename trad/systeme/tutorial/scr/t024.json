@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Reserve teammates can join in the fray{SAUT}through {f 0 1 2}follow-up attacks{f 0 1 0}.",
-    "fr": ""
+    "fr": "Les équipiers en réserve peuvent se mêler au{SAUT}combat grâce aux {f 0 1 2}attaques enchaînées{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "Follow-up attacks may come after a party{SAUT}member {f 0 1 2}strikes a critical hit, or if the{SAUT}attack had an affinity that the enemy was{SAUT}weak against{f 0 1 0}. Follow-up attacks have a{SAUT}{f 0 1 2}high chance of knocking down Shadows{f 0 1 0}.",
-    "fr": ""
+    "fr": "Elles se déclenchent parfois quand un équipier{SAUT}{f 0 1 2}réussit un coup critique ou touche un point{SAUT}faible{f 0 1 0}. Elles ont de {f 0 1 2}grandes chances de mettre{SAUT}les Ombres à terre{f 0 1 0}."
   }
 ]

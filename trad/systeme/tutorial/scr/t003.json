@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_FOE_1",
     "en": "FOE movements can be seen {f 0 1 2}on the map{f 0 1 0}.{PAGE}FOEs will keep moving even {f 0 1 2}while you{SAUT}are in combat with other enemies{f 0 1 0}.{PAGE}If an FOE reaches you while you're fighting{SAUT}other enemies, it will {f 0 1 2}join the battle{f 0 1 0}!",
-    "fr": ""
+    "fr": "Les déplacements des FOE sont visibles {f 0 1 2}sur la{SAUT}carte{f 0 1 0}.{PAGE}Les FOE continuent d'avancer {f 0 1 2}pendant que{SAUT}vous affrontez d'autres ennemis{f 0 1 0}.{PAGE}Si un FOE vous rejoint pendant un combat, il {f 0 1 2}se{SAUT}joint à la bataille{f 0 1 0} !"
   }
 ]

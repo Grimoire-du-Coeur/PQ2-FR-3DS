@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_TREASURE_BO",
     "en": "Mark the chest's location on the map{SAUT}with a {f 0 1 2}treasure chest icon{f 0 1 0}.{PAGE}Note that you can also see {f 0 1 2}whether the{SAUT}treasure chest is open or not{f 0 1 0}.",
-    "fr": ""
+    "fr": "Notez l'emplacement du coffre sur la carte{SAUT}avec une {f 0 1 2}icône de coffre{f 0 1 0}.{PAGE}Elle montre aussi {f 0 1 2}si le coffre est ouvert ou non{f 0 1 0}."
   }
 ]

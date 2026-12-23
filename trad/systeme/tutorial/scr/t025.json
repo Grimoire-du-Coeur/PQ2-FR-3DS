@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Some Shadows have a special barrier{SAUT}known as the {f 0 1 2}Affinity Barrier{f 0 1 0}.",
-    "fr": ""
+    "fr": "Certaines Ombres ont une protection spéciale,{SAUT}la {f 0 1 2}Barrière d'affinité{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "When its Affinity Barrier is up, a Shadow{SAUT}is resistant to your attacks' affinities.{SAUT}However, if you {f 0 1 2}deal enough damage{f 0 1 0} or{SAUT}{f 0 1 2}meet certain other conditions{f 0 1 0}, the barrier{SAUT}will deactivate, and the Shadow's{SAUT}resistance will change.{PAGE}When the Affinity Barrier is deactivated,{SAUT}the {f 0 1 2}Shadow will visibly change{f 0 1 0}. This will{SAUT}also be reflected in the Shadow's data if{SAUT}you Analyze it.",
-    "fr": ""
+    "fr": "Tant qu'elle est active, l'Ombre résiste à{SAUT}l'affinité de vos attaques. Mais si vous{SAUT}{f 0 1 2}infligez assez de dégâts{f 0 1 0} ou {f 0 1 2}remplissez certaines{SAUT}conditions{f 0 1 0}, la barrière tombe et les résistances{SAUT}changent.{PAGE}Quand la Barrière d'affinité tombe,{SAUT}{f 0 1 2}l'apparence de l'Ombre change{f 0 1 0}. Vous le{SAUT}verrez aussi dans ses données, en{SAUT}l'analysant."
   }
 ]

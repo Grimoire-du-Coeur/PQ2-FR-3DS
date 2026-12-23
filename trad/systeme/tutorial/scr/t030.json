@@ -2,6 +2,6 @@
   {
     "id": "EVE_FLAG_QUEST_TUTO_TXT_",
     "en": "By selecting {f 0 1 2}Issue Ticket{f 0 1 0}, you can attend a{SAUT}special screening. As the name implies,{SAUT}it's different from a normal movie! Receive{SAUT}these special missions by selecting{SAUT}{f 0 1 2}Ticket{f 0 1 0} in the {f 0 1 2}theater{f 0 1 0} menu.{PAGE}Also, {f 0 1 2}everyone cast into the special{SAUT}screenings will be Motivated{f 0 1 0}, so{SAUT}that's an opportunity to experiment with{SAUT}your party makeup.",
-    "fr": ""
+    "fr": "{f 0 1 2}Émettre un ticket{f 0 1 0} permet d'assister à une{SAUT}séance spéciale. Comme son nom l'indique,{SAUT}ce n'est pas un film ordinaire ! Ces missions se{SAUT}trouvent dans {f 0 1 2}Ticket{f 0 1 0}, dans le menu du{SAUT}{f 0 1 2}cinéma{f 0 1 0}.{PAGE}De plus, {f 0 1 2}tous ceux qui jouent dans une séance{SAUT}spéciale sont Motivés{f 0 1 0} : l'occasion d'essayer{SAUT}d'autres équipes."
   }
 ]

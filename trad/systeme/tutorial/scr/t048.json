@@ -2,11 +2,11 @@
   {
     "id": "MSG_TUTORIAL_DUNGEON_BAS",
     "en": "Unused{SAUT}{f 3 1 1 0 0 0}Press the {f 0 1 2}X Button{f 0 1 0} to open the menu{SAUT}screen. Here, you can use items or skills,{SAUT}and view your party's status.",
-    "fr": ""
+    "fr": "Unused {f 3 1 1 0 0 0}Appuyez sur le {f 0 1 2}bouton X{f 0 1 0} pour ouvrir le{SAUT}menu. Vous pourrez y utiliser des objets ou{SAUT}des compétences, et voir l'état de l'équipe."
   },
   {
     "id": "MSG_TUTORIAL_DUNGEON_BAS#2",
     "en": "Learn the basic controls and try moving{SAUT}around.",
-    "fr": ""
+    "fr": "Apprenez les commandes de base et essayez de{SAUT}vous déplacer."
   }
 ]

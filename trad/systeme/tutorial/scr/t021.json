@@ -2,16 +2,16 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Skills used by a battle navigator are called{SAUT}{f 0 1 2}Support Skills{f 0 1 0}.",
-    "fr": ""
+    "fr": "Les compétences utilisées par le navigateur de{SAUT}combat sont les {f 0 1 2}Compétences de soutien{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "Support Skills do not use SP. Rather, they{SAUT}use the {f 0 1 2}Party Meter{f 0 1 0}.",
-    "fr": ""
+    "fr": "Elles ne consomment pas de PM, mais la {f 0 1 2}Jauge{SAUT}d'équipe{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes03",
     "en": "Throughout battle, the Party Meter fills{SAUT}whenever {f 0 1 2}a party member attacks a{SAUT}Shadow{f 0 1 0}, and also whenever {f 0 1 2}a party{SAUT}member takes damage{f 0 1 0}. The gauge is{SAUT}completely full at 5 points.{PAGE}Support Skills allow the battle navigator{SAUT}to join in! And since the Party Meter will{SAUT}replenish as long as you keep fighting,{SAUT}you should use Support Skills often.",
-    "fr": ""
+    "fr": "En combat, la Jauge d'équipe monte quand {f 0 1 2}un{SAUT}équipier attaque une Ombre{f 0 1 0}, et aussi quand {f 0 1 2}un{SAUT}équipier subit des dégâts{f 0 1 0}. Elle est pleine à 5{SAUT}points.{PAGE}Grâce au soutien, le navigateur participe au{SAUT}combat ! Et comme la jauge remonte tant que{SAUT}vous vous battez, n'hésitez pas à vous en{SAUT}servir souvent."
   }
 ]

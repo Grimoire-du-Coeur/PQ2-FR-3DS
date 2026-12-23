@@ -2,6 +2,6 @@
   {
     "id": "msg000_MSG",
     "en": "At the shop in the theater, you can{SAUT}{f 0 1 2}Appraise{f 0 1 0} unidentified items. This{SAUT}process will turn ambiguous sundries{SAUT}into useful {f 0 1 2}stat-boosting accessories{f 0 1 0}.{SAUT}Such accessories found in the movies{SAUT}tend to be superior to the ones you can{SAUT}purchase. So get your stuff appraised!",
-    "fr": ""
+    "fr": "À la boutique du cinéma, vous pouvez faire{SAUT}{f 0 1 2}Expertiser{f 0 1 0} les objets non identifiés. De vagues{SAUT}babioles deviennent alors des {f 0 1 2}accessoires qui{SAUT}améliorent vos stats{f 0 1 0}. Ceux qu'on trouve dans{SAUT}les films sont souvent meilleurs que ceux du{SAUT}commerce. Faites-les donc expertiser !"
   }
 ]

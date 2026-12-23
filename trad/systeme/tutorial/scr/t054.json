@@ -2,31 +2,31 @@
   {
     "id": "msg001_MSG",
     "en": "Only accessories have affinity effects.{SAUT}They increase evasion to affinity attacks.",
-    "fr": ""
+    "fr": "Seuls les accessoires ont des effets d'affinité.{SAUT}Ils augmentent l'esquive face aux attaques de{SAUT}cette affinité."
   },
   {
     "id": "msg002_MSG",
     "en": "Weapons with a status ailment bonus{SAUT}will add that to your attack, so that foes{SAUT}might get afflicted with the ailment.",
-    "fr": ""
+    "fr": "Une arme avec un bonus d'altération d'état{SAUT}peut infliger cette altération aux ennemis{SAUT}qu'elle touche."
   },
   {
     "id": "msg003_MSG",
     "en": "If armor has a status ailment bonus, it{SAUT}increases your resistance to that ailment.",
-    "fr": ""
+    "fr": "Une protection avec un bonus d'altération{SAUT}d'état vous rend plus résistant à cette{SAUT}altération."
   },
   {
     "id": "msg004_MSG",
     "en": "Status-increasing effects raise your stats,{SAUT}whether they be from weapons or armor.",
-    "fr": ""
+    "fr": "Les effets d'augmentation améliorent vos{SAUT}stats, qu'ils viennent d'une arme ou d'une{SAUT}protection."
   },
   {
     "id": "msg005_MSG",
     "en": "Weapons with piercing or splash effects {SAUT}can hit multiple targets.",
-    "fr": ""
+    "fr": "Les armes à effet perçant ou de zone  peuvent{SAUT}toucher plusieurs cibles."
   },
   {
     "id": "msg006_MSG",
     "en": "There are other effects that do not work{SAUT}during battles.{PAGE}These effects grant bonuses to{SAUT}post-battle results.",
-    "fr": ""
+    "fr": "D'autres effets ne servent pas pendant les{SAUT}combats.{PAGE}Ils donnent un bonus aux résultats d'après{SAUT}combat."
   }
 ]

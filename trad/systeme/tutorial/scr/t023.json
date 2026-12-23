@@ -2,6 +2,6 @@
   {
     "id": "MSG_BTL_TUTORIAL_001",
     "en": "Recover from your battle wounds via{SAUT}several options in the {f 0 1 2}X Button{f 0 1 0} menu.{PAGE}Use {f 0 1 2}healing items{f 0 1 0}, which are listed under{SAUT}the aptly named ITEM section.{SAUT}Remember, these will be consumed{SAUT}when you use them.{PAGE}Under SKILL, you can use the {f 0 1 2}healing{SAUT}skills{f 0 1 0} of your teammates. Doing this will{SAUT}consume some of their SP.{PAGE}When allies' HP hits 0, they are{SAUT}{f 0 1 2}unconscious{f 0 1 0}, and will remain so until a{SAUT}revival item or skill is used, or until you{SAUT}leave the labyrinth. When all party{SAUT}members lose consciousness, it is{SAUT}{f 0 1 2}Game Over{f 0 1 0}, so be careful!",
-    "fr": ""
+    "fr": "Le menu du {f 0 1 2}bouton X{f 0 1 0} offre plusieurs façons de{SAUT}vous remettre d'un combat.{PAGE}Les {f 0 1 2}objets de soin{f 0 1 0} se trouvent dans OBJET.{SAUT}Attention, chaque objet utilisé est perdu.{PAGE}Dans COMPÉTENCE, vous pouvez utiliser les{SAUT}{f 0 1 2}compétences de soin{f 0 1 0} de vos équipiers. Elles{SAUT}consomment leurs PM.{PAGE}À 0 PV, un allié est {f 0 1 2}inconscient{f 0 1 0}, jusqu'à ce{SAUT}qu'un objet ou une compétence le ranime, ou{SAUT}que vous quittiez le labyrinthe. Si toute{SAUT}l'équipe est inconsciente, c'est le {f 0 1 2}Game{SAUT}Over{f 0 1 0} : prudence !"
   }
 ]

@@ -2,76 +2,76 @@
   {
     "id": "MSG_BGM_000",
     "en": "Randomly play unlocked Persona Q2{SAUT}original BGM",
-    "fr": ""
+    "fr": "Morceaux originaux débloqués de Persona Q2,{SAUT}au hasard"
   },
   {
     "id": "MSG_BGM_001",
     "en": "Persona Q2 original BGM{SAUT}Persona 5 version",
-    "fr": ""
+    "fr": "Morceau original de Persona Q2{SAUT}Version Persona 5"
   },
   {
     "id": "MSG_BGM_002",
     "en": "Persona Q2 original BGM{SAUT}Persona 3 Portable version",
-    "fr": ""
+    "fr": "Morceau original de Persona Q2{SAUT}Version Persona 3 Portable"
   },
   {
     "id": "MSG_BGM_003",
     "en": "Persona Q2 original BGM{SAUT}Persona 4 version",
-    "fr": ""
+    "fr": "Morceau original de Persona Q2{SAUT}Version Persona 4"
   },
   {
     "id": "MSG_BGM_004",
     "en": "Persona Q2 original BGM{SAUT}Persona 3 version",
-    "fr": ""
+    "fr": "Morceau original de Persona Q2{SAUT}Version Persona 3"
   },
   {
     "id": "MSG_BGM_005",
     "en": "From Persona 3",
-    "fr": ""
+    "fr": "Tiré de Persona 3"
   },
   {
     "id": "MSG_BGM_006",
     "en": "From Persona 3 Portable",
-    "fr": ""
+    "fr": "Tiré de Persona 3 Portable"
   },
   {
     "id": "MSG_BGM_007",
     "en": "From Persona Q: Shadow of the Labyrinth",
-    "fr": ""
+    "fr": "Tiré de Persona Q: Shadow of the Labyrinth"
   },
   {
     "id": "MSG_BGM_008",
     "en": "From Persona 4",
-    "fr": ""
+    "fr": "Tiré de Persona 4"
   },
   {
     "id": "MSG_BGM_009",
     "en": "From Persona 4 Golden",
-    "fr": ""
+    "fr": "Tiré de Persona 4 Golden"
   },
   {
     "id": "MSG_BGM_010",
     "en": "From Persona Q: Shadow of the Labyrinth",
-    "fr": ""
+    "fr": "Tiré de Persona Q: Shadow of the Labyrinth"
   },
   {
     "id": "MSG_BGM_011",
     "en": "From Persona 5",
-    "fr": ""
+    "fr": "Tiré de Persona 5"
   },
   {
     "id": "MSG_BGM_012",
     "en": "From Persona 5",
-    "fr": ""
+    "fr": "Tiré de Persona 5"
   },
   {
     "id": "MSG_BGM_013",
     "en": "From Persona 5",
-    "fr": ""
+    "fr": "Tiré de Persona 5"
   },
   {
     "id": "MSG_BGM_014",
     "en": "Randomly play all BGM in the list{SAUT}(including DLC)",
-    "fr": ""
+    "fr": "Tous les morceaux de la liste, au hasard{SAUT}(DLC compris)"
   }
 ]

@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_DLC_BATTLEB",
     "en": "You can now select the {f 0 1 2}battle music{f 0 1 0}.{SAUT}Press the X Button to open the menu, and{SAUT}you can choose the music under {f 0 1 2}Battle BGM{f 0 1 0}{SAUT}in the {f 0 1 2}System{f 0 1 0} menu.{PAGE}You can also purchase additional BGM{SAUT}under {f 0 1 2}DLC{f 0 1 0} on the title screen.",
-    "fr": ""
+    "fr": "Vous pouvez désormais choisir la {f 0 1 2}musique de{SAUT}combat{f 0 1 0}. Ouvrez le menu avec le bouton X,{SAUT}puis choisissez {f 0 1 2}Musique de combat{f 0 1 0} dans{SAUT}{f 0 1 2}Système{f 0 1 0}.{PAGE}D'autres musiques s'achètent dans {f 0 1 2}DLC{f 0 1 0},{SAUT}sur l'écran titre."
   }
 ]

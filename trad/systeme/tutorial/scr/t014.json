@@ -2,6 +2,6 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Ending a battle with an All-out Attack will{SAUT}trigger a {f 0 1 2}finishing bonus{f 0 1 0}, which awards{SAUT}additional experience points!",
-    "fr": ""
+    "fr": "Finir un combat par un Assaut général donne un{SAUT}{f 0 1 2}bonus final{f 0 1 0} : des points d'expérience en{SAUT}plus !"
   }
 ]

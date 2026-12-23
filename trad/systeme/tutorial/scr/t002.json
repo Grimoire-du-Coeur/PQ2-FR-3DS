@@ -2,51 +2,51 @@
   {
     "id": "MSG_TUTORIAL_TIZU",
     "en": "\"The Map\"{SAUT}Learn {f 0 1 2}how to fill in the map{f 0 1 0}.",
-    "fr": ""
+    "fr": "« La carte »{SAUT}Apprenez à {f 0 1 2}remplir la carte{f 0 1 0}."
   },
   {
     "id": "MSG_TUTORIAL_MAP_0",
     "en": "The {f 0 1 2}map{f 0 1 0} can be viewed on the lower{SAUT}screen. Filling in the map is key to your{SAUT}escape from this world.",
-    "fr": ""
+    "fr": "La {f 0 1 2}carte{f 0 1 0} s'affiche sur l'écran du bas. La{SAUT}remplir est essentiel pour vous échapper de ce{SAUT}monde."
   },
   {
     "id": "MSG_TUTORIAL_MAP_1",
     "en": "Expand or shrink the map by pressing the{SAUT}{f 0 1 2}Y Button{f 0 1 0} or by double-tapping the map.",
-    "fr": ""
+    "fr": "Agrandissez ou réduisez la carte avec le {f 0 1 2}bouton{SAUT}Y{f 0 1 0}, ou en la touchant deux fois."
   },
   {
     "id": "MSG_TUTORIAL_MAP_2",
     "en": "Tap the {f 0 1 2}compass{f 0 1 0} in the upper left, and{SAUT}the map will rotate to match the direction{SAUT}you are facing.",
-    "fr": ""
+    "fr": "Touchez la {f 0 1 2}boussole{f 0 1 0} en haut à gauche pour{SAUT}orienter la carte dans la direction où vous{SAUT}regardez."
   },
   {
     "id": "MSG_TUTORIAL_MAP_3",
     "en": "Tap the {f 0 1 2}pencil tool{f 0 1 0}, and you'll be able to{SAUT}draw walls on the map.",
-    "fr": ""
+    "fr": "Touchez le {f 0 1 2}crayon{f 0 1 0} pour tracer des murs sur la{SAUT}carte."
   },
   {
     "id": "MSG_TUTORIAL_MAP_4",
     "en": "Tap the {f 0 1 2}brush tool{f 0 1 0} to color in floor spaces.",
-    "fr": ""
+    "fr": "Touchez le {f 0 1 2}pinceau{f 0 1 0} pour colorier les cases du{SAUT}sol."
   },
   {
     "id": "MSG_TUTORIAL_MAP_5",
     "en": "Change the brush tool's color with the{SAUT}{f 0 1 2}color palette{f 0 1 0}.",
-    "fr": ""
+    "fr": "Changez la couleur du pinceau avec la {f 0 1 2}palette{SAUT}de couleurs{f 0 1 0}."
   },
   {
     "id": "MSG_TUTORIAL_MAP_6",
     "en": "{f 0 1 2}(1) The eraser tool{f 0 1 0} removes walls.{SAUT}{f 0 1 2}(2) The dustcloth tool{f 0 1 0} erases floors.",
-    "fr": ""
+    "fr": "{f 0 1 2}(1) La gomme{f 0 1 0} efface les murs. {f 0 1 2}(2) Le{SAUT}chiffon{f 0 1 0} efface le sol."
   },
   {
     "id": "MSG_TUTORIAL_MAP_7_1",
     "en": "Floor spaces get filled in automatically{SAUT}just by walking on them, but you'll have{SAUT}to {f 0 1 2}mark down walls yourself{f 0 1 0}. Refer to{SAUT}{f 0 1 2}HELP{f 0 1 0} at the bottom right of the map for{SAUT}more information.",
-    "fr": ""
+    "fr": "Le sol se remplit tout seul quand vous marchez{SAUT}dessus, mais c'est à vous de {f 0 1 2}tracer les murs{f 0 1 0}.{SAUT}Pour en savoir plus, touchez {f 0 1 2}AIDE{f 0 1 0} en bas à{SAUT}droite de la carte."
   },
   {
     "id": "MSG_TUTORIAL_MAP_7_2",
     "en": "Floor spaces get filled in automatically{SAUT}just by walking on them, but you'll have{SAUT}to {f 0 1 2}mark down walls yourself{f 0 1 0}.",
-    "fr": ""
+    "fr": "Le sol se remplit tout seul quand vous marchez{SAUT}dessus, mais c'est à vous de {f 0 1 2}tracer les murs{f 0 1 0}."
   }
 ]
