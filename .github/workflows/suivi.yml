@@ -55,6 +55,7 @@ concurrency:
 jobs:
   suivi:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write        # pousser la branche « suivi »
       pull-requests: read    # gh pr list
