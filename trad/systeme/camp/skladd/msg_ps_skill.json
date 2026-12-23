@@ -13,7 +13,7 @@
   {
     "id": "msg_ps_skill_rmskill",
     "en": "All skill slots are currently full.{SAUT}Please select a skill to erase.",
-    "fr": "Tous les emplacements de compétences sont occupés.{SAUT}Veuillez supprimer une compétence."
+    "fr": "Tous les emplacements sont occupés.{SAUT}Choisissez une compétence à effacer."
   },
   {
     "id": "msg_ps_skill_rmskill_q",
