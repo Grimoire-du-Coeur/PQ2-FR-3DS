@@ -17,7 +17,7 @@
   {
     "id": "S03_DG_GIMMICK_SWITCH_MS",
     "en": "The switch has already been flipped{SAUT}firmly into its other position.",
-    "fr": "L'interrupteur a déjà été fermement actionné fermement en son sens inverse."
+    "fr": "L'interrupteur est déjà enclenché{SAUT}à fond dans l'autre sens."
   },
   {
     "id": "S04_DG_GIMMICK_CHANGE_SW",
@@ -32,7 +32,7 @@
   {
     "id": "S06_DG_GIMMICK_CHANGE_SE",
     "en": "The searchlights have been shut off.",
-    "fr": "Les projecteurs ont été eteints."
+    "fr": "Les projecteurs ont été éteints."
   },
   {
     "id": "S07_DG_GIMMICK_CHANGE_SE",
