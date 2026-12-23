@@ -194,49 +194,49 @@
     "id": "MSG_028",
     "locuteur": "Nagi",
     "en": "Hikari-san, if you believe the movie{SAUT}should remain as is, then I'm fine{SAUT}with it as well...{PAGE}However, I'd only support that decision{SAUT}if you truly want it. I don't want you to{SAUT}repress your true self.",
-    "fr": ""
+    "fr": "Hikari, si vous pensez que le film{SAUT}doit rester tel quel, cela me{SAUT}convient également...{PAGE}Mais je ne soutiendrai ce choix que si{SAUT}vous le voulez vraiment. Je ne veux pas{SAUT}vous réprimez votre vrai moi."
   },
   {
     "id": "MSG_029",
     "locuteur": "Hikari",
     "en": "My... true self? That movie... I...",
-    "fr": ""
+    "fr": "Mon... vrai moi ? Ce film... Je..."
   },
   {
     "id": "SEL_030",
     "choix": true,
     "en": "You're okay with how it is now?{OPTION}Don't you want a different ending?",
-    "fr": ""
+    "fr": "La fin actuelle te convient ?{OPTION}Tu ne veux pas une autre fin ?"
   },
   {
     "id": "MSG_031",
     "locuteur": "Hikari",
     "en": "At first, I thought it was fine as is...{SAUT}But, now...",
-    "fr": ""
+    "fr": "Au début, je pensais que c'était bien{SAUT}ainsi... Mais maintenant..."
   },
   {
     "id": "MSG_032",
     "locuteur": "Hikari",
     "en": "A different ending? I hadn't even{SAUT}thought of that...",
-    "fr": ""
+    "fr": "Une fin différente ? Je n'y avais{SAUT}même pas pensé..."
   },
   {
     "id": "MSG_033",
     "locuteur": "Yusuke",
     "en": "Well then, for example―if you were{SAUT}that dinosaur, what would you want{SAUT}to do, Hikari?",
-    "fr": ""
+    "fr": "Eh bien, par exemple... si tu étais{SAUT}cette dinosaure, que voudrais-tu{SAUT}faire, Hikari ?"
   },
   {
     "id": "MSG_034",
     "locuteur": "Hikari",
     "en": "Me?{PAGE}......",
-    "fr": ""
+    "fr": "Moi ?{PAGE}......"
   },
   {
     "id": "MSG_034_5",
     "locuteur": "Hikari",
     "en": "But... the other dinosaurs...",
-    "fr": ""
+    "fr": "Mais... les autres dinosaures..."
   },
   {
     "id": "MSG_035",
