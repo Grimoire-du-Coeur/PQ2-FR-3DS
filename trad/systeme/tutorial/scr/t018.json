@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "In the labyrinths, you may encounter{SAUT}{f 0 1 2}special golden Shadows{f 0 1 0}.",
-    "fr": ""
+    "fr": "Dans les labyrinthes, vous croiserez parfois{SAUT}{f 0 1 2}des Ombres dorées{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "When you defeat them, you may receive{SAUT}{f 0 1 2}greater rewards than you would from{SAUT}normal Shadows{f 0 1 0}. Also, golden Shadows{SAUT}may have special skills and resistances, so{SAUT}remember to Analyze them while you fight.",
-    "fr": ""
+    "fr": "Les vaincre peut rapporter {f 0 1 2}de meilleures{SAUT}récompenses que les Ombres normales{f 0 1 0}. Elles ont{SAUT}parfois des compétences et des résistances{SAUT}particulières : pensez à les analyser pendant le{SAUT}combat."
   }
 ]

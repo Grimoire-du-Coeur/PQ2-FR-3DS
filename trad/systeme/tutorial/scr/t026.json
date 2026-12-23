@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "The {f 0 1 2}PERSONA{f 0 1 0} option has been added to{SAUT}the {f 0 1 2}X Button menu{f 0 1 0}.",
-    "fr": ""
+    "fr": "L'option {f 0 1 2}PERSONA{f 0 1 0} est maintenant disponible{SAUT}dans le {f 0 1 2}menu du bouton X{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "You can assign Sub-Personas at {f 0 1 2}any time{SAUT}outside of battles{f 0 1 0}.{SAUT}　{SAUT}Keep in mind that once in battle, you can't{SAUT}use Sub-Personas not assigned to anyone.",
-    "fr": ""
+    "fr": "Vous pouvez attribuer les Sous-Personae {f 0 1 2}à{SAUT}tout moment hors combat{f 0 1 0}.{SAUT}　{SAUT}En combat, une Sous-Persona qui n'est{SAUT}attribuée à personne est inutilisable."
   }
 ]

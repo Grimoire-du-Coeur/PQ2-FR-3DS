@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_DLC_ITEM",
     "en": "{f 0 1 2}Extra items{f 0 1 0} are now available! Purchase{SAUT}them under {f 0 1 2}DLC{f 0 1 0} on the title screen,{SAUT}then claim them under the Talk option{SAUT}in the shop.",
-    "fr": ""
+    "fr": "Des {f 0 1 2}objets bonus{f 0 1 0} sont disponibles !{SAUT}Achetez-les dans {f 0 1 2}DLC{f 0 1 0}, sur l'écran titre,{SAUT}puis récupérez-les à la boutique avec Parler."
   }
 ]

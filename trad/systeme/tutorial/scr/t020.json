@@ -2,16 +2,16 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "In battle, if you {f 0 1 2}knock down all enemies{f 0 1 0},{SAUT}you'll have the option of an {f 0 1 2}All-out Attack{f 0 1 0}.",
-    "fr": ""
+    "fr": "En combat, si vous {f 0 1 2}mettez à terre tous les{SAUT}ennemis{f 0 1 0}, vous pouvez lancer un {f 0 1 2}Assaut{SAUT}général{f 0 1 0}."
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "This is when every one of your allies{SAUT}{f 0 1 2}damages every enemy{f 0 1 0} at the same time.",
-    "fr": ""
+    "fr": "Tous vos alliés {f 0 1 2}frappent alors tous les ennemis{f 0 1 0}{SAUT}en même temps."
   },
   {
     "id": "BTL_TUTORIAL_mes03",
     "en": "All-out Attacks are influenced by how{SAUT}strong everyone in your party is, so equip{SAUT}your friends with fierce weaponry to{SAUT}watch them devastate your foes!",
-    "fr": ""
+    "fr": "La puissance de l'Assaut général dépend de la{SAUT}force de toute l'équipe. Équipez bien vos{SAUT}amis, et regardez-les tout dévaster !"
   }
 ]

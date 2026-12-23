@@ -2,6 +2,6 @@
   {
     "id": "PARTY_EDIT_TEAM",
     "en": "The {f 0 1 2}Arrange{f 0 1 0} option lets you place {f 0 1 2}up to{SAUT}five allies{f 0 1 0} in your formation, three of{SAUT}which can be in either the {f 0 1 2}front row{f 0 1 0},{SAUT}or the {f 0 1 2}back row{f 0 1 0}.{PAGE}Allies in your front row will be targeted{SAUT}more frequently, but they'll be able to{SAUT}hit the enemies' back row with physical{SAUT}attacks. Meanwhile, allies in your back{SAUT}row won't be targeted as much, but{SAUT}they also cannot reach the enemies'{SAUT}back row with their physical attacks.{PAGE}So choose your party formation{SAUT}strategically, taking into account each{SAUT}ally's HP and fighting style.",
-    "fr": ""
+    "fr": "{f 0 1 2}Former{f 0 1 0} permet de placer {f 0 1 2}jusqu'à cinq alliés{f 0 1 0}{SAUT}dans l'équipe, dont trois au plus à l'{f 0 1 2}avant{f 0 1 0} ou{SAUT}à l'{f 0 1 2}arrière{f 0 1 0}.{PAGE}À l'avant, vos alliés sont visés plus souvent,{SAUT}mais leurs attaques physiques atteignent{SAUT}l'arrière ennemi. À l'arrière, ils sont moins{SAUT}visés, mais leurs attaques physiques{SAUT}n'atteignent pas l'arrière ennemi.{PAGE}Formez donc votre équipe avec soin, selon les{SAUT}PV et le style de combat de chacun."
   }
 ]

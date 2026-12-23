@@ -2,21 +2,21 @@
   {
     "id": "MSG_SC_TUTORIAL_0",
     "en": "If you tap an icon and drag it along{SAUT}{f 0 1 2}while the pencil tool is selected{f 0 1 0}...{PAGE}Then you can {f 0 1 2}place that icon on the map{f 0 1 0}.{PAGE}For example, you can mark shortcuts with{SAUT}their own designated {f 0 1 2}icon{f 0 1 0}.{PAGE}That icon will {f 0 1 2}automatically display{f 0 1 0}{SAUT}the travel direction of the shortcut.",
-    "fr": ""
+    "fr": "Si vous touchez une icône et la faites glisser{SAUT}{f 0 1 2}quand le crayon est sélectionné{f 0 1 0}...{PAGE}Vous pouvez {f 0 1 2}la placer sur la carte{f 0 1 0}.{PAGE}Par exemple, les raccourcis ont une {f 0 1 2}icône{f 0 1 0} qui{SAUT}leur est réservée.{PAGE}Elle {f 0 1 2}affiche d'elle-même{f 0 1 0} le sens de passage du{SAUT}raccourci."
   },
   {
     "id": "MSG_SC_TUTORIAL_1",
     "en": "Any icons placed by mistake can be{SAUT}deleted by {f 0 1 2}dragging them to the trash can{f 0 1 0}.",
-    "fr": ""
+    "fr": "Une icône mal placée ? Supprimez-la en la{SAUT}{f 0 1 2}faisant glisser dans la corbeille{f 0 1 0}."
   },
   {
     "id": "MSG_SC_TUTORIAL_2",
     "en": "A mistake in drawing walls or floors is{SAUT}fixed with the {f 0 1 2}UNDO button{f 0 1 0}.",
-    "fr": ""
+    "fr": "Une erreur sur un mur ou un sol se corrige avec{SAUT}le {f 0 1 2}bouton ANNULER{f 0 1 0}."
   },
   {
     "id": "MSG_SC_TUTORIAL_3",
     "en": "Your map has many other functions{SAUT}as well. Details can be found under{SAUT}{f 0 1 2}HELP{f 0 1 0} at the map's bottom right.{SAUT}Don't forget to fill it in as you{SAUT}explore; you'll thank yourself later!",
-    "fr": ""
+    "fr": "Votre carte a bien d'autres fonctions. Tout{SAUT}est expliqué dans {f 0 1 2}AIDE{f 0 1 0}, en bas à droite de la{SAUT}carte. Remplissez-la au fil de l'exploration :{SAUT}vous vous remercierez plus tard !"
   }
 ]

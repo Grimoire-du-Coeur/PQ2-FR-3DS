@@ -2,16 +2,16 @@
   {
     "id": "msg000_MSG",
     "en": "With {f 0 1 2}Special Fusion{f 0 1 0}, you can create{SAUT}particularly unique Personas.",
-    "fr": ""
+    "fr": "La {f 0 1 2}Fusion spéciale{f 0 1 0} permet de créer des Personae{SAUT}vraiment uniques."
   },
   {
     "id": "msg001_MSG",
     "en": "The caveat is that {f 0 1 2}these unique Personas{SAUT}require certain others for their fusions{f 0 1 0}.",
-    "fr": ""
+    "fr": "Mais attention, {f 0 1 2}ces Personae uniques exigent{SAUT}d'en fusionner d'autres bien précises{f 0 1 0}."
   },
   {
     "id": "msg002_MSG",
     "en": "While difficult, {f 0 1 2}every Special Fusion will{SAUT}result in a Persona that is quite strong{f 0 1 0}.{PAGE}Special Fusions can be a huge asset to{SAUT}your party!",
-    "fr": ""
+    "fr": "C'est difficile, mais {f 0 1 2}chaque Fusion spéciale{SAUT}donne une Persona très puissante{f 0 1 0}.{PAGE}Un atout énorme pour votre équipe !"
   }
 ]

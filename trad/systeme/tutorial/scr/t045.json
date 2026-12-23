@@ -2,11 +2,11 @@
   {
     "id": "msg000_MSG",
     "en": "You can perform a {f 0 1 2}Persona Fusion{f 0 1 0},{SAUT}where you fuse multiple Personas{SAUT}together to summon a new one.{PAGE}{f 0 1 2}You will lose the original Personas{f 0 1 0}, but{SAUT}the resulting one will inherit some of{SAUT}their skills, and its level may be higher{SAUT}{f 0 1 2}(although it can't exceed your own level){f 0 1 0}.{PAGE}Your own level is called the {f 0 1 2}Wild Level{f 0 1 0},{SAUT}and it is the highest in the party.",
-    "fr": ""
+    "fr": "La {f 0 1 2}Fusion de Personae{f 0 1 0} réunit plusieurs Personae{SAUT}pour en invoquer une nouvelle.{PAGE}{f 0 1 2}Vous perdez celles de départ{f 0 1 0}, mais la nouvelle{SAUT}hérite d'une partie de leurs compétences, et{SAUT}son niveau peut être plus élevé {f 0 1 2}(sans dépasser{SAUT}le vôtre){f 0 1 0}.{PAGE}Votre niveau s'appelle le {f 0 1 2}Niveau Wild{f 0 1 0} : c'est{SAUT}le plus haut de l'équipe."
   },
   {
     "id": "msg001_MSG",
     "en": "You can also prevent losing a Persona{SAUT}to fusion by making a copy of it{SAUT}beforehand. In the 2-Layer Fusion{SAUT}menu, press the {f 0 1 2}X Button{f 0 1 0} while the{SAUT}Persona is selected, and you can then{SAUT}turn the {f 0 1 2}copy{f 0 1 0} option on or off.{PAGE}If you don't make a copy of either{SAUT}Persona, then fusing them costs no{SAUT}money. They will simply be lost.{PAGE}If you do decide to copy a Persona,{SAUT}then you will have to {f 0 1 2}pay yen to fuse it{f 0 1 0}.{PAGE}The price will be the same as when you{SAUT}summon a Persona from the \"Persona{SAUT}Film.\" Try many different fusion combos{SAUT}to make your party super-strong!",
-    "fr": ""
+    "fr": "Pour ne pas perdre une Persona, faites-en une{SAUT}copie avant la fusion. Dans la Fusion à 2,{SAUT}sélectionnez la Persona et appuyez sur le {f 0 1 2}bouton{SAUT}X{f 0 1 0} pour activer ou non la {f 0 1 2}copie{f 0 1 0}.{PAGE}Sans copie, la fusion est gratuite, mais les{SAUT}Personae sont perdues.{PAGE}Si vous en copiez une, il faudra {f 0 1 2}payer la fusion{SAUT}en yens{f 0 1 0}.{PAGE}Le prix est le même que pour l'invoquer depuis{SAUT}les « Films de Persona ». Essayez toutes sortes{SAUT}de fusions pour avoir une équipe surpuissante !"
   }
 ]

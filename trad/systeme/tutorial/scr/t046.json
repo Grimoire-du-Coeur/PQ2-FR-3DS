@@ -2,21 +2,21 @@
   {
     "id": "msg000_MSG",
     "en": "When you {f 0 1 2}sell material{f 0 1 0} from a labyrinth,{SAUT}{f 0 1 2}new items might become available{f 0 1 0}.",
-    "fr": ""
+    "fr": "Quand vous {f 0 1 2}vendez des matériaux{f 0 1 0} des{SAUT}labyrinthes, {f 0 1 2}de nouveaux articles peuvent{SAUT}apparaître{f 0 1 0}."
   },
   {
     "id": "msg001_MSG",
     "en": "Some of these new items may require{SAUT}{f 0 1 2}multiple units of the same material{f 0 1 0}.{PAGE}{f 0 1 2}WANTED{f 0 1 0} will appear next to an item{SAUT}that needs more material from the{SAUT}labyrinth to make it available.",
-    "fr": ""
+    "fr": "Certains demandent {f 0 1 2}plusieurs exemplaires du{SAUT}même matériau{f 0 1 0}.{PAGE}{f 0 1 2}WANTED{f 0 1 0} s'affiche à côté d'un article quand il{SAUT}manque des matériaux du labyrinthe pour le{SAUT}proposer."
   },
   {
     "id": "msg002_MSG",
     "en": "Press the {f 0 1 2}Y Button{f 0 1 0} to see more details{SAUT}of the materials you are lacking.{PAGE}The details will tell you {f 0 1 2}how and where{SAUT}to obtain the material{f 0 1 0}.",
-    "fr": ""
+    "fr": "Appuyez sur le {f 0 1 2}bouton Y{f 0 1 0} pour voir le détail des{SAUT}matériaux manquants.{PAGE}Vous saurez {f 0 1 2}où et comment les obtenir{f 0 1 0}."
   },
   {
     "id": "msg003_MSG",
     "en": "Just remember; when you sell your{SAUT}materials, not only will you receive{SAUT}money, but a new item might get{SAUT}manufactured. So always check to see if{SAUT}you can buy anything new.",
-    "fr": ""
+    "fr": "Retenez bien ceci : vendre des matériaux{SAUT}rapporte de l'argent, mais peut aussi faire{SAUT}naître un nouvel article. Vérifiez toujours s'il{SAUT}y a du nouveau en vente."
   }
 ]

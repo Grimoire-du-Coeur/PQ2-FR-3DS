@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_RED_OTAKARA",
     "en": "{f 0 1 2}Red Treasure Spots{f 0 1 0} appear in labyrinths{SAUT}where the boss has been defeated.{SAUT}Searching these spots will usually turn{SAUT}up a local Shadow or two. This is useful{SAUT}when you feel like a good, quick fight!",
-    "fr": ""
+    "fr": "Des {f 0 1 2}Points de trésor rouges{f 0 1 0} apparaissent dans{SAUT}les labyrinthes dont le boss a été vaincu. Les{SAUT}fouiller attire souvent une Ombre ou deux.{SAUT}Pratique quand vous avez envie d'un bon petit{SAUT}combat !"
   }
 ]

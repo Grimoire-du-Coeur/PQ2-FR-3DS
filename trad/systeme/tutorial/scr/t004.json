@@ -2,6 +2,6 @@
   {
     "id": "MSG_TUTORIAL_ENEMY_UI",
     "en": "The {f 0 1 2}proximity gauge{f 0 1 0} displays the {f 0 1 2}risk of a{SAUT}battle occurring{f 0 1 0}.{PAGE}Gray means you are {f 0 1 2}safe{f 0 1 0}. As you move, it{SAUT}goes green, then yellow, and finally red.{PAGE}Red means {f 0 1 2}a battle is imminent{f 0 1 0}, so keep{SAUT}an eye on this gauge!",
-    "fr": ""
+    "fr": "La {f 0 1 2}jauge de proximité{f 0 1 0} indique le {f 0 1 2}risque de{SAUT}combat{f 0 1 0}.{PAGE}Grise, vous êtes {f 0 1 2}en sécurité{f 0 1 0}. À mesure que{SAUT}vous avancez, elle passe au vert, au jaune,{SAUT}puis au rouge.{PAGE}Rouge, {f 0 1 2}le combat est imminent{f 0 1 0} : gardez{SAUT}toujours un œil sur cette jauge !"
   }
 ]

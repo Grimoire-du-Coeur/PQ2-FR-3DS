@@ -2,11 +2,11 @@
   {
     "id": "BTL_TUTORIAL_mes01",
     "en": "Some skills can inflict {f 0 1 2}status ailments{f 0 1 0},{SAUT}which are negative effects on characters.{PAGE}Status ailments may prevent someone{SAUT}from acting, or even deal damage.{PAGE}If allies are afflicted with status ailments,{SAUT}try to cure them as soon as possible!",
-    "fr": ""
+    "fr": "Certaines compétences infligent des {f 0 1 2}altérations{SAUT}d'état{f 0 1 0}, des effets néfastes.{PAGE}Elles peuvent empêcher d'agir, ou même{SAUT}infliger des dégâts.{PAGE}Si vos alliés en souffrent, soignez-les au plus{SAUT}vite !"
   },
   {
     "id": "BTL_TUTORIAL_mes02",
     "en": "Also, keep in mind that it's not just your{SAUT}team that's vulnerable to status ailments;{SAUT}you can inflict them on Shadows, too!{SAUT}Search among your team members for{SAUT}attacks or skills that have a chance of{SAUT}causing a status ailment, and use them to{SAUT}your advantage.",
-    "fr": ""
+    "fr": "Votre équipe n'est pas la seule à les craindre :{SAUT}vous pouvez aussi en infliger aux Ombres !{SAUT}Cherchez parmi vos équipiers les attaques et les{SAUT}compétences qui en provoquent, et{SAUT}profitez-en."
   }
 ]
