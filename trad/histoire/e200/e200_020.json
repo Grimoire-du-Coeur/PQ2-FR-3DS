@@ -18,14 +18,14 @@
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "It appears to be based on the principle{SAUT}of majority rule.{PAGE}The movie makes it pretty clear that{SAUT}whatever most people agree with is{SAUT}correct, and no other opinions are valid.",
-    "fr": "On dirait que tout repose sur le principe{SAUT}de la majorité.{PAGE}Le film montre que l'opinion de la{SAUT}majorité est considérée comme juste,{SAUT}sans aucun autre avis possible. "
+    "fr": "On dirait que tout repose sur le principe{SAUT}de la majorité.{PAGE}Le film montre que l'opinion de la{SAUT}majorité est considérée comme juste,{SAUT}sans aucun autre avis possible."
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Whatever most people agree with, huh?{SAUT}That's not really our kinda thing.{PAGE}I mean, we USED to choose our targets{SAUT}based on their rep in society...",
-    "fr": "Ce que la majorité considère comme{SAUT}juste, hein ? C'est pas vraiment{SAUT}notre truc.{PAGE}J'veux dire, ON choisissait nos{SAUT}cibles par rapport à leur{SAUT}réputation dans la société."
+    "fr": "Ce que la majorité considère comme{SAUT}juste, hein ? C'est pas vraiment{SAUT}notre truc.{PAGE}J'veux dire, AVANT, on choisissait nos{SAUT}cibles par rapport à leur{SAUT}réputation dans la société."
   },
   {
     "id": "MSG_004",
@@ -39,7 +39,7 @@
     "locuteur": "Morgana",
     "locuteur_fr": "",
     "en": "But now, we know better.{PAGE}We exact our justice without being{SAUT}influenced by society's whims―that's{SAUT}how the Phantom Thieves do things.",
-    "fr": "Mais désomrais, nous en{SAUT}savons d'avantage.{PAGE}On rend notre justice sans céder{SAUT}aux caprices de la société, c'est{SAUT}ainsi qu'agissent les Voleurs Fantômes."
+    "fr": "Mais désormais, nous en{SAUT}savons davantage.{PAGE}On rend notre justice sans céder{SAUT}aux caprices de la société, c'est{SAUT}ainsi qu'agissent les Voleurs Fantômes."
   },
   {
     "id": "MSG_005_05",
@@ -122,7 +122,7 @@
     "id": "MSG_016",
     "locuteur": "Haru",
     "en": "Mmhm―how anyone disrupting the{SAUT}peace is evil and everyone constantly{SAUT}worries how others feel and think...{PAGE}The same could be said about the{SAUT}Kamoshidaman movie too―why are{SAUT}the stories like that?",
-    "fr": "Mmh... que troubler la paix fait{SAUT}fait de vous un ennemi, et qu'on craint{SAUT}sans cesse le regard des autres...{PAGE}On pourrait en dire autant du film{SAUT}sur Kamoshidaman... pourquoi ces{SAUT}histoires sont-elles ainsi ?"
+    "fr": "Mmh... que troubler la paix{SAUT}fait de vous un ennemi, et qu'on craint{SAUT}sans cesse le regard des autres...{PAGE}On pourrait en dire autant du film{SAUT}sur Kamoshidaman... pourquoi ces{SAUT}histoires sont-elles ainsi ?"
   },
   {
     "id": "MSG_017",
@@ -158,7 +158,7 @@
     "id": "MSG_022",
     "locuteur": "Haru",
     "en": "Huh? You didn't think anything was{SAUT}off about it?",
-    "fr": "Hein ? Tu n'a rien trouvé{SAUT}de bizarre là-dedans ?"
+    "fr": "Hein ? Tu n'as rien trouvé{SAUT}de bizarre là-dedans ?"
   },
   {
     "id": "MSG_023",
@@ -170,7 +170,7 @@
     "id": "MSG_024",
     "locuteur": "Ryuji",
     "en": "Deep down, that dinosaur wants to save{SAUT}her bud, but no one's willing to help,{SAUT}so she can't... That's a real bummer.",
-    "fr": "Au fond, cette dinosaure veut sauver{SAUT}sa pote, mais personne veut l'aider,{SAUT}alors elle peut pas... C'est vraiment nul. "
+    "fr": "Au fond, cette dinosaure veut sauver{SAUT}sa pote, mais personne veut l'aider,{SAUT}alors elle peut pas... C'est vraiment nul."
   },
   {
     "id": "MSG_025",
@@ -182,7 +182,7 @@
     "id": "MSG_026",
     "locuteur": "Morgana",
     "en": "Still, it's possible that they could get{SAUT}rescued―then everyone would be safe,{SAUT}right?{PAGE}I think it's nonsense to make decisions{SAUT}without even trying first.",
-    "fr": "Pourtant, il y a un chance qu'elle s'en{SAUT}sorte... et tout le monde serait sain{SAUT}et sauf, non ?{PAGE}Je pense que c'est absurde de décider{SAUT}quoi que ce soit sans même avoir{SAUT}essayé avant."
+    "fr": "Pourtant, il y a une chance qu'elle s'en{SAUT}sorte... et tout le monde serait sain{SAUT}et sauf, non ?{PAGE}Je pense que c'est absurde de décider{SAUT}quoi que ce soit sans même avoir{SAUT}essayé avant."
   },
   {
     "id": "MSG_027",
