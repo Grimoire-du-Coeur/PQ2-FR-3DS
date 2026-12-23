@@ -9,6 +9,8 @@
   <img src="https://img.shields.io/badge/test%C3%A9%20sur-Azahar-FF5A1F?style=for-the-badge&labelColor=0D0D0D" alt="testé sur Azahar">
 </p>
 
+**Fiche du jeu : [personalegrimoireducoeur.fr/jeux/persona-q2-new-cinema-labyrinth-fr](https://personalegrimoireducoeur.fr/jeux/persona-q2-new-cinema-labyrinth-fr/)**
+
 <img src="assets/jaquette.jpg" align="right" width="230" alt="Jaquette de Persona Q2: New Cinema Labyrinth">
 
 **Fan-traduction française de *Persona Q2: New Cinema Labyrinth*** sur
@@ -150,7 +152,7 @@ vraie console avec Luma3DS, et pour décrypter son jeu, tout est expliqué
 dans **[docs/JOUER.md](docs/JOUER.md)**. Il faut Python 3.10 ou plus récent.
 
 Les versions publiques seront distribuées uniquement sous forme de
-**patch**, à appliquer sur sa propre copie du jeu.
+**patch**, à appliquer sur sa propre copie du jeu. Quand il sortira, il sera présenté sur la [fiche du jeu](https://personalegrimoireducoeur.fr/jeux/persona-q2-new-cinema-labyrinth-fr/) du site.
 
 <img src="assets/separateur.svg" width="100%" alt="">
 
@@ -188,3 +190,9 @@ fans, sans aucun but commercial.
 
 - Outils de ce dépôt : licence [MIT](LICENSE).
 - Texte français (`trad/`) : licence [CC BY-NC-SA 4.0](LICENSE).
+
+<img src="assets/separateur.svg" width="100%" alt="">
+
+## Liens
+
+- [Fiche du jeu sur le site](https://personalegrimoireducoeur.fr/jeux/persona-q2-new-cinema-labyrinth-fr/)
