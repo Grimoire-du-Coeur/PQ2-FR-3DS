@@ -17,7 +17,7 @@
     "id": "SEL_002",
     "choix": true,
     "en": "We're glad to have you back.{OPTION}You really owe us a favor now.",
-    "fr": "Bon retour parmi nous.{OPTION}Vous nous en devait une."
+    "fr": "Bon retour parmi nous.{OPTION}Vous nous en devez une."
   },
   {
     "id": "MSG_003",
@@ -29,7 +29,7 @@
     "id": "MSG_004",
     "locuteur": "Haru",
     "en": "Mmhm, I'll put myself to use so I can{SAUT}repay everyone's kindness.",
-    "fr": "Hmm, Je vais me rendre utile afin de{SAUT}pouvoir rendre à chacun sa{SAUT}gentillesse."
+    "fr": "Hmm, je vais me rendre utile afin de{SAUT}pouvoir rendre à chacun sa{SAUT}gentillesse."
   },
   {
     "id": "MSG_005",
@@ -41,6 +41,6 @@
     "id": "MSG_006",
     "locuteur": "Haru",
     "en": "Mmhm, I'll do everything I can too―{SAUT}just you watch.",
-    "fr": "Hmm, Je ferai tout mon possible{SAUT}aussi, vous verrez."
+    "fr": "Hmm, je ferai tout mon possible{SAUT}aussi, vous verrez."
   }
 ]
