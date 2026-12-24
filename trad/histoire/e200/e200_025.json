@@ -4,43 +4,43 @@
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Well, it's time for us to get back into{SAUT}the action. Add us into the front line{SAUT}when you'd like to change up the party.",
-    "fr": ""
+    "fr": "Bien, il est temps de retourner dans{SAUT}l'action. Place-nous en première ligne{SAUT}si tu veux modifier l'équipe."
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "I apologize for the trouble we've caused.{SAUT}We'll continue to do our best from here{SAUT}on out.",
-    "fr": ""
+    "fr": "Désolée pour le dérangement causé. Nous{SAUT}continuerons à faire de notre mieux{SAUT}à partir de maintenant."
   },
   {
     "id": "SEL_002",
     "choix": true,
     "en": "We're glad to have you back.{OPTION}You really owe us a favor now.",
-    "fr": ""
+    "fr": "Bon retour parmi nous.{OPTION}Vous nous en devait une."
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
     "en": "Thanks. I swear to help make up for{SAUT}our mistake.",
-    "fr": ""
+    "fr": "Merci. Je jure d'aider à rattraper{SAUT}notre erreur."
   },
   {
     "id": "MSG_004",
     "locuteur": "Haru",
     "en": "Mmhm, I'll put myself to use so I can{SAUT}repay everyone's kindness.",
-    "fr": ""
+    "fr": "Hmm, Je vais me rendre utile afin de{SAUT}pouvoir rendre à chacun sa{SAUT}gentillesse."
   },
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
     "en": "I know. I swear I'll help make up for it,{SAUT}so please give us just a bit of time.",
-    "fr": ""
+    "fr": "Je sais. Je jure d'aider à rattraper ça,{SAUT}alors laissez-nous juste un peu{SAUT}de temps."
   },
   {
     "id": "MSG_006",
     "locuteur": "Haru",
     "en": "Mmhm, I'll do everything I can too―{SAUT}just you watch.",
-    "fr": ""
+    "fr": "Hmm, Je ferai tout mon possible{SAUT}aussi, vous verrez."
   }
 ]
