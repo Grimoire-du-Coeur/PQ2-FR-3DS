@@ -2,27 +2,27 @@
   {
     "id": "MSG_000",
     "en": "The concession stand...{PAGE}Popcorn and movie memorabilia{SAUT}line the storefront...",
-    "fr": ""
+    "fr": "Le stand de confiseries...{PAGE}Du pop-corn et des objets de cinéma{SAUT}bordent la devanture..."
   },
   {
     "id": "MSG_001",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "This looks delicious...",
-    "fr": ""
+    "fr": "Ça à l'air délicieux..."
   },
   {
     "id": "MSG_002",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "No eating without permission, got it!?",
-    "fr": ""
+    "fr": "Pas touche sans permission, c'est clair ?!"
   },
   {
     "id": "MSG_003",
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Maybe Haru and Makoto are here?{SAUT}...Nope, course not. Let's keep lookin'.",
-    "fr": ""
+    "fr": "P'têtre que Haru et Makoto sont ici ?{SAUT}...Nope, faut pas rêver. Continuons d'chercher."
   }
 ]
