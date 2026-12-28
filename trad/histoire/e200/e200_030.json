@@ -4,139 +4,139 @@
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Whoooa, this is amazing! Where{SAUT}are we!?",
-    "fr": ""
+    "fr": "Wouaaah, c'et dingue ! Où{SAUT}est-ce qu'on est ?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "It looks just like the movie trailer we{SAUT}saw earlier. I've never seen any of these{SAUT}plants before... They're incredible!",
-    "fr": ""
+    "fr": "On dirait la bande-annonce qu'on a vue{SAUT}tout à l'heure. Je n'ai jamais vu ces{SAUT}plantes avant... Elles sont incroyables !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
     "locuteur_fr": "",
     "en": "This is like a real jungle... I swear, some{SAUT}ferocious dinosaur could pop out{SAUT}at any moment.",
-    "fr": ""
+    "fr": "On dirait une vrai jungle... Je parie qu'un{SAUT}dinosaure féroce pourrait surgir{SAUT}à tout moment."
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
     "locuteur_fr": "",
     "en": "In \"Kamoshidaman,\" the characters{SAUT}that were in the trailer appeared just{SAUT}as we saw them...{PAGE}It naturally follows that dinosaurs will{SAUT}appear in this movie.",
-    "fr": ""
+    "fr": "Dans \"Kamoshidaman,\" les personnages{SAUT}de la bande-annonce sont apparus tels{SAUT}qu'on les avait vus...{PAGE}Il est donc logique que des dinosaures{SAUT}apparaissent dans ce film..."
   },
   {
     "id": "SEL_004",
     "choix": true,
     "en": "That's just unbelievable.{OPTION}I'm getting psyched.{OPTION}Raaaargh!",
-    "fr": ""
+    "fr": "C'est juste incroyable.{OPTION}Je commence à être sûrexcité.{OPTION}Raaaargh !"
   },
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Seriously. Well, it can't be helped{SAUT}if one shows up.{PAGE}Let's just be sure to move with caution{SAUT}and stay on guard to deal with anything{SAUT}that could happen.",
-    "fr": ""
+    "fr": "Sérieusement... Enfin, on n'y pourra{SAUT}rien si l'un deux apparaît.{PAGE}Veillons simplement à avancer avec prudence{SAUT}et à rester sur nos gardes pour faire{SAUT}face à ce qui pourrait arriver."
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "What!? Are you planning on chasing{SAUT}down dinosaurs or something?{SAUT}Seriously, please don't...",
-    "fr": ""
+    "fr": "Quoi !? Tu comptes te lancer à la{SAUT}poursuite des dinosaures ?{SAUT}Sérieux, fait surtout pas ça..."
   },
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
     "en": "Let's just be sure to move with caution{SAUT}and stay on guard to deal with anything{SAUT}that could happen.",
-    "fr": ""
+    "fr": "Veillons simplement à avancer avec prudence{SAUT}et à rester sur nos gardes pour faire{SAUT}face à ce qui pourrait arriver."
   },
   {
     "id": "MSG_008",
     "locuteur": "Ann",
     "en": "Wha―!?{PAGE}H-Hey! That's not funny, you know!",
-    "fr": ""
+    "fr": "Quoi- !?{PAGE}H-Hé ! C'est pas drôle, tu sais !"
   },
   {
     "id": "MSG_009",
     "locuteur": "Makoto",
     "en": "Oh, dear. Quit fooling around...{PAGE}But, now that I think of it―we should{SAUT}remain cautious here, just in case we're{SAUT}suddenly attacked by something.",
-    "fr": ""
+    "fr": "Oh là là. Arrêtez de faire{SAUT}les idiots...{PAGE}Mais, à bien y réfléchir, restons{SAUT}prudents ici, au cas où quelque chose{SAUT}nous attaquerait par surprise."
   },
   {
     "id": "MSG_010",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "...By the way, I know we intend to{SAUT}change this movie, but what exactly{SAUT}are we supposed to do here?",
-    "fr": ""
+    "fr": "... Au fait, je sais que nous comptons{SAUT}changer ce film, mais que devons nous{SAUT}faire ici exactement ?"
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
     "en": "It was pretty easy to figure out with{SAUT}Kamoshidaman―all we had to do was{SAUT}beat up the bad guy.",
-    "fr": ""
+    "fr": "C'était facile à piger avec{SAUT}Kamoshidaman : il suffisait juste{SAUT}de tabasser le méchant."
   },
   {
     "id": "MSG_012",
     "locuteur": "Akechi",
     "en": "Hmm... I'm not so sure it was as simple{SAUT}as that...",
-    "fr": ""
+    "fr": "Hmm... Je ne suis pas sûr que c'était{SAUT}aussi simple que ça..."
   },
   {
     "id": "MSG_013",
     "locuteur": "Morgana",
     "en": "Crow?",
-    "fr": ""
+    "fr": "Crow ?"
   },
   {
     "id": "MSG_014",
     "locuteur": "Akechi",
     "en": "Oh, I'm sorry... I was just talking{SAUT}to myself.{PAGE}At any rate, perhaps the dinosaurs from{SAUT}the trailer are key to changing this{SAUT}movie...",
-    "fr": ""
+    "fr": "Oh, pardon... je me parlais juste{SAUT}à moi-même.{PAGE}Quoi qu'il en soit, les dinosaures de la{SAUT}bande-annonce sont peut-être la clé{SAUT}pour changer ce film..."
   },
   {
     "id": "MSG_015",
     "locuteur": "Makoto",
     "en": "The ones who were deciding things via{SAUT}majority rule, yes?",
-    "fr": ""
+    "fr": "Ceux qui prenaient leurs décisions à{SAUT}la majorité, c'est bien ça ?"
   },
   {
     "id": "MSG_016",
     "locuteur": "Akechi",
     "en": "According to the trailer, the dinosaurs{SAUT}seemed to be arguing about whether{SAUT}or not to save their companion.",
-    "fr": ""
+    "fr": "D'après la bande-annonce, ils semblaient{SAUT}se disputer pour avoir s'ils devaient{SAUT}sauver leur compagnon ou non."
   },
   {
     "id": "MSG_016_5",
     "locuteur": "Akechi",
     "en": "The one who insisted on the rescue was{SAUT}spurned by the others for dissenting{SAUT}from the group...{PAGE}If we're to change anything, wouldn't{SAUT}that be the most likely place to begin?",
-    "fr": ""
+    "fr": "Celui qui insistait pour le sauvetage a{SAUT}été rejeté par les autres pour s'être{SAUT}opposé au groupe...{PAGE}Si nous devons changé quelque chose,{SAUT}n'est-ce pas là qu'il faudrait{SAUT}commencer ?"
   },
   {
     "id": "SEL_017",
     "choix": true,
     "en": "You're right.{OPTION}I guess we can give it a try.",
-    "fr": ""
+    "fr": "Tu as raison.{OPTION}On peut toujours essayer."
   },
   {
     "id": "MSG_018",
     "locuteur": "Yusuke",
     "en": "Indeed―we have no other clues,{SAUT}anyhow. Why don't we look for{SAUT}those dinosaurs?",
-    "fr": ""
+    "fr": "En effet, nous n'avons aucun autre{SAUT}indice de toute façon. Et si nous{SAUT}cherchions ces dinosaures ?"
   },
   {
     "id": "MSG_019",
     "locuteur": "Makoto",
     "en": "I agree, let's start with what we can do.",
-    "fr": ""
+    "fr": "Je suis d'accord, commençons par ce que{SAUT}nous pouvons faire."
   },
   {
     "id": "MSG_020",
     "locuteur": "Futaba",
     "locuteur_fr": "",
     "en": "Hmm... Seems like this place gets pretty{SAUT}complicated the further in you go...{PAGE}Joker―make sure you keep up the map{SAUT}drawing, just in case something comes{SAUT}up!",
-    "fr": ""
+    "fr": "Hmm... On dirait que cet endroit devient{SAUT}bien complexe plus on avance...{PAGE}Joker, pense bien à dessiner la carte{SAUT}au fur et à mesure, au cas où il se{SAUT}passe un truc !"
   }
 ]
