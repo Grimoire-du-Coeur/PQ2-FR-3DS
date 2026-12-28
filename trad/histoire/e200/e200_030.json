@@ -4,54 +4,54 @@
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Whoooa, this is amazing! Where{SAUT}are we!?",
-    "fr": ""
+    "fr": "Wouaaah, c'et dingue ! Où{SAUT}est-ce qu'on est ?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "It looks just like the movie trailer we{SAUT}saw earlier. I've never seen any of these{SAUT}plants before... They're incredible!",
-    "fr": ""
+    "fr": "On dirait la bande-annonce qu'on a vue{SAUT}tout à l'heure. Je n'ai jamais vu ces{SAUT}plantes avant... Elles sont incroyables !"
   },
   {
     "id": "MSG_002",
     "locuteur": "Morgana",
     "locuteur_fr": "",
     "en": "This is like a real jungle... I swear, some{SAUT}ferocious dinosaur could pop out{SAUT}at any moment.",
-    "fr": ""
+    "fr": "On dirait une vrai jungle... Je parie qu'un{SAUT}dinosaure féroce pourrait surgir{SAUT}à tout moment."
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
     "locuteur_fr": "",
     "en": "In \"Kamoshidaman,\" the characters{SAUT}that were in the trailer appeared just{SAUT}as we saw them...{PAGE}It naturally follows that dinosaurs will{SAUT}appear in this movie.",
-    "fr": ""
+    "fr": "Dans \"Kamoshidaman,\" les personnages{SAUT}de la bande-annonce sont apparus tels{SAUT}qu'on les avait vus...{PAGE}Il est donc logique que des dinosaures{SAUT}apparaissent dans ce film..."
   },
   {
     "id": "SEL_004",
     "choix": true,
     "en": "That's just unbelievable.{OPTION}I'm getting psyched.{OPTION}Raaaargh!",
-    "fr": ""
+    "fr": "C'est juste incroyable.{OPTION}Je commence à être sûrexcité.{OPTION}Raaaargh !"
   },
   {
     "id": "MSG_005",
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Seriously. Well, it can't be helped{SAUT}if one shows up.{PAGE}Let's just be sure to move with caution{SAUT}and stay on guard to deal with anything{SAUT}that could happen.",
-    "fr": ""
+    "fr": "Sérieusement... Enfin, on n'y pourra{SAUT}rien si l'un deux apparaît.{PAGE}Veillons simplement à avancer avec prudence{SAUT}et à rester sur nos gardes pour faire{SAUT}face à ce qui pourrait arriver."
   },
   {
     "id": "MSG_006",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "What!? Are you planning on chasing{SAUT}down dinosaurs or something?{SAUT}Seriously, please don't...",
-    "fr": ""
+    "fr": "Quoi !? Tu comptes te lancer à la{SAUT}poursuite des dinosaures ?{SAUT}Sérieux, fait surtout pas ça..."
   },
   {
     "id": "MSG_007",
     "locuteur": "Makoto",
     "en": "Let's just be sure to move with caution{SAUT}and stay on guard to deal with anything{SAUT}that could happen.",
-    "fr": ""
+    "fr": "Veillons simplement à avancer avec prudence{SAUT}et à rester sur nos gardes pour faire{SAUT}face à ce qui pourrait arriver."
   },
   {
     "id": "MSG_008",
