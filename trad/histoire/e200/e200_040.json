@@ -4,66 +4,66 @@
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "...A cage? What's somethin' like that{SAUT}doin' in this old jungle?",
-    "fr": ""
+    "fr": "... Une cage ? Qu'est-ce qu'un truc{SAUT}pareil fout dans cette vieille{SAUT}jungle ?"
   },
   {
     "id": "MSG_001",
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Remember the movie trailer? This seems{SAUT}to be a theme park where one can{SAUT}observe dinosaurs.",
-    "fr": ""
+    "fr": "Pensez à la bande-annonce... C'est{SAUT}sûrement un parc à thème où l'on{SAUT}peut observer des dinosaures."
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "Then, it follows that these cages are for{SAUT}keeping the dinosaurs under control.",
-    "fr": ""
+    "fr": "Il en découle donc que ces cages servent{SAUT}à maîtriser les dinosaures."
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
     "locuteur_fr": "",
     "en": "Would it be possible to move this?{SAUT}The base looks like it's built to be{SAUT}rotated. But, more importantly...{PAGE}The story mentioned how humans have{SAUT}long abandoned this place, and it looks{SAUT}like it hasn't been used recently...",
-    "fr": ""
+    "fr": "Serait-il possible de déplacer ceci ?{SAUT}La base semble conçue pour pivoter.{SAUT}Mais plus important encore...{PAGE}L'hsitoire disait que les humains ont{SAUT}déserté ce lieu depuis longtemps, et il{SAUT}n'a pas l'air d'avoir servi récemment..."
   },
   {
     "id": "MSG_004",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "Th-Then―are you saying... up ahead,{SAUT}there'll be...",
-    "fr": ""
+    "fr": "A-Alors tu veux dire que... plus{SAUT}loin, il y aura..."
   },
   {
     "id": "MSG_005",
     "locuteur": "Futaba",
     "locuteur_fr": "",
     "en": "There could be tons of dinosaurs{SAUT}runnin' around―both herbivores and{SAUT}carnivores.",
-    "fr": ""
+    "fr": "Il pourrait y avoir plein de{SAUT}dinosaures en liberté, autant des{SAUT}herbivores que des carnivores."
   },
   {
     "id": "MSG_006",
     "locuteur": "Ryuji",
     "en": "Holy shit, for real!?",
-    "fr": ""
+    "fr": "Putain, sérieux !?"
   },
   {
     "id": "MSG_007",
     "locuteur": "Futaba",
     "en": "Don't worry. I'll let you know if there's{SAUT}any incoming danger.",
-    "fr": ""
+    "fr": "T'en fais pas. Je vous préviendrai s'il{SAUT}y a un danger qui approche."
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "Please do so, Oracle. We'll be counting{SAUT}on you.",
-    "fr": ""
+    "fr": "Oui, s'il te plaît Oracle. Nous{SAUT}comptons sur toi."
   },
   {
     "id": "MSG_009",
     "locuteur": "Futaba",
     "en": "Yeah! Just leave it to me!",
-    "fr": ""
+    "fr": "Ouais ! Laissez-moi faire !"
   }
 ]
