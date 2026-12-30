@@ -4,84 +4,84 @@
     "locuteur": "Makoto",
     "locuteur_fr": "",
     "en": "Everyone, look over there!",
-    "fr": ""
+    "fr": "Tout le monde, regardez par là !"
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "Whoa, it's huge! Is... that a bird?",
-    "fr": ""
+    "fr": "Ouah, il est énorme ! C'est...{SAUT}un oiseau ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "Those wings have quite the interesting{SAUT}profile... I'd love to do a sketch of it.",
-    "fr": ""
+    "fr": "Ces ailes ont un profil fort{SAUT}intéressant... J'aimerais en faire un{SAUT}croquis."
   },
   {
     "id": "MSG_003",
     "locuteur": "Makoto",
     "en": "Isn't that more of a flying reptile than it{SAUT}is a bird? The Pteranodon is a pretty well-{SAUT}known specimen from that family.",
-    "fr": ""
+    "fr": "C'est plutôt un reptile volant qu'un{SAUT}oiseau, non ? Le ptéranodon est un spécimen{SAUT}très connu de cette famille."
   },
   {
     "id": "MSG_004",
     "locuteur": "Futaba",
     "locuteur_fr": "",
     "en": "Hey, wait a sec―be careful! That's{SAUT}an FOE!",
-    "fr": ""
+    "fr": "Hé attendez... faites gaffe ! C'est{SAUT}un F.O.E !"
   },
   {
     "id": "MSG_005",
     "locuteur": "Morgana",
     "locuteur_fr": "",
     "en": "What!? Well, looks like we can't just{SAUT}kick back and gawk at it.",
-    "fr": ""
+    "fr": "Quoi !? Eh bien, on dirait qu'on ne{SAUT}peut pas rester là à l'admirer."
   },
   {
     "id": "MSG_006",
     "locuteur": "Yusuke",
     "en": "So it's not a bird... Still, it's definitely{SAUT}worth observing. I really should{SAUT}sketch it―",
-    "fr": ""
+    "fr": "Ce n'est donc pas un oiseau... Cela dit,{SAUT}il mérite d'être observé. Je dois{SAUT}vraiment le dessiner..."
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Weren't you listening? IT'S AN ENEMY!{SAUT}And an FOE at that!",
-    "fr": ""
+    "fr": "T'a pas écouté ? C'EST UN ENNEMI !{SAUT}Et un F.O.E, en plus !"
   },
   {
     "id": "MSG_008",
     "locuteur": "Haru",
     "locuteur_fr": "",
     "en": "I suspect we'd be critically injured{SAUT}if we were to get attacked by such{SAUT}massive wings... We should be careful.",
-    "fr": ""
+    "fr": "J'imagine qu'on serait grièvement{SAUT}blessés si on se faisait attaquer par{SAUT}d'aussi grandes ailes... Soyons prudents."
   },
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
     "en": "...Y'know, all this talk about birds is{SAUT}startin' to make me hungry.{PAGE}What if there was a chicken that size?{SAUT}Couldn't we make a shit-ton of fried{SAUT}chicken out of it?{PAGE}Oh man, how many servings would that{SAUT}even be...",
-    "fr": ""
+    "fr": "... Vous savez, parler d'oiseau comme{SAUT}ça, ça commence à me donner faim.{PAGE}Et s'il y avait un poulet de cette{SAUT}taille ? On pourrait en faire une{SAUT}tonne de poulet frit, non ?{PAGE}Oh mec, ça ferait combien de portions{SAUT}tout ça..."
   },
   {
     "id": "MSG_012",
     "locuteur": "Yusuke",
     "en": "My stomach just growled.",
-    "fr": ""
+    "fr": "Mon estomac vient de{SAUT}gargouiller."
   },
   {
     "id": "MSG_013",
     "locuteur": "Haru",
     "en": "I wonder if fried FOEs would taste{SAUT}good. I feel like they'd give me an{SAUT}upset stomach... but I'm still curious.",
-    "fr": ""
+    "fr": "Je me demande si les F.O.E frits{SAUT}sont bons. Ils me donneraient sûrement{SAUT}mal au ventre... mais je suis curieuse."
   },
   {
     "id": "MSG_014",
     "locuteur": "Futaba",
     "en": "Wanna try catching one for a taste test?{PAGE}...On second thought, we could end up{SAUT}being the meal. Make sure you don't{SAUT}get chased down while you pass it by.",
-    "fr": ""
+    "fr": "On essaie d'en attraper un pour goûter ?{PAGE}... Après réflexion, on risque de finir{SAUT}en repas. Évitez de vous faire{SAUT}courser en passant à côté."
   }
 ]
