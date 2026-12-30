@@ -4,95 +4,95 @@
     "locuteur": "Futaba",
     "locuteur_fr": "",
     "en": "It's no use. They're not here at all...",
-    "fr": ""
+    "fr": "Ça sert à rien. Elles sont pas là..."
   },
   {
     "id": "MSG_001",
     "locuteur": "Ann",
     "locuteur_fr": "",
     "en": "We even found that whole row of doors{SAUT}that won't open. What's going on here?",
-    "fr": ""
+    "fr": "Nous avons même trouvé toute une rangée de portes{SAUT}qui refusent de s'ouvrir. C'est quoi ce délire ?"
   },
   {
     "id": "MSG_002",
     "locuteur": "Yusuke",
     "locuteur_fr": "",
     "en": "It's as if we've been spirited away...{SAUT}This whole place is a true mystery.",
-    "fr": ""
+    "fr": "C'est comme si on avait été happés comme par un enchantement...{SAUT}Cet endroit est un véritable mystère."
   },
   {
     "id": "MSG_003",
     "locuteur": "Akechi",
     "locuteur_fr": "",
     "en": "All signs do point to this being a movie{SAUT}theater, but something still feels off...{PAGE}We haven't found a trace of anyone else{SAUT}here.",
-    "fr": ""
+    "fr": "Tout indique que c'est un cinéma, mais quelque chose ne tourne pas rond...{PAGE}Nous n'avons trouvé la trace de personne d'autre{SAUT}ici."
   },
   {
     "id": "MSG_004",
     "locuteur": "Ryuji",
     "locuteur_fr": "",
     "en": "Seriously―how the hell'd we end up{SAUT}here?",
-    "fr": ""
+    "fr": "Sans dec' bordel - comment on a{SAUT}fini ici ?"
   },
   {
     "id": "SEL_005",
     "choix": true,
     "en": "I bet we fell from above.{OPTION}Maybe through the side?{OPTION}I think we rose upwards.",
-    "fr": ""
+    "fr": "Je parie qu'on est tombés d'en haut.{OPTION}Peut-être par le côté ?{OPTION}Je crois qu'on est montés."
   },
   {
     "id": "MSG_006",
     "locuteur": "Akechi",
     "en": "Hmm... I don't recall any sensation of{SAUT}falling, though.",
-    "fr": ""
+    "fr": "Hmm... Étrange, je ne me souviens pas d'avoir ressenti{SAUT}la sensation d'une chute."
   },
   {
     "id": "MSG_007",
     "locuteur": "Ryuji",
     "en": "Hang on―what does it matter, upwards{SAUT}or downwards!?",
-    "fr": ""
+    "fr": "Minute-comment ça, d'en-haut{SAUT}ou d'en-bas !?"
   },
   {
     "id": "MSG_008",
     "locuteur": "Akechi",
     "en": "True... It felt more like a horizontal{SAUT}displacement than a vertical one.",
-    "fr": ""
+    "fr": "Pas faux... On aurait plutôt dit{SAUT}un déplacement horizontal que vertical."
   },
   {
     "id": "MSG_009",
     "locuteur": "Ryuji",
     "en": "Uh, but from where!?",
-    "fr": ""
+    "fr": "Euh, mais d'où !?"
   },
   {
     "id": "MSG_010",
     "locuteur": "Akechi",
     "en": "Oh, like we welled up here? Haha,{SAUT}that's a funny way to put it.",
-    "fr": ""
+    "fr": "Oh, comme si on avait jailli ici ? Haha,{SAUT}c'est une façon cocasse de le dire."
   },
   {
     "id": "MSG_011",
     "locuteur": "Ryuji",
     "en": "Wait, what're you even talking about!?",
-    "fr": ""
+    "fr": "Attendez, d'quoi tu parles au juste !?"
   },
   {
     "id": "MSG_012",
     "locuteur": "Morgana's voice",
     "locuteur_fr": "",
     "en": "Hey, everybody! C'mere for a second!",
-    "fr": ""
+    "fr": "Hé, tout le monde ! V'nez une seconde !"
   },
   {
     "id": "MSG_013",
     "locuteur": "Ann",
     "en": "Maybe Morgana found something!",
-    "fr": ""
+    "fr": "Peut-être que Morgana a trouvé un truc !"
   },
   {
     "id": "MSG_014",
     "locuteur": "Yusuke",
     "en": "Let's get over there, {f 6 1 30 0 0 0}.",
-    "fr": ""
+    "fr": "Allons-y, {f 6 1 30 0 0 0}."
   }
 ]
